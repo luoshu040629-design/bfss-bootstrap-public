@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "level": 6,
+    "degree": 8,
+    "beta": 1.0,
+    "g": 1.0,
+    "ambient_size": 12,
+    "source_size": 7,
+    "seed_run": "D:\\CodexRuns\\quartic-matsubara\\matrix-words-level6-order2-all\\bounds.json",
+    "moment_intervals": {
+      "mu_XX": [
+        0.33759528256133436,
+        0.38018587194796216
+      ],
+      "mu_XXXX": [
+        0.22275123249530418,
+        0.2378537295170954
+      ]
+    },
+    "EEB_used": false,
+    "static_algebra": "audited independent matrix words",
+    "KMS": "full ambient reflection, half-circle midpoint invariant",
+    "method": "piecewise polynomial Euclidean dual matrix-SOS",
+    "rigorously_certified": false
+  },
+  "bounds": [
+    {
+      "tau": 0.125,
+      "tau_over_beta": 0.125,
+      "lower": {
+        "status": "optimal",
+        "seconds": 10.36246950016357,
+        "value": 0.2917367684542387,
+        "equality_residual": 5.798381950738118e-09,
+        "minimum_psd_eigenvalue": -1.159445853985067e-08,
+        "numerically_validated": true
+      },
+      "upper": {
+        "status": "optimal",
+        "seconds": 9.848168299999088,
+        "value": 0.32212380244752564,
+        "equality_residual": 9.985883404894924e-09,
+        "minimum_psd_eigenvalue": -2.310019078946517e-08,
+        "numerically_validated": true
+      }
+    },
+    {
+      "tau": 0.25,
+      "tau_over_beta": 0.25,
+      "lower": {
+        "status": "optimal",
+        "seconds": 9.800026400014758,
+        "value": 0.2560028903655743,
+        "equality_residual": 5.6630687010524545e-09,
+        "minimum_psd_eigenvalue": -1.1761550368735753e-08,
+        "numerically_validated": true
+      },
+      "upper": {
+        "status": "optimal",
+        "seconds": 10.142635500058532,
+        "value": 0.28657998722840317,
+        "equality_residual": 2.266452600596658e-08,
+        "minimum_psd_eigenvalue": -5.094027757851729e-08,
+        "numerically_validated": true
+      }
+    },
+    {
+      "tau": 0.375,
+      "tau_over_beta": 0.375,
+      "lower": {
+        "status": "optimal",
+        "seconds": 9.508675399934873,
+        "value": 0.2353722604697122,
+        "equality_residual": 5.496402809771611e-09,
+        "minimum_psd_eigenvalue": -1.1058830008100694e-08,
+        "numerically_validated": true
+      },
+      "upper": {
+        "status": "optimal",
+        "seconds": 9.493958099978045,
+        "value": 0.26611512545876886,
+        "equality_residual": 1.3065771319042963e-08,
+        "minimum_psd_eigenvalue": -3.210990475332881e-08,
+        "numerically_validated": true
+      }
+    },
+    {
+      "tau": 0.5,
+      "tau_over_beta": 0.5,
+      "lower": {
+        "status": "optimal",
+        "seconds": 4.068625399842858,
+        "value": 0.22862809960680613,
+        "equality_residual": 4.459952549754836e-09,
+        "minimum_psd_eigenvalue": -8.855130809712043e-09,
+        "numerically_validated": true
+      },
+      "upper": {
+        "status": "optimal",
+        "seconds": 4.06568570015952,
+        "value": 0.25943201868892246,
+        "equality_residual": 1.8163307944490947e-08,
+        "minimum_psd_eigenvalue": -3.334872517637598e-08,
+        "numerically_validated": true
+      }
+    }
+  ],
+  "complete": true,
+  "total_seconds": 69.95430730003864
+}

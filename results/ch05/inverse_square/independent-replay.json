@@ -1,0 +1,91 @@
+{
+  "Results": [
+    {
+      "sigma": "0.4",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "2.270090477032025419936772560061494938386342736976098043057565012087737443881886457065966431671357905e-46"
+    },
+    {
+      "sigma": "0.4",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "5.674848643955102215815095151845061496816548295540516725121448217649890973787185434396449227739176493e-46"
+    },
+    {
+      "sigma": "0.5",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "1.452993995205337548982927503182336614177040812735958569884881113104525844289706753885091196758168254e-46"
+    },
+    {
+      "sigma": "0.5",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "2.90576508818594057921644044123039853596147216615012671604025941957025904829959318668213577409668823e-46"
+    },
+    {
+      "sigma": "0.75",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "6.457634603412096928122939534473385075870967382541580114439107135342438808611347718924329303843221761e-47"
+    },
+    {
+      "sigma": "0.75",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "8.610452167513697204252510405673961102109884451409022746296076511368790913865092773986811295273087831e-47"
+    },
+    {
+      "sigma": "1",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "3.631957759003283074029129937328125291651446903133051662478377597018748480808938629733915604989528002e-47"
+    },
+    {
+      "sigma": "1",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "3.632028528040200936886714155372933827951255207711192628584871328634415245689112303215347841852217545e-47"
+    },
+    {
+      "sigma": "1.25",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "2.324417409610521334629795537801366016347882384820162331512763995702548938338993293287214925291661476e-47"
+    },
+    {
+      "sigma": "1.25",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "1.859535511965447316490835836366252439252178705809956092909780292683112302105516316043114171880823618e-47"
+    },
+    {
+      "sigma": "1.5",
+      "component": "P",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "1.614178192508171077531031575052516651068811916698884325915987966681879587680655998960416794354594814e-47"
+    },
+    {
+      "sigma": "1.5",
+      "component": "E",
+      "AllFrequencyDualPassed": true,
+      "ExactPrimalMomentBoxPassed": true,
+      "GapUpper": "1.076118802504016001837160075406019828518555856140087674173604652220068105814987628549979336485964807e-47"
+    }
+  ],
+  "AllPassed": true,
+  "MaximumGapUpper": "5.674848643955102215815095151845061496816548295540516725121448217649890973787185434396449227739176493e-46",
+  "IntervalDigits": 120
+}

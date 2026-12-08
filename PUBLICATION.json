@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/luoshu040629-design/bfss-bootstrap-public",
+  "prepared": "2026-12-08",
+  "manuscript_sha256": "d2091d7a8e0bcd7833cf6bc54e870c098e361c5811fe8b1c188b5d257beb0b7c",
+  "history": "New independent repository with a single root commit; no imported branches, tags, or Git history.",
+  "dependencies": "DEPENDENCIES.json",
+  "requirements": "requirements-scientific.txt",
+  "generated_inputs": "GENERATED_INPUTS.json",
+  "third_party": "THIRD_PARTY.md"
+}

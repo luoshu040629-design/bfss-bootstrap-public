@@ -1,0 +1,40 @@
+{
+  "case": "N8-x0p3355",
+  "direction": "max K",
+  "state": "certified",
+  "audit_threshold": "1e-7",
+  "physical_pass": true,
+  "original_pass": true,
+  "K_upper": "0.4816693839930466447885118094395062",
+  "K_moment": "0.48166938418498868866284662087193937",
+  "absolute_gap": "1.919420438743348114324332e-10",
+  "physical_signed_minus_K": {
+    "K_primal": "-0.481669384184988688662846620872",
+    "K_dual": "-0.48166938399304664478851180944",
+    "absolute_gap": "1.91942043874334811432433169994e-10",
+    "affine_chart_stationarity": "7.2449777470484993343611642734e-83",
+    "primal_PSD_violation": "2.13010704231815944119522835601e-76",
+    "dual_PSD_violation": "4.56994464513321207986278494638e-83",
+    "sum_absolute_block_traces": "9.42535139068041318105893306943e-10",
+    "sum_spectral_absolute_complementarity": "0.00000000102810395887582821015619541383"
+  },
+  "original_signed_minus_K": {
+    "digits": 310,
+    "rows": 46316,
+    "original_variables": 8750,
+    "K_primal": "-0.48166938418498868866284662087193937",
+    "K_dual": "-0.4816693839930466447885118094395062",
+    "absolute_gap": "1.919420438743348114324332e-10",
+    "max_exact_source_primal_residual": "4.363226841763915387402846e-242",
+    "worst_exact_source_primal_row": 47718,
+    "max_original_coordinate_dual_stationarity": "7.244977747048499334361164e-83",
+    "max_archive_center_primal_residual": "2.611995792284287410771971e-264",
+    "worst_archive_center_row": 14409,
+    "original_equality_multipliers_reconstructed": true,
+    "strict_interval_certificate": false,
+    "pass_exact_source_equality_and_gap_1e7": true
+  },
+  "strict_interval_certificate": false,
+  "attempt": "checkpoint-recovery-20261124",
+  "time": "2026-11-24T16:10:57.859511"
+}

@@ -1,0 +1,164 @@
+{
+  "x2": 0.4117468457181111,
+  "GaussianRadius": 0.36043849312256804,
+  "radius_difference": 0.05130835259554306,
+  "corrected_central_inside_count": 9,
+  "normalized_central_inside_count": 9,
+  "normalized_overlap_count": 9,
+  "rows": [
+    {
+      "t": 0.02,
+      "radius_cubic_correction": 5.472890943524594e-07,
+      "corrected_Gaussian_imag": -0.009995608499991974,
+      "bootstrap_imag": [
+        -0.009995691264960804,
+        -0.009995233729690836
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 1.0665372836207649e-05,
+      "normalized_bootstrap": [
+        1.0464524704934234e-05,
+        1.1575729987320436e-05
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.04,
+      "radius_cubic_correction": 4.378312754819675e-06,
+      "corrected_Gaussian_imag": -0.019964879179647406,
+      "bootstrap_imag": [
+        -0.019966707027053377,
+        -0.019963043567412145
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 8.529196571499105e-05,
+      "normalized_bootstrap": [
+        8.085787005498094e-05,
+        8.975522938955703e-05
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.06,
+      "radius_cubic_correction": 1.4776805547516397e-05,
+      "corrected_Gaussian_imag": -0.029881529976652322,
+      "bootstrap_imag": [
+        -0.029886895316232884,
+        -0.0298767947333372
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.0002876863037070256,
+      "normalized_bootstrap": [
+        0.00027469471823118354,
+        0.00029922576929015666
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.08,
+      "radius_cubic_correction": 3.50265020385574e-05,
+      "corrected_Gaussian_imag": -0.03971938969837188,
+      "bootstrap_imag": [
+        -0.03973258497833131,
+        -0.0397096129131185
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.0006813473152159984,
+      "normalized_bootstrap": [
+        0.0006494646515197947,
+        0.0007052563726992145
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.1,
+      "radius_cubic_correction": 6.841113679405742e-05,
+      "corrected_Gaussian_imag": -0.04945245188309778,
+      "bootstrap_imag": [
+        -0.04948405854629652,
+        -0.049433872009003045
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.0013293168994168293,
+      "normalized_bootstrap": [
+        0.0012530550241463313,
+        0.0013749419015210587
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.12,
+      "radius_cubic_correction": 0.00011821444438013118,
+      "corrected_Gaussian_imag": -0.05905492688835991,
+      "bootstrap_imag": [
+        -0.059123760490188366,
+        -0.05901779815854361
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.0022940354125240083,
+      "normalized_bootstrap": [
+        0.0021281025438905725,
+        0.0023854507974271594
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.14,
+      "radius_cubic_correction": 0.0001877201593628936,
+      "corrected_Gaussian_imag": -0.06850129179961757,
+      "bootstrap_imag": [
+        -0.06863298598346342,
+        -0.06843565076360127
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.003637203201195631,
+      "normalized_bootstrap": [
+        0.003320035188496556,
+        0.0037992986532062486
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.16,
+      "radius_cubic_correction": 0.0002802120163084592,
+      "corrected_Gaussian_imag": -0.07776633789414086,
+      "bootstrap_imag": [
+        -0.07799545699375898,
+        -0.07765891666855064
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.005419648918814024,
+      "normalized_bootstrap": [
+        0.004868387037051799,
+        0.005685734707612326
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    },
+    {
+      "t": 0.18,
+      "radius_cubic_correction": 0.00039897374978294277,
+      "corrected_Gaussian_imag": -0.08682521555399761,
+      "bootstrap_imag": [
+        -0.08720256238876506,
+        -0.08665945404127945
+      ],
+      "corrected_central_inside": true,
+      "normalized_Gaussian": 0.007701204918963872,
+      "normalized_bootstrap": [
+        0.006794071746575348,
+        0.008113106374608495
+      ],
+      "normalized_central_inside": true,
+      "normalized_envelope_overlap": true
+    }
+  ],
+  "scope": "Short-time diagnostic from stored endpoints; no matched-initial-state SDP or Gaussian rerun performed."
+}

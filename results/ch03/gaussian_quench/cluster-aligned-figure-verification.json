@@ -1,0 +1,12 @@
+{
+  "directory": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-Gaussian-squeeze-20261124/publication",
+  "verified_files": {
+    "gaussian_vs_bootstrap_radius_aligned.png": "e1f2274f5214853dff2631cadd11a1d14eca42072ef7c11802131de4578e31b1",
+    "gaussian_vs_bootstrap_radius_aligned.svg": "9da4baa5067a72b94c48b086b7f7769dd474fd7c70792003c728dadd0a55cdde",
+    "gaussian_vs_bootstrap_radius_aligned.pdf": "84694548072d36baf27cb856677c9f8c81e2073b05284b2f45da22f62f53f634",
+    "gaussian_vs_bootstrap_radius_aligned.csv": "d17bb45dcd551935c3de1386da328d1083a3e74f4bac6648fd0e8fc4bfe096b6",
+    "gaussian_vs_bootstrap_radius_aligned.json": "11462bbc90ca548895a8841ce2cf907e62ab9322664cf53113c53ee89d41124d",
+    "plot_aligned_comparison.py": "55ff4f8d2dfac2cc51da7d23d09a6a4ae776c0b8cbf8f8b6f174df1d1dd3a995"
+  },
+  "timestamp": 1795489128.2930431
+}

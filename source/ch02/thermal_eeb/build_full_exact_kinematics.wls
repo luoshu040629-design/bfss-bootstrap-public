@@ -1,0 +1,82 @@
+(* Exact full-rank component equations. Numerical pivots choose coordinates
+   only; invertibility and all resulting equations use exact coefficients. *)
+$HistoryLength=0;$MaxExtraPrecision=10000;
+taskRoot=DirectoryName[$InputFileName];root=taskRoot<>"/full-exact-20261019";
+Get[root<>"/exact_context.wl"];
+dest=root<>"/kinematics";
+family=ToExpression[Environment["BFSS_EXACT_FAMILY"]];
+stage[name_,extra_:<||>]:=(Export[dest<>"/progress.json",Join[<|"Stage"->name,"Family"->family,"Updated"->DateString["ISODateTime"],"MemoryBytes"->MemoryInUse[]|>,extra],"RawJSON"];Print[name," ",InputForm[extra]]);
+fieldWeight=<|"X"->1,"P"->2,"Psi"->3/2|>;weight[w_]:=Total[Lookup[fieldWeight,w]];
+dimsOf[w_]:=If[#==="Psi",16,9]&/@w;
+canonicalWord[s_,v_]:=Join[ConstantArray["Psi",s],ConstantArray["X",v]];
+canonicalRow[s_,v_,q_]:=If[{s,v}==={4,3},exactPolynomialRow["ssssvvv",q],Flatten[BFSSInvariantTensorBasis[canonicalWord[s,v]][[q]]]];
+radices[d_]:=Reverse[Most[FoldList[Times,1,Reverse[d]]]];
+flatIndex[c_,d_]:=1+(c-1).radices[d];
+coordinates[k_,d_]:=Module[{a=k-1},Table[With[{r=radices[d][[j]]},1+Mod[Quotient[a,r],d[[j]]]],{j,Length[d]}]];
+samples[s_,v_]:=samples[s,v]=Module[{path,prior,word,dims,r,candidates={},row,positions,chosen,sample,rr,pivots,square,inverse,data,coords},
+ path=dest<>"/components-"<>ToString[s]<>"s"<>ToString[v]<>"v.wxf";
+ If[FileExistsQ[path],Return[Import[path,"WXF"]]];
+ word=canonicalWord[s,v];dims=dimsOf[word];r=BFSSInvariantMultiplicity[word];
+ stage["exact-component-rank",<|"Spinors"->s,"Vectors"->v,"Channels"->r|>];
+ prior=originalRoot<>"/degree9-kinematics/components-"<>ToString[s]<>"s"<>ToString[v]<>"v.wxf";
+ If[FileExistsQ[prior],coords=Import[prior,"WXF"]["Coordinates"];candidates=flatIndex[#,dims]&/@coords;
+  square=Table[row=canonicalRow[s,v,q];Normal[row[[candidates]]],{q,r}],
+  Do[row=canonicalRow[s,v,q];positions=Flatten[row["NonzeroPositions"]];
+   chosen=If[Length[positions]<=32,positions,positions[[DeleteDuplicates@Round@Subdivide[1,Length[positions],31]]]];
+   candidates=Union[candidates,chosen],{q,r}];
+  sample=Table[row=canonicalRow[s,v,q];Normal[row[[candidates]]],{q,r}];
+  rr=RowReduce[N[sample,50],Tolerance->10^-35];
+  pivots=Table[FirstPosition[rr[[q]],x_?NumberQ/;Abs[x]>10^-20,Missing[],{1},Heads->False],{q,r}];
+  If[AnyTrue[pivots,MissingQ],Quit[30]];pivots=Flatten[pivots];square=sample[[All,pivots]];
+  coords=coordinates[#,dims]&/@candidates[[pivots]]];
+ exactRequire[square,"component-matrix"];inverse=Inverse[square];
+ If[!TrueQ[FullSimplify[square.inverse==IdentityMatrix[r]]],Print["EXACT_COMPONENT_RANK_FAILED"];Quit[31]];
+ data=<|"Spinors"->s,"Vectors"->v,"Channels"->r,"Coordinates"->coords,"Matrix"->square,"Inverse"->inverse,"ExactRankVerified"->True|>;
+ Export[path,data,"WXF"];data];
+valueCache=<||>;
+values[fields_,coords_]:=Module[{s=Count[fields,"Psi"],v,positions,dims,columns,r,row,key,result,b},v=Length[fields]-s;
+ If[!MemberQ[{{2,3},{2,4},{2,5},{2,6},{4,1},{4,2},{4,3},{0,8},{0,9}},{s,v}],
+  b=BFSSInvariantTensorBasis[fields];Return[Table[Extract[b,Prepend[c,q]],{q,Length[b]},{c,coords}]]];
+ positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];
+ dims=dimsOf[canonicalWord[s,v]];columns=flatIndex[#[[positions]],dims]&/@coords;
+ key=Hash[{s,v,columns},"SHA256"];If[KeyExistsQ[valueCache,key],Return[valueCache[key]]];
+ r=BFSSInvariantMultiplicity[fields];result=Table[row=canonicalRow[s,v,q];Normal[row[[columns]]],{q,r}];
+ AssociateTo[valueCache,key->result];result];
+mv[w_]:=BFSSGroundStateBootstrap`Private`momentVector[w];
+metric[f_]:=BFSSGroundStateBootstrap`Private`invariantMetric[f];
+lowerComponent[{},{}]:=1;
+lowerComponent[w_,c_]:=lowerComponent[w,c]=Module[{r,b},r=BFSSInvariantMultiplicity[w];If[r==0,Return[0]];
+ b=BFSSInvariantTensorBasis[w];Table[Extract[b,Prepend[c,q]],{q,r}].mv[w]];
+cyclicCorrection[w_,c_]:=Module[{terms={},br,left,right,sign},
+ Do[br=BFSSGroundStateBootstrap`Private`canonicalBracket[First[w],w[[j]]];If[First[br]==0,Continue[]];
+  left=Take[w,{2,j-1}];right=Drop[w,j];sign=(-1)^(Boole[First[w]==="Psi"]Count[left,"Psi"]);
+  AppendTo[terms,First[br]sign metric[Last[br]][[First[c],c[[j]]]]lowerComponent[left,Take[c,{2,j-1}]]lowerComponent[right,Drop[c,j]]],{j,2,Length[w]}];Total[terms]];
+daggerComponents[w_,c_]:=Module[{choices},choices=Table[With[{row=SparseArray[metric[w[[j]]][[c[[j]]]]]},MapThread[List,{Flatten[row["NonzeroPositions"]],row["NonzeroValues"]}]],{j,Length[w]}];
+ ({Times@@#[[All,2]],Reverse[#[[All,1]]]}&)/@Tuples[choices]];
+words=Select[Rest[BFSSWords[8]],BFSSInvariantMultiplicity[#]>0&];
+words=Union[words,Import[originalRoot<>"/degree9-kinematics/words.json","RawJSON"]];
+words=Select[words,{Count[#,"Psi"],Count[#,"X"|"P"]}===family&];
+If[words==={},Print["EMPTY_FAMILY"];Quit[32]];
+lowRules={BFSSGroundStateBootstrap`Private`bfssMoment[{"X","X"},1]->3707/9000,
+ BFSSGroundStateBootstrap`Private`bfssMoment[{"X","P"},1]->1/2,
+ BFSSGroundStateBootstrap`Private`bfssMoment[{"P","X"},1]->-1/2,
+ BFSSGroundStateBootstrap`Private`bfssMoment[{"Psi","Psi"},1]->1/2};
+Do[w=words[[wi]];key=StringRiffle[w,"-"];path=dest<>"/word-"<>key<>".wxf";If[FileExistsQ[path],Continue[]];
+ stage["exact-word",<|"Word"->w,"Index"->wi,"Count"->Length[words]|>];
+ s=Count[w,"Psi"];v=Length[w]-s;sample=samples[s,v];
+ positions=Join[Flatten@Position[w,"Psi"],Flatten@Position[w,"X"|"P"]];
+ coords=(#[[Ordering[positions]]]&)/@sample["Coordinates"];
+ left=Transpose[values[w,coords]].mv[w];rotated=RotateLeft[w];sign=(-1)^(Boole[First[w]==="Psi"]Count[Rest[w],"Psi"]);
+ cyclic=left-sign Transpose[values[rotated,RotateLeft/@coords]].mv[rotated]-(cyclicCorrection[w,#]&/@coords);
+ reversed=Reverse[w];
+ If[weight[w]<=8,
+  hermitian=left-(-1)^Count[w,"P"]Transpose[values[reversed,Reverse/@coords]].mv[reversed],
+  dag=daggerComponents[w,#]&/@coords;allDagCoords=Join@@(#[[All,2]]&/@dag);
+  dagValues=Transpose[values[reversed,allDagCoords]].mv[reversed];offset=0;
+  dagger=Table[value=terms[[All,1]].Take[dagValues,{offset+1,offset+Length[terms]}];offset+=Length[terms];value,{terms,dag}];
+  hermitian=Conjugate[left]-(-1)^Count[w,"P"]dagger];
+ expressions=Expand[Join[cyclic,hermitian]/.lowRules];exactRequire[expressions,"kinematic-word"];
+ Export[path,<|"Word"->w,"Expressions"->expressions,"Exact"->True,"ComponentRank"->sample["Channels"],
+  "Convention"->If[weight[w]<=8,"original linear reversal plus separate raw A/B/C adjoint conditions","component adjoint with invariant metrics"],"LowMomentRules"->lowRules|>,"WXF"],{wi,Length[words]}];
+Export[dest<>"/family-"<>StringRiffle[ToString/@family,"-"]<>".json",<|"Passed"->True,"SourceExact"->True,"Words"->Length[words],"Family"->family,"Radius"->"3707/9000"|>,"RawJSON"];
+stage["family-completed",<|"Words"->Length[words]|>];Quit[];

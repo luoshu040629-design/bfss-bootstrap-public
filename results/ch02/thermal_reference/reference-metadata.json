@@ -1,0 +1,32 @@
+{
+  "a0": "7.407166148768202032076700520226594223737495752662034045412462602943919955343541",
+  "a1": "-12.375381115666482414599448074415249435686584515609813953642791884116966483781682",
+  "Source": "https://arxiv.org/abs/2611.25022v1",
+  "SourceEquation": "4.9",
+  "CorrectionOrder": "planar tree-level alpha-prime cubed",
+  "NextPowerInEnergy": "T^(29/5)",
+  "NewReferenceTemperatureRange": [
+    0.1,
+    0.5
+  ],
+  "OriginalBootstrapRange": [
+    0.5,
+    1.0
+  ],
+  "OriginalInputSHA256": {
+    "D:\\CodexRuns\\bfss-energy-fullEEB-20261018\\temperature-scan-20261025\\energy-bounds.csv": "dad46cbce534633b13b01668ccf2933e47b9cd5c2329d56a034388f332fb676b",
+    "D:\\CodexRuns\\bfss-energy-fullEEB-20261018\\temperature-scan-20261025\\monte-carlo-comparison.csv": "fdc93e8a6e47e8544cefc2eefb6a63e0640de1333ca75c4d4109e5446c9ff38d",
+    "D:\\CodexRuns\\bfss-energy-fullEEB-20261018\\temperature-scan-20261025\\radius-fit-grid.csv": "35466666628a581d482882ebcbfbd35ea28b8d82894c10a136c332ae77f142fe"
+  },
+  "AllBootstrapInputFilesUnchanged": true,
+  "OriginalMCModelParameters": {
+    "a0": 7.41,
+    "a1": -9.9,
+    "a2": 5.78,
+    "d_adj": 2.0,
+    "c_adj": 0.92
+  },
+  "OldMCCurvesRecalibrated": false,
+  "NewNLOZeroTemperature": "0.75190514701020747253847329332049132970678905765730371412358958667680882773340312",
+  "EndpointNewEnergy": "0.55328078125523804760383036743386066113171176005743229146907797621616310732667367"
+}

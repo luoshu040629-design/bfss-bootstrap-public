@@ -1,0 +1,10 @@
+operator,k,lower,upper,lower_status,upper_status,static_expression
+X,0,0.34453573800644066,0.36135706006888174,optimal,optimal,mu_XX
+X,1,0.5,0.5,linear-equality,linear-equality,1/2
+X,2,1.2504402348728239,1.3008732078025609,optimal,optimal,mu_XX + 4*mu_XXXX
+X,3,1.8781343581036762,1.9454333472278824,optimal,optimal,4*mu_XX + 1/2
+X,4,4.949736345626018,5.341966463420782,optimal,optimal,mu_XX + 8*mu_XXXX + 16*mu_XXXXXX
+X,5,9.731685634639438,10.281944244651672,optimal,optimal,24*lift_0 + 8*mu_XX + 16*mu_XXXX + 1/2
+X,6,34.126933209185154,38.64425904120433,optimal,optimal,-31*mu_XX + 32*mu_XXXPiXPi + 12*mu_XXXX + 64*mu_XXXXPiPi + 80*mu_XXXXXX + 192*mu_XXXXXXXX
+X,7,143.7026907382586,154.82733694923388,optimal,optimal,120*lift_0 + 576*lift_1 + 12*mu_XX + 96*mu_XXPiPi + 144*mu_XXXX + 448*mu_XXXXXX - 23/2
+X,8,800.9545231060471,inf,optimal,unbounded,1216*lift_0 - 383*mu_XX + 384*mu_XXXPiXPi + 592*mu_XXXX + 768*mu_XXXXPiPi - 1024*mu_XXXXPiXXPi - 640*mu_XXXXXPiXPi + 480*mu_XXXXXX + 768*mu_XXXXXXPiPi + 2176*mu_XXXXXXXX + 1792*mu_XXXXXXXXXX

@@ -1,0 +1,227 @@
+{
+  "VacuumRows": 1,
+  "Rows": 4963,
+  "SectorCount": 974,
+  "Grades": [
+    {
+      "Grade": [
+        0,
+        0,
+        1
+      ],
+      "Rows": 1,
+      "Sectors": 1,
+      "WorstTwoClusterGrowth": 0.0
+    },
+    {
+      "Grade": [
+        0,
+        0,
+        2
+      ],
+      "Rows": 15,
+      "Sectors": 15,
+      "WorstTwoClusterGrowth": 0.0
+    },
+    {
+      "Grade": [
+        0,
+        0,
+        3
+      ],
+      "Rows": 72,
+      "Sectors": 34,
+      "WorstTwoClusterGrowth": 0.0
+    },
+    {
+      "Grade": [
+        0,
+        1,
+        0
+      ],
+      "Rows": 1,
+      "Sectors": 1,
+      "WorstTwoClusterGrowth": 0.5
+    },
+    {
+      "Grade": [
+        0,
+        1,
+        1
+      ],
+      "Rows": 12,
+      "Sectors": 10,
+      "WorstTwoClusterGrowth": 0.5
+    },
+    {
+      "Grade": [
+        0,
+        1,
+        2
+      ],
+      "Rows": 188,
+      "Sectors": 69,
+      "WorstTwoClusterGrowth": 0.5
+    },
+    {
+      "Grade": [
+        0,
+        2,
+        0
+      ],
+      "Rows": 9,
+      "Sectors": 9,
+      "WorstTwoClusterGrowth": 1.0
+    },
+    {
+      "Grade": [
+        1,
+        0,
+        0
+      ],
+      "Rows": 1,
+      "Sectors": 1,
+      "WorstTwoClusterGrowth": 1.0
+    },
+    {
+      "Grade": [
+        1,
+        0,
+        1
+      ],
+      "Rows": 12,
+      "Sectors": 10,
+      "WorstTwoClusterGrowth": 1.0
+    },
+    {
+      "Grade": [
+        1,
+        0,
+        2
+      ],
+      "Rows": 188,
+      "Sectors": 69,
+      "WorstTwoClusterGrowth": 1.0
+    },
+    {
+      "Grade": [
+        1,
+        1,
+        0
+      ],
+      "Rows": 18,
+      "Sectors": 15,
+      "WorstTwoClusterGrowth": 1.5
+    },
+    {
+      "Grade": [
+        1,
+        1,
+        1
+      ],
+      "Rows": 174,
+      "Sectors": 32,
+      "WorstTwoClusterGrowth": 1.5
+    },
+    {
+      "Grade": [
+        1,
+        2,
+        0
+      ],
+      "Rows": 102,
+      "Sectors": 31,
+      "WorstTwoClusterGrowth": 2.0
+    },
+    {
+      "Grade": [
+        2,
+        0,
+        0
+      ],
+      "Rows": 9,
+      "Sectors": 9,
+      "WorstTwoClusterGrowth": 2.0
+    },
+    {
+      "Grade": [
+        2,
+        0,
+        1
+      ],
+      "Rows": 87,
+      "Sectors": 31,
+      "WorstTwoClusterGrowth": 2.0
+    },
+    {
+      "Grade": [
+        2,
+        0,
+        2
+      ],
+      "Rows": 1783,
+      "Sectors": 188,
+      "WorstTwoClusterGrowth": 2.0
+    },
+    {
+      "Grade": [
+        2,
+        1,
+        0
+      ],
+      "Rows": 102,
+      "Sectors": 31,
+      "WorstTwoClusterGrowth": 2.5
+    },
+    {
+      "Grade": [
+        3,
+        0,
+        0
+      ],
+      "Rows": 35,
+      "Sectors": 25,
+      "WorstTwoClusterGrowth": 3.0
+    },
+    {
+      "Grade": [
+        3,
+        0,
+        1
+      ],
+      "Rows": 552,
+      "Sectors": 82,
+      "WorstTwoClusterGrowth": 3.0
+    },
+    {
+      "Grade": [
+        3,
+        1,
+        0
+      ],
+      "Rows": 703,
+      "Sectors": 95,
+      "WorstTwoClusterGrowth": 3.5
+    },
+    {
+      "Grade": [
+        4,
+        0,
+        0
+      ],
+      "Rows": 180,
+      "Sectors": 70,
+      "WorstTwoClusterGrowth": 4.0
+    },
+    {
+      "Grade": [
+        5,
+        0,
+        0
+      ],
+      "Rows": 718,
+      "Sectors": 146,
+      "WorstTwoClusterGrowth": 5.0
+    }
+  ]
+}

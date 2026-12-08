@@ -1,0 +1,14 @@
+$HistoryLength=0;$MaxExtraPrecision=10000;
+root="D:/CodexRuns/bfss-largeN-finiteN-standard-20261009";
+level=Environment["RERUN_LEVEL"];xt=Environment["RERUN_X2"];x=ToExpression[xt];
+destRoot=Environment["RERUN_DEST_ROOT"];If[!StringQ[destRoot]||destRoot==="",destRoot=root];
+dir=destRoot<>"/L"<>level<>"-x"<>StringReplace[xt,"."->"p"];If[!DirectoryQ[dir],CreateDirectory[dir]];
+d=Import[root<>"/level"<>level<>"-template.wxf","WXF"];
+rule=d["Parameter"]->x;
+Get["D:/CodexRuns/bfss-static-original-repair-20261008/P80NumericExport.wl"];
+subst[m_SparseArray]:=SparseArray[Most[ArrayRules[m]]/.rule,Dimensions[m]];subst[m_]:=m/.rule;
+a=N[subst[d["EqualityMatrix"]],80];c=N[subst[d["EqualityConstant"]],80];g=N[subst[d["PSDGradient"]],80];f=N[subst[d["PSDCenter"]],80];
+If[!VectorQ[c,NumericQ]||!VectorQ[f,NumericQ],Print["NONNUMERIC_POINT"];Quit[2]];
+If[MemberQ[{p80WriteMatrixMarket[dir<>"/equality.mtx",a],p80WriteVector[dir<>"/constant.csv",c],p80WriteMatrixMarket[dir<>"/psd-gradient.mtx",g],p80WriteVector[dir<>"/psd-center.csv",f],p80WriteVector[dir<>"/objective.csv",d["Objective"]]},$Failed],Quit[3]];
+Export[dir<>"/source.json",<|"Level"->ToExpression[level],"X2"->N[x],"Dimensions"->d["Dimensions"],"OriginalVariables"->Length[d["Variables"]],"EqualityRows"->Length[c],"ObjectiveConstant"->d["ObjectiveConstant"],"SourceTemplate"->root<>"/level"<>level<>"-template.wxf"|>,"RawJSON"];
+Print["EXPORTED ",level," ",xt];Quit[];

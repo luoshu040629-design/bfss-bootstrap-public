@@ -1,0 +1,290 @@
+{
+  "manuscript_sha256": "d2091d7a8e0bcd7833cf6bc54e870c098e361c5811fe8b1c188b5d257beb0b7c",
+  "checked": "2026-12-08",
+  "workflows": [
+    {
+      "id": "static_l6_l8",
+      "section": "2.3-2.4",
+      "description": "Large-N and finite-N lower-level static models",
+      "source_roots": [
+        "source/ch02/static_standard",
+        "source/common/static_wolfram"
+      ],
+      "entrypoints": [
+        "source/ch02/static_standard/build_templates.py",
+        "source/ch02/static_standard/prepare_point.py",
+        "source/ch02/static_standard/run_point.py",
+        "source/ch02/static_standard/verify_run.py"
+      ],
+      "python_paths": [
+        "source/ch02/static_standard"
+      ]
+    },
+    {
+      "id": "static_l9",
+      "section": "2.4",
+      "description": "Complete Level-9 exact joint model",
+      "source_roots": [
+        "source/ch02/level9_joint_square",
+        "source/common/largeN_frozen"
+      ],
+      "entrypoints": [
+        "source/ch02/level9_joint_square/build-xy-square.py",
+        "source/ch02/level9_joint_square/joint-solve.py",
+        "source/ch02/level9_joint_square/joint-audit.py"
+      ],
+      "python_paths": [
+        "source/ch02/level9_joint_square"
+      ]
+    },
+    {
+      "id": "static_l10plus",
+      "section": "2.4; C.1",
+      "description": "Level-10+ common parametric reduction and original-coordinate audits",
+      "source_roots": [
+        "source/ch02/level10plus",
+        "source/common/largeN_frozen"
+      ],
+      "entrypoints": [
+        "source/ch02/level10plus/parametric-common-model.py",
+        "source/ch02/level10plus/parametric-point-model.py",
+        "source/ch02/level10plus/run-parametric-physical-gap-sdpb.py",
+        "source/ch02/level10plus/audit-parametric-dual.py",
+        "source/ch02/level10plus/close-curve-conservative-20261130.py"
+      ],
+      "python_paths": [
+        "source/ch02/level10plus"
+      ]
+    },
+    {
+      "id": "thermal_l7_l8",
+      "section": "2.5",
+      "description": "Completed thermal EEB scan and current comparison curves",
+      "source_roots": [
+        "source/ch02/thermal_eeb",
+        "source/ch02/thermal_reference"
+      ],
+      "entrypoints": [
+        "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+        "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+        "source/ch02/thermal_reference/plot_reference.py"
+      ],
+      "python_paths": [
+        "source/ch02/thermal_eeb",
+        "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc",
+        "source/ch02/thermal_eeb/recheck-workpoint-20261024",
+        "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025",
+        "source/ch02/thermal_eeb/temperature-scan-20261025",
+        "source/ch02/thermal_eeb/temperature-scan-20261025/blackhole-string-comparison-20261027",
+        "source/ch02/thermal_reference"
+      ]
+    },
+    {
+      "id": "thermal_l10_preparation",
+      "section": "2.5",
+      "description": "Full-769-source thermal family and exact high-moment preparation; no reported L10 thermal bound",
+      "source_roots": [
+        "source/ch02/thermal_level10",
+        "source/common/largeN_frozen"
+      ],
+      "entrypoints": [
+        "source/ch02/thermal_level10/export-parametric-full769.wls",
+        "source/ch02/thermal_level10/run_joint_thermal_modular_reconstruction.py"
+      ],
+      "python_paths": [
+        "source/ch02/thermal_level10"
+      ]
+    },
+    {
+      "id": "realtime_fit",
+      "section": "3.1-3.2; C.2",
+      "description": "Completed quadratic-Bernstein real-time calculation at the exact fitted radius",
+      "source_roots": [
+        "source/ch03/realtime_fit"
+      ],
+      "entrypoints": [
+        "tools/materialize_realtime.py",
+        "source/ch03/realtime_fit/L6/solve_corrected_level6_realtime_20261006.py",
+        "source/ch03/realtime_fit/L8/batch_worker.py",
+        "source/ch03/realtime_fit/cluster_audit_worker.py",
+        "source/ch03/realtime_fit/plot_current_bounds.py"
+      ],
+      "python_paths": [
+        "source/ch03/realtime_fit",
+        "source/ch03/realtime_fit/L6",
+        "source/ch03/realtime_fit/L8"
+      ]
+    },
+    {
+      "id": "gaussian",
+      "section": "3.2; B",
+      "description": "Native Gaussian ensemble, enlarged-N extrapolation and current comparison",
+      "source_roots": [
+        "source/ch03/gaussian"
+      ],
+      "entrypoints": [
+        "source/ch03/gaussian/run_ensemble.py",
+        "source/ch03/gaussian/extend_large_n.py",
+        "source/ch03/gaussian/publish_larger_n.py",
+        "source/ch03/gaussian/plot_current_comparison.py"
+      ],
+      "python_paths": [
+        "source/ch03/gaussian"
+      ]
+    },
+    {
+      "id": "quench",
+      "section": "3.3; B; C.2",
+      "description": "Squeezed equal-time radius/J workflow and exact facial reductions",
+      "source_roots": [
+        "source/ch03/J_level8",
+        "source/ch03/gaussian_quench"
+      ],
+      "entrypoints": [
+        "source/ch03/J_level8/prepare_sparse_geometry.py",
+        "source/ch03/J_level8/native_cache_pipeline.py",
+        "source/ch03/J_level8/sparse_flow_worker.py",
+        "source/ch03/J_level8/audit_energy_source.py",
+        "source/ch03/J_level8/plot_radius_J_level68.py",
+        "source/ch03/gaussian_quench/run_quench.py"
+      ],
+      "python_paths": [
+        "source/ch03/J_level8",
+        "source/ch03/gaussian_quench"
+      ]
+    },
+    {
+      "id": "finite_m1",
+      "section": "4.1-4.2; C.3",
+      "description": "N=3/8 fixed-source export, full reduction, SDPB and original lift audit",
+      "source_roots": [
+        "source/ch04/support",
+        "source/common/static_wolfram"
+      ],
+      "entrypoints": [
+        "source/ch04/support/export_finiteN_fixed_source_20261122.wls",
+        "source/ch04/support/reduce_n8_fixed_rows_20261120.py",
+        "source/ch04/support/compile_n8_fixed_pencil_20261120.py",
+        "source/ch04/support/solve_n8_fixed_faststop_20261122.py",
+        "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
+        "source/ch04/figures/make_figure.py"
+      ],
+      "python_paths": [
+        "source/ch04/support",
+        "source/ch04/support/su3_full_20261121"
+      ]
+    },
+    {
+      "id": "su3_l8plus",
+      "section": "4.3; C.3",
+      "description": "Retained 146-block SU(3) calculation shown in the current figure",
+      "source_roots": [
+        "source/ch04/full_color_rotation",
+        "source/ch04/support"
+      ],
+      "entrypoints": [
+        "source/ch04/full_color_rotation/preflight.py",
+        "source/ch04/support/su3_partial146_modular_worker_reuse_20261123.py",
+        "source/ch04/support/su3_kbound_worker_20261126.py",
+        "source/ch04/support/su3_kbound_original_audit_worker_20261126.py"
+      ],
+      "python_paths": [
+        "source/ch04",
+        "source/ch04/full_color_rotation",
+        "source/ch04/full_color_rotation/vendor",
+        "source/ch04/full_color_rotation/vendor/bfss",
+        "source/ch04/support",
+        "source/ch04/support/su3_full_20261121"
+      ]
+    },
+    {
+      "id": "su3_l10",
+      "section": "4.3; C.3",
+      "description": "Fusion/contact preparation and the 348-block, 5338-variable finite-norm formulation",
+      "source_roots": [
+        "source/ch04/fusion_level10",
+        "source/ch04/su3_level10_finite_norm",
+        "source/ch04/support",
+        "source/ch04/full_color_rotation"
+      ],
+      "entrypoints": [
+        "source/ch04/fusion_level10/full-gram-grade-20261130.py",
+        "source/ch04/fusion_level10/rebuild-contact-pencils-20261130.py",
+        "source/ch04/su3_level10_finite_norm/tail/tail_kernel.py",
+        "source/ch04/su3_level10_finite_norm/workers/extract_finite_forms_v2.py",
+        "source/ch04/su3_level10_finite_norm/workers/select_finite_form_basis_v2.py",
+        "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_columns_mt.py",
+        "source/ch04/su3_level10_finite_norm/workers/export_finite_forms_process_parallel.py",
+        "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
+        "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+        "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py"
+      ],
+      "python_paths": [
+        "source/ch04",
+        "source/ch04/full_color_rotation",
+        "source/ch04/full_color_rotation/vendor",
+        "source/ch04/full_color_rotation/vendor/bfss",
+        "source/ch04/fusion_level10",
+        "source/ch04/su3_level10_finite_norm",
+        "source/ch04/su3_level10_finite_norm/tail",
+        "source/ch04/su3_level10_finite_norm/workers",
+        "source/ch04/support",
+        "source/ch04/support/su3_full_20261121"
+      ]
+    },
+    {
+      "id": "current_response",
+      "section": "5",
+      "description": "General-N sum rules and the three response-bound stages retained in the current figure",
+      "source_roots": [
+        "source/ch05"
+      ],
+      "entrypoints": [
+        "source/ch05/generalN/calculate_bounds.py",
+        "source/ch05/three_moment/optimize_and_verify.py",
+        "source/ch05/inverse_square/verify.py",
+        "source/ch05/joint/combined.py",
+        "source/ch05/joint/replay.py",
+        "source/ch05/joint/compare_stages.py"
+      ],
+      "python_paths": [
+        "source/ch05/generalN",
+        "source/ch05/inverse_square",
+        "source/ch05/joint",
+        "source/ch05/three_moment"
+      ]
+    },
+    {
+      "id": "quartic_ground",
+      "section": "A.1",
+      "description": "Quartic MQM ground-state complex-time benchmark",
+      "source_roots": [
+        "source/appendix_A/notebooks",
+        "source/appendix_A/support"
+      ],
+      "entrypoints": [
+        "source/appendix_A/notebooks/MQM correlator-Ground state.nb",
+        "source/appendix_A/support/make_mqm_ground_complex_bold_plot.wl"
+      ],
+      "python_paths": []
+    },
+    {
+      "id": "quartic_frequency",
+      "section": "A.2-A.3; C.4",
+      "description": "Quartic MQM Matsubara/spectral/reconstruction and independent time-SOS comparison",
+      "source_roots": [
+        "source/appendix_A/frequency"
+      ],
+      "entrypoints": [
+        "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py",
+        "source/appendix_A/frequency/quartic_mqm_spectral_moments.py",
+        "source/appendix_A/frequency/quartic_mqm_time_sos.py",
+        "source/appendix_A/frequency/quartic_fourier_reconstruction_audit.py",
+        "source/appendix_A/frequency/quartic_fourier_comparison_report.py"
+      ],
+      "python_paths": [
+        "source/appendix_A/frequency"
+      ]
+    }
+  ]
+}

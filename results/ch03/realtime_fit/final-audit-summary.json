@@ -1,0 +1,72 @@
+{
+  "CompletedAt": "2026-12-04T19:24:56.716027+08:00",
+  "AcceptedDirections": 84,
+  "CompleteTimes": [
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.125,
+    0.14,
+    0.16,
+    0.18,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0,
+    1.125,
+    1.25,
+    1.375,
+    1.5
+  ],
+  "PilotJobID": "17164939",
+  "InitialArrayJobID": "17164940",
+  "FinalArrayJobID": "17165124",
+  "ReportCount": 43,
+  "WorstClusterPSDViolation": 9.685292475422947e-08,
+  "WorstClusterTerminalResidual": 1.0615758420898767e-13,
+  "WorstClusterIdentityCoefficientResidual": 3.773905708630102e-09,
+  "OriginalSymbolicModelUsed": true,
+  "ArithmeticPrecision": 50,
+  "CertificateDirectory": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/ungauged-realtime-fit-radius-20261204/cluster-symbolic-audit/b27a338ea79a",
+  "AuditDriverSHA256": "88d932320d75511cbe862a446bc702076d4c31150f3675a5dac0e5ca2323a2c3",
+  "OutsideLevel6Directions": [
+    {
+      "Time": 1.125,
+      "Component": "imag",
+      "Sign": 1,
+      "L6": -0.41174680679527687,
+      "L8": -0.4117468459479943,
+      "OutsideAmount": 3.915271745702498e-08
+    },
+    {
+      "Time": 1.25,
+      "Component": "imag",
+      "Sign": 1,
+      "L6": -0.4117468236441263,
+      "L8": -0.4117468457576688,
+      "OutsideAmount": 2.2113542497148586e-08
+    },
+    {
+      "Time": 1.25,
+      "Component": "real",
+      "Sign": -1,
+      "L6": 0.4117466327707167,
+      "L8": 0.4117468457767701,
+      "OutsideAmount": 2.1300605340668355e-07
+    }
+  ],
+  "AuditCriteria": {
+    "OriginalEqualityResidual": 1e-08,
+    "OriginalTerminalEqualityResidual": 1e-08,
+    "OriginalStaticIdentityCoefficientResidual": 1e-08,
+    "MaximumPSDViolationStrictlyBelow": 1e-07
+  },
+  "AuditType": "original-coordinate numerical certificate feasibility",
+  "FullSDPOptimalityCertified": false
+}

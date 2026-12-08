@@ -1,0 +1,32 @@
+[
+  {
+    "T": 0.5,
+    "x2": 0.41188888888888886,
+    "maximum_polynomial_equality_absolute_difference": 7.450580596923828e-09,
+    "maximum_polynomial_equality_relative_difference": 5.329599533202928e-16,
+    "maximum_PSD_absolute_difference": 1.4901161193847656e-08,
+    "maximum_PSD_relative_difference": 4.1170753194727257e-16,
+    "exact_radius_products": true,
+    "passed": true
+  },
+  {
+    "T": 0.7,
+    "x2": 0.41433333333333333,
+    "maximum_polynomial_equality_absolute_difference": 2.9802322387695312e-08,
+    "maximum_polynomial_equality_relative_difference": 4.385355745405079e-16,
+    "maximum_PSD_absolute_difference": 7.450580596923828e-09,
+    "maximum_PSD_relative_difference": 2.460684078450467e-16,
+    "exact_radius_products": true,
+    "passed": true
+  },
+  {
+    "T": 1.0,
+    "x2": 0.42344444444444446,
+    "maximum_polynomial_equality_absolute_difference": 7.450580596923828e-09,
+    "maximum_polynomial_equality_relative_difference": 4.660429161327881e-16,
+    "maximum_PSD_absolute_difference": 3.725290298461914e-09,
+    "maximum_PSD_relative_difference": 2.9475371902911396e-16,
+    "exact_radius_products": true,
+    "passed": true
+  }
+]

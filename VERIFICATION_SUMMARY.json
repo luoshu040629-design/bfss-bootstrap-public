@@ -1,0 +1,91 @@
+{
+  "Checked": "2026-12-08",
+  "ManuscriptSHA256": "d2091d7a8e0bcd7833cf6bc54e870c098e361c5811fe8b1c188b5d257beb0b7c",
+  "SourceDependencyCheck": {
+    "Passed": true,
+    "PythonModules": 320,
+    "InternalEdges": 554,
+    "Workflows": 14,
+    "UnresolvedPythonImports": 0,
+    "UnresolvedExplicitSourceReferences": 0,
+    "ResolvedInternalImportStatements": 323,
+    "ResolvedPackageChildImports": 38,
+    "ExternalRuntimesAndGeneratedInputsListedSeparately": true
+  },
+  "RealTimeInputMaterialization": {
+    "Passed": true,
+    "DecodedTables": 31,
+    "NumericAndSymbolicManifestsVerified": true,
+    "RawTableHashesVerified": true,
+    "ExactRadius": "3705721611463/9000000000000"
+  },
+  "IndependentResponseReplays": {
+    "Passed": true,
+    "ThreeMomentDirections": 16,
+    "InverseSquareDirections": 12,
+    "JointDirections": 32,
+    "TotalDirections": 60
+  },
+  "RepresentationImportProbe": {
+    "Passed": true,
+    "Grade": [
+      1,
+      0,
+      0
+    ],
+    "Dimension": 72,
+    "ExactHighestWeightRows": 1,
+    "RaisingRowsAnnihilated": true
+  },
+  "FiniteNormCompactCheck": {
+    "Passed": true,
+    "ExactTailMaps": 18,
+    "PhysicalVariables": 5338,
+    "PSDBlocks": 348,
+    "ObjectiveReversalAndCheckpointContractsVerified": true
+  },
+  "CurrentFigureEntrypoints": {
+    "Passed": true,
+    "Count": 7,
+    "Figures": [
+      "largeN-static",
+      "thermal-energy",
+      "real-time-L6-L8",
+      "Gaussian-comparison",
+      "quench-radius-J",
+      "finite-N-comparison",
+      "current-response-stages"
+    ],
+    "OriginalFigureFilesModified": false
+  },
+  "DocumentationLinksPassed": true,
+  "SensitivePatternScanPassed": true,
+  "NewSDPSolvesStarted": false,
+  "ClusterJobsChanged": false,
+  "PublicSnapshot": {
+    "OriginalPayloadFilesUnchanged": 589,
+    "PinnedSolverInterfaceAdded": true,
+    "ImportTargetVerificationRequired": false,
+    "PreviousGitHistoryIncluded": false,
+    "ImportedPinnedPackageCheck": {
+      "Passed": true,
+      "ImportedPinnedModules": 7,
+      "OriginalAuditModuleImported": true,
+      "PosixOnlyModulesStaticallyChecked": [
+        "reduction (requires the POSIX resource module)"
+      ],
+      "ExactQuadraticFieldArithmeticPassed": true,
+      "AnyExternalBfssInstallationUsed": false
+    },
+    "PublicFacingLinksChecked": {
+      "Passed": true,
+      "RelativeLinks": 87
+    },
+    "SensitivePatternScan": {
+      "Passed": true,
+      "FilesScanned": 608,
+      "Findings": 0,
+      "CompressedInputsScanned": true
+    }
+  }
+}

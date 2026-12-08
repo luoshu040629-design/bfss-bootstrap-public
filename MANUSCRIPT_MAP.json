@@ -1,0 +1,5188 @@
+{
+  "manuscript_sha256": "d2091d7a8e0bcd7833cf6bc54e870c098e361c5811fe8b1c188b5d257beb0b7c",
+  "manuscript_checked": "2026-12-08",
+  "selection": "latest manuscript calculations, their transitive source dependencies, and data still used by current figures/tables",
+  "files": [
+    {
+      "path": "figure_dependencies/02a1a04fab/x0p356-upper-accepted.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/03f03c120d/upper-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/060349942b/candidate-snapshot.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/0672b37c28/summary.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/0780280cca/x0p375-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/0803812682/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/088a5c7855/x0p356-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/0d3611f6f3/BFSS-finiteN-four-panel-level8plus-full-audit-20261107-solid-added-20261109.csv",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/0ec11f9c6d/summary.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/1287af5e2c/primal-witness-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/1be99cd6b0/x0p3565-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/1d37ee32eb/relaxed-minimum-plot-point.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/1ddfdc37c9/lower-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/1f66405fbb/monte-carlo-extrapolation.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/20e0624154/x0p37-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/22c9b47fa7/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/27f1273863/level10plus-candidate-snapshot-20261128.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/2e76c4ad23/candidate-snapshot.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/2ec81ea8f9/x0p365-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/303f31f83f/N3-N8-seven-lower-points-live-status.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/32429aef6b/x0p3565-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/32dd63dc08/primal-witness-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/3509420da5/summary.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/3d8a18dff2/x0p357-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/416206c56f/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/42b19c10c8/lower-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/42df3db693/primal-witness-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/42e76e9c11/native9-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/4333aaebbc/x0p375-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/443526de84/figure-provenance.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/4cd907b91c/su3-K-audited-boundaries-20261126.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/4cfa7048da/joint-square-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/58c14d29d4/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/5f4b9fac6d/BFSS-finiteN-N3-N8-redrawn-data-remote-candidates-20261123.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/65dd69a9d5/BFSS-finiteN-N3-N8-closed-thinner-20261124-before-SU3-20261126.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/6697a35457/x0p357-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/6df48155ce/level9-added-samples-20261116.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/7bb30118aa/lower-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/8195edc113/curve-audits.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/82819150c2/mc-extrapolation.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/8d6255d852/validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/92f9552aed/bounds-and-progress.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/93e0b257a1/level8plus-audited-grid.csv",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/941b7d0701/x0p356-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/9c7548842a/physical-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/afd059984b/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/b10c1a4427/global-localized-lower-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/bba4caf9a3/core_provenance.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/bd0fcd2447/primal-witness-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c2d1e8399d/x0p356-lower-accepted.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c3aa2321d8/completion.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c46fc717c9/x0p36-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c5ec65c5b5/x0p37-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c60c0b2833/figure-provenance.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/c7e226edc8/upper-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/cac98c841e/completion.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/cb1ed8229f/provenance.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/ce088ef156/bounds-and-feasibility.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/cfacdba107/primal-witness-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/d6a39f5919/native9-lower-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/e1a3e24305/result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/e2a0a621ae/x0p36-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/e9dea8efe4/results-summary.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/eb2a1b6d72/upper-optimality-audit.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/f276b425e2/x0p365-upper-validated-result.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/f806a958c4/x0p36-upper-constant-slack-proof.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/fe906f2f7b/BFSS-finiteN-N3-N8-added-SU3-146blocks-20261126.json",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "figure_dependencies/fff31dc8a4/latest-level7-results.csv",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/audit-model-manifest.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-1-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-1.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-2-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-0-2.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-1-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-0-1-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-1-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-1-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-1-0-1.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-0-2-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-0-1-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-0-1.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-0-2.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-0-1-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-1-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-1-1-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-2-0-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-2-0-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-2-0-0-1.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-2-1-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-3-0-0-0-legacy6.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-3-0-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/dynamic-block-4-0-0-0.wxf",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/grid.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/input-manifest.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/pilot-certificate.npz",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/pilot-result.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/source-tables.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/source-tables.xz",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/static-dual-layout-L8.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/ungauged-bfss-level8-x2-0p4117468457181111-complete-eeb-primal.wl",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "inputs/ch03/realtime_fit/L8/variable-names-L8.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-comparison-level6/comparison.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-comparison-level6/convergence.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-comparison-level6/reconstructed-curves.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-comparison-level6/summary.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N2/frequency-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N2/reconstruction.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N2/time-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N4/frequency-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N4/reconstruction.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N4/time-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N8/frequency-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N8/reconstruction.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/fourier-level6-N8/time-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/spectral-level8-order2-X/spectral-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/spectral-level8-order2-X/spectral-bounds.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/time-sos-level6-d8/time-bounds.csv",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/appendix_A/frequency/time-sos-level6-d8/time-sos.json",
+      "section": "A; C.4",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal/energy-bounds.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal/fixed-radius-model-audit.json",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal/literature-ungauged-energy.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal/literature-ungauged-radius.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal/solver-audits.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_reference/new-low-temperature-reference.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_reference/reference-metadata.json",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/audit-summary.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/blackhole-string-comparison-20261027/analytic-energy-curves.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/blackhole-string-comparison-20261027/comparison-at-bootstrap-temperatures.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/energy-bounds.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/monte-carlo-comparison.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch02/thermal_scan/radius-fit-grid.csv",
+      "section": "2.5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian/extrapolated-curves.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian/finite-N-curves.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian/summary.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/bootstrap_node_comparison.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/cluster-aligned-figure-verification.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/core_provenance.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/finite_N_radius_curves.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/gaussian_radius_curves.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/gaussian_vs_bootstrap_radius_aligned.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/gaussian_vs_bootstrap_radius_aligned.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/gaussian_quench/summary.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/quench/J-level6-level7-level8-K10-with-Gaussian.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/quench/cluster_sdpb_short_quench_radius_level6_7_8_K10.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/L6/original-static-identity-audit.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/L6/realtime-results.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/L6/static-feasibility-audit.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/bounds.csv",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/cluster-audit-driver.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/cluster-audit-pilot-verification.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/final-audit-summary.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/gaussian-comparison-updated.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/input.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/level8-level6-containment.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch03/realtime_fit/radius-mismatch-diagnostic.json",
+      "section": "3 and B-C",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/current-figure-provenance.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/historical-level10-candidate-inputs.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3-K-audited-boundaries-20261126.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/README.md",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/finite-form-build-summary.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/grade-screen.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/gram-audit-snapshot-20261208.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/retained-row-maps.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/semantic-input-hashes.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-review-compact.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-review-compact.json.gz",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-validation.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/ward-finite-form-screen.json",
+      "section": "4 and C.3",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/generalN/spectral-and-response-bounds.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/inverse_square/algebra-checks.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/inverse_square/exploration.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/inverse_square/independent-replay.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/inverse_square/verified-results.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/all-stage-curves.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/all-stage-response-curves.csv",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/curve-data.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/exploration.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/independent-replay.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/stage-II-supplementary-certificates.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/joint/verified-results.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/three_moment/exploration.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/three_moment/independent-replay.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/ch05/three_moment/verified-results.json",
+      "section": "5",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "results/shared/finite-n-appendix-d-mc-extrapolation.csv",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_fourier_comparison_report.py",
+      "section": "A.2-A.3; C.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_fourier_reconstruction_audit.py",
+      "section": "A.2-A.3; C.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_matsubara_audit.py",
+      "section": "A.2-A.3; C.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_matsubara_report.py",
+      "section": "A.2-A.3; C.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py",
+      "section": "A.2-A.3; C.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_mqm_matsubara.py",
+      "section": "A.2-A.3; C.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_mqm_spectral_moments.py",
+      "section": "A.2-A.3; C.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/frequency/quartic_mqm_time_sos.py",
+      "section": "A.2-A.3; C.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/notebooks/MQM correlator-Ground state.nb",
+      "section": "A.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/appendix_A/support/make_mqm_ground_complex_bold_plot.wl",
+      "section": "A.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level10plus/audit-parametric-dual.py",
+      "section": "2.4; C.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level10plus/audit-parametric-original-primal.wls",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/audit-physical-sdpa-state.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/audit-plus-dual-psd.wls",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/close-curve-conservative-20261130.py",
+      "section": "2.4; C.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level10plus/crt-reconstruction.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/export-common.wl",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/incremental-algebra.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/next-common.wl",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-common-model.py",
+      "section": "2.4; C.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-crt.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-elimination.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-lift.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-point-model.py",
+      "section": "2.4; C.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-rational-library.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/parametric-symbolic-finalize.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/product-linear-consequences.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/reconstruct-parametric-original.py",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/reference-runtime/BFSSGroundStateBootstrap.wl",
+      "section": "2.4; C.1",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level10plus/run-parametric-physical-gap-sdpb.py",
+      "section": "2.4; C.1",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/admitted-math.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/assembly-common.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/build-xy-square.py",
+      "section": "2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/crt-reconstruction.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/exact-radical-export.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/export-common.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/export-native9-polynomial.wls",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-assemble.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-audit-psd.wls",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-audit.py",
+      "section": "2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-eliminate.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-extrapolate.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-model.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-project-physical.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-reorder.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-seed.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-solve.py",
+      "section": "2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/joint-validate-physical.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/modular-exact.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/native-psd-certificate.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/native9_phase_fold.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/point_config.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/level9_joint_square/reduced-sdpb.py",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/BFSSGroundStateBootstrap.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/P80NumericExport.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/assemble_allp80_model.wls",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/bfss-static-unified-level7-x2-affine-template.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/build_templates.py",
+      "section": "2.3-2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/static_standard/build_templates.wls",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/export_point.wls",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/finite_dual_solver.py",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/finite_primal_solver.py",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/gauss-level8-noqward-checkpoint.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/prepare_point.py",
+      "section": "2.3-2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/static_standard/run_point.py",
+      "section": "2.3-2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/static_standard/solve_bfss_level7_lower_native_mosek.py",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/solve_bfss_level7_primal_native_mosek.py",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/static_standard/verify_run.py",
+      "section": "2.3-2.4",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/align_full_exact_basis.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/analytic_eeb_bound.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/assemble_full_exact.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/audit_dual_bound.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/audit_point.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/build_exact_loworder.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/build_full_exact_block.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/build_full_exact_kinematics.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/dual_source.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/exact_multiquadratic.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/export_full_exact.wls",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/full-exact-20261019/analytic_2s6v_exact.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/full-exact-20261019/exact_context.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/full-exact-20261019/grouped_contractions.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/full-exact-20261019/hamiltonian_actions_exact.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/audit_point.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/certificate_precision.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/high_precision_refinement.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/lift_reuse_solution.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/objective_spec.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/thermal_model.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/identity_eeb_face.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/precise_affine_reuse.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/objective_spec.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/polish_source_dual.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/project_dual.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/repair_primal.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/thermal_model.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek_affine_psd.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/objective_spec.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/solve_workpoint.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/recheck-workpoint-20261024/thermal_model.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/blackhole-string-comparison-20261027/plot_blackhole_strings.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/fit_radius.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/identity_eeb_face.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/interpolate_map.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/mosek_affine_psd.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/objective_spec.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/polish_source_dual.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/precise_affine_reuse.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "section": "2.5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/project_dual.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/repair_primal.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "section": "2.5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/solve_workpoint.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/summarize_scan.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/thermal_model.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/validate_scan.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/temperature-scan-20261025/workspace_lock.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_eeb/thermal_model.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/assembly-common.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/audit_joint_c_reuse_canary.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/branch-invariants.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/complex-affine.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/exact-radical-export.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/export-common.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "section": "2.5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/thermal_level10/higher_exact_component.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/modular-exact.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/modular_c_backsolve.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/parametric-encoding.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/replay_c_closed_cyclic.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/run_joint_thermal_modular_reconstruction.py",
+      "section": "2.5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch02/thermal_level10/runtime-v4.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/tn-backend-bondorder.wl",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_level10/verified_high_map_reader.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_reference/plot_blackhole_strings.py",
+      "section": "2.5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch02/thermal_reference/plot_reference.py",
+      "section": "2.5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/audit_congruence_complements.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/audit_energy_source.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/audit_radial.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/build_radial_sdp.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/check_moment_witness.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/close_exact_dynamics.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/cluster_runtime.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/compare_cubic_radius.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/complete_faces.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/dominant_recession.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/drive_radial.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/eliminate_graded_kinematics.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/energy_observables.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/exact_qsqrt2.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/fast_kernel.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/fermionic_kinematics.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/find_recession_witness.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/finite_schur_lift.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/fourpoint_observables.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/lift_moment_witness.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/mixed_path.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/mosek_endpoint_check.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/native_cache_pipeline.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/native_recession_faces.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/native_stage_worker.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/normalized_recession.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/partial_recession.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/plot_radius_J_level68.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/prepare_radial.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/project_dual_face.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/rebuild_bosonic_kinematics.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/recession_faces.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/reduce_pencils.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/refine_recession_forms.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/replay_recession.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/resolved_cascade.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/retarget_observable.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/retime_source.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/sparse_flow_worker.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/J_level8/submit_native_solver.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/unit_fast_exact_qsqrt2.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/J_level8/verify_original_bound.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian/extend_large_n.py",
+      "section": "3.2; B",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/gaussian/gaussian_bfss.py",
+      "section": "3.2; B",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian/plot_current_comparison.py",
+      "section": "3.2; B",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/gaussian/publish_larger_n.py",
+      "section": "3.2; B",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/gaussian/radius_momentum_experiment.py",
+      "section": "3.2; B",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian/run_ensemble.py",
+      "section": "3.2; B",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/gaussian/verify.py",
+      "section": "3.2; B",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian_quench/gaussian_core.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian_quench/plot_aligned_comparison.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian_quench/publish_comparison.py",
+      "section": "3.3; B; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/gaussian_quench/run_quench.py",
+      "section": "3.3; B; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/audit_corrected_level6_raw_identity_20261006.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/bfss-all-irrep-dynamics-level6.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/bfss-vector-force-channels.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/export_equalities.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/export_static_numeric.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/psd-level6-checkpoint.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/reduce_equalities.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/solve_corrected_level6_realtime_20261006.py",
+      "section": "3.1-3.2; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/solve_corrected_level6_static_20261006.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/thermal-kinematic-level6-system.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L6/ungauged-bfss-level6-x2-0p4117468457181111-all-irrep-eeb-primal.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/BFSSGroundStateBootstrap.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/all.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/apply_orthonormal.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/apply_vector.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/assemble_native.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/audit_raw_identity.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/batch_worker.py",
+      "section": "3.1-3.2; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/beta.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/bfss-all-irrep-dynamics-level8.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/bfss-vector-force-channels.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/compact.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/export_cached_blocks.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/export_equalities.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/export_static_numeric.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/export_vector.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/manual_dual.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/nested.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/prepare_fixed_metrics.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/prepare_terminal_lift.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/psd-level8-checkpoint.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/reduce_orthonormal.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/reduce_vector.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/refine_certificate.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/replay_realtime.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/seed_codec.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/solve_realtime_full.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/solve_realtime_manual_dual.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/solve_static.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/thermal-kinematic-level8-system.wl",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/L8/vector.wls",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/accept_repair.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "section": "3.1-3.2; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/realtime_fit/collect.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/compact.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/plot_current_bounds.py",
+      "section": "3.1-3.2; C.2",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch03/realtime_fit/portable_prepare.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/prepare.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/repair_cones.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch03/realtime_fit/seed_codec.py",
+      "section": "3.1-3.2; C.2",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/README.md",
+      "section": "shared calculation dependency",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/figures/make_figure.py",
+      "section": "shared calculation dependency",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/__init__.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/action.json",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/basis.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/pairing.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/physical_model.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/preflight.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/representations.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/sector_worker.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/source_supervisor.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/source_worker.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/LICENSE",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/__init__.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/__init__.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/basis.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/model.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/moments.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/pairing.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/problem.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/reduction.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/full_color_rotation/vendor/bfss/sdp.py",
+      "section": "4.3; C.3",
+      "role": "required pinned public SDP interface"
+    },
+    {
+      "path": "source/ch04/fusion_level10/assemble-full-Ward-real-system-20261130.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/audit-repaired-contact-pencil-20261130.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/block-metric-factor.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/block-q4-gauge.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/complete-contact-map.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/exact-q4-v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/exact-recursive-q4.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/export-original-tensors.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/fermion-map-arithmetic.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/finite_field.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-contact-arithmetic.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-gram-404-20261130.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-gram-grade-20261130.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-moment-ward-character-finalize.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-moment-ward-character-worker.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/full-moment-ward-seeds.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/fusion-exterior-kernel.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/fusion-point-kernel.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/materialize-radical-gauge-v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/mixed-projector-core.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/moment-character-core.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/moment-character-finalize.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/moment-character-seeds.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/moment-character-worker.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/partition-original-Gram-packets-20261130.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/prove-radical-gauge.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/rational-fusion-kernel-v3.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/rebuild-contact-pencils-20261130.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/fusion_level10/repair-contact-channel-identity-20261130.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/fusion_level10/verify-encoded-fusion.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/README.md",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/kmm7_checkpoint_integrity_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/kmm7_maximum_contract_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/source-provenance.json",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/tail/tail_kernel.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/tail/validate_tail_maps.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/verify_release.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_input_v1.cpp",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_point_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_admission_rank.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_exact_gaps.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/build_physical_fixed_ward_gap.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/build_safe_sdp_chart_v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/exact_finite_coordinates.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/export_finite_form_strictness_v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/export_finite_forms_process_parallel.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/extract_finite_forms_v2.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/fixed_kernel_projection.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_basis.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_columns_mt.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_counter_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_integrity_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_gram_audit_lib_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_maximum_contract_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v3.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v4.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_packed_common_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_point_specializer_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/modular_form_pivots.cpp",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_finite_form_seed.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_modular_forms_v2.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_numeric_export.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/remap_sdpa.cpp",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_layout_core16_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_layout_core8_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_worker_core16_guarded_v5.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/select_finite_form_basis_v2.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_finite_form_transform.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_converter_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_layout_core16_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_layout_core8_v1.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
+      "section": "4.1-4.2; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/build_n8_fixed_dual_lift_20261120.py",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/check_n8_fixed_source_replay_20261120.py",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/compile_n8_fixed_pencil_20261120.py",
+      "section": "4.1-4.2; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/component_context.wls",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/export_finiteN_aux_rows_20261122.wls",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/export_finiteN_fixed_source_20261122.wls",
+      "section": "4.1-4.2; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/n8_fixed_gram_basis_20261120.wl",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/n8_fixed_ward_basis_20261120.wl",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/rebuild_finiteN_aux_20261122.wls",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/reduce_n8_fixed_rows_20261120.py",
+      "section": "4.1-4.2; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/solve_n8_fixed_faststop_20261122.py",
+      "section": "4.1-4.2; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/su3_Ward_prime_assembler_20261124.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_cached_form_rank_20261124.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_denominator_reconstruction_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_exact_equilibration_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_exact_q2_psd_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_fast_exact_kernel_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_fixed_pencil_kernel_check_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_fixed_x2_specialization_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_formal_reduction_worker_20261125.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_formal_ward_reduction_20261125.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_full_20261121/__init__.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_gram_projection_worker_adaptive_20261121.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_independent_residue_audit_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_kbound_original_audit_worker_20261126.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/su3_original_cone_audit_math_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_partial146_modular_worker_reuse_20261123.py",
+      "section": "4.3; C.3",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch04/support/su3_reconstructed_pencil_20261125.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_structured_reconstruction_audit_worker_20261126.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/su3_ward_project_20261124.py",
+      "section": "4.3; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch04/support/verify_su3_facial_exact_20261124.py",
+      "section": "4.1-4.2; C.3",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/generalN/calculate_bounds.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/inverse_square/algebra_checks.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/inverse_square/explore.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/inverse_square/replay.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/inverse_square/verify.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/joint/combined.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/joint/compare_stages.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/joint/publish.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/joint/refine_stage_plot.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/joint/replay.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/three_moment/explore.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/ch05/three_moment/optimize_and_verify.py",
+      "section": "5",
+      "role": "current workflow entrypoint"
+    },
+    {
+      "path": "source/ch05/three_moment/replay_certificates.py",
+      "section": "5",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/largeN_frozen/common.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/largeN_frozen/source/BFSSGroundStateBootstrap.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/largeN_frozen/worker.wl",
+      "section": "2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/static_wolfram/BFSSFiniteNBootstrap.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/static_wolfram/BFSSUngaugedKMSBootstrap.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/static_wolfram/q-level6-checkpoint-v2.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "source/common/static_wolfram/q-level7-generation-result.wl",
+      "section": "2.3-2.4",
+      "role": "required calculation source, input definition or library"
+    },
+    {
+      "path": "tools/materialize_realtime.py",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    },
+    {
+      "path": "tools/verify_dependencies.py",
+      "section": "2.4 and 4; numerical appendices",
+      "role": "current figure, numerical input or validation record"
+    }
+  ],
+  "dependency_edges": [
+    {
+      "from": "source/appendix_A/frequency/quartic_fourier_comparison_report.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_fourier_reconstruction_audit.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_fourier_reconstruction_audit.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_time_sos.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_matsubara_audit.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_matsubara.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_matsubara_audit.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_spectral_moments.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_matsubara_audit.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_matsubara.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_mqm_fourier_reconstruction.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_spectral_moments.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_mqm_spectral_moments.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_matsubara.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_mqm_time_sos.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_matsubara.py"
+    },
+    {
+      "from": "source/appendix_A/frequency/quartic_mqm_time_sos.py",
+      "to": "source/appendix_A/frequency/quartic_mqm_spectral_moments.py"
+    },
+    {
+      "from": "source/ch02/static_standard/finite_primal_solver.py",
+      "to": "source/ch02/static_standard/solve_bfss_level7_lower_native_mosek.py"
+    },
+    {
+      "from": "source/ch02/static_standard/run_point.py",
+      "to": "source/ch02/static_standard/finite_primal_solver.py"
+    },
+    {
+      "from": "source/ch02/static_standard/run_point.py",
+      "to": "source/ch02/static_standard/finite_dual_solver.py"
+    },
+    {
+      "from": "source/ch02/static_standard/solve_bfss_level7_primal_native_mosek.py",
+      "to": "source/ch02/static_standard/solve_bfss_level7_lower_native_mosek.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/analytic_eeb_bound.py",
+      "to": "source/ch02/thermal_eeb/dual_source.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/audit_dual_bound.py",
+      "to": "source/ch02/thermal_eeb/dual_source.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/audit_point.py",
+      "to": "source/ch02/thermal_eeb/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/audit_point.py",
+      "to": "source/ch02/thermal_eeb/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/audit_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/audit_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/audit_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/lift_reuse_solution.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/certificate_precision.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/certificate_precision.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/high_precision_refinement.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/high_precision_refinement.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek_affine_psd.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/polish_source_dual.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/polish_source_dual.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/project_dual.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/repair_primal.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/repair_primal.py",
+      "to": "source/ch02/thermal_eeb/recheck-workpoint-20261024/mosek-repair-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/polish_source_dual.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/polish_source_dual.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/identity_eeb_face.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/precise_affine_reuse.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/workspace_lock.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/prepare_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/interpolate_map.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/project_dual.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/repair_primal.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/repair_primal.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/workspace_lock.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/thermal_model.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/objective_spec.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/solve_workpoint.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/mosek_affine_psd.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/audit_joint_c_reuse_canary.py",
+      "to": "source/ch02/thermal_level10/higher_exact_component.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/audit_joint_c_reuse_canary.py",
+      "to": "source/ch02/thermal_level10/verified_high_map_reader.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/modular_c_backsolve.py",
+      "to": "source/ch02/thermal_level10/higher_exact_component.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/replay_c_closed_cyclic.py",
+      "to": "source/ch02/thermal_level10/higher_exact_component.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/replay_c_closed_cyclic.py",
+      "to": "source/ch02/thermal_level10/audit_joint_c_reuse_canary.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/replay_c_closed_cyclic.py",
+      "to": "source/ch02/thermal_level10/verified_high_map_reader.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/run_joint_thermal_modular_reconstruction.py",
+      "to": "source/ch02/thermal_level10/higher_exact_component.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/run_joint_thermal_modular_reconstruction.py",
+      "to": "source/ch02/thermal_level10/modular_c_backsolve.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/run_joint_thermal_modular_reconstruction.py",
+      "to": "source/ch02/thermal_level10/replay_c_closed_cyclic.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/verified_high_map_reader.py",
+      "to": "source/ch02/thermal_level10/higher_exact_component.py"
+    },
+    {
+      "from": "source/ch03/gaussian/extend_large_n.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian/publish_larger_n.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian/publish_larger_n.py",
+      "to": "source/ch03/gaussian/radius_momentum_experiment.py"
+    },
+    {
+      "from": "source/ch03/gaussian/publish_larger_n.py",
+      "to": "source/ch03/gaussian/extend_large_n.py"
+    },
+    {
+      "from": "source/ch03/gaussian/radius_momentum_experiment.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian/run_ensemble.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian/verify.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian_quench/plot_aligned_comparison.py",
+      "to": "source/ch03/gaussian_quench/publish_comparison.py"
+    },
+    {
+      "from": "source/ch03/gaussian_quench/run_quench.py",
+      "to": "source/ch03/gaussian_quench/gaussian_core.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_congruence_complements.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_congruence_complements.py",
+      "to": "source/ch03/J_level8/compare_cubic_radius.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_congruence_complements.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/verify_original_bound.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/audit_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/energy_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_energy_source.py",
+      "to": "source/ch03/J_level8/fourpoint_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_radial.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/audit_radial.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/build_radial_sdp.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/build_radial_sdp.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/build_radial_sdp.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/check_moment_witness.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/check_moment_witness.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/close_exact_dynamics.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/close_exact_dynamics.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/compare_cubic_radius.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/compare_cubic_radius.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/compare_cubic_radius.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/compare_cubic_radius.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/compare_cubic_radius.py",
+      "to": "source/ch03/J_level8/verify_original_bound.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/normalized_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/dominant_recession.py",
+      "to": "source/ch03/J_level8/mosek_endpoint_check.py"
+    },
+    {
+      "from": "source/ch03/J_level8/drive_radial.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/eliminate_graded_kinematics.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/eliminate_graded_kinematics.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/energy_observables.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/energy_observables.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/energy_observables.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fast_kernel.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fast_kernel.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fast_kernel.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fermionic_kinematics.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fermionic_kinematics.py",
+      "to": "source/ch03/J_level8/rebuild_bosonic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/find_recession_witness.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/find_recession_witness.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/find_recession_witness.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/find_recession_witness.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/find_recession_witness.py",
+      "to": "source/ch03/J_level8/mosek_endpoint_check.py"
+    },
+    {
+      "from": "source/ch03/J_level8/finite_schur_lift.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/finite_schur_lift.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/finite_schur_lift.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/finite_schur_lift.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/finite_schur_lift.py",
+      "to": "source/ch03/J_level8/lift_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_observables.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_observables.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/fourpoint_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/lift_moment_witness.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/lift_moment_witness.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/lift_moment_witness.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/lift_moment_witness.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/lift_moment_witness.py",
+      "to": "source/ch03/J_level8/finite_schur_lift.py"
+    },
+    {
+      "from": "source/ch03/J_level8/mixed_path.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/mixed_path.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/mixed_path.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/mosek_endpoint_check.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_recession_faces.py",
+      "to": "source/ch03/J_level8/fast_kernel.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_stage_worker.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_stage_worker.py",
+      "to": "source/ch03/J_level8/submit_native_solver.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/dominant_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/normalized_recession.py",
+      "to": "source/ch03/J_level8/mosek_endpoint_check.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/partial_recession.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_radial.py",
+      "to": "source/ch03/J_level8/audit_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/compare_cubic_radius.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/fourpoint_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/prepare_sparse_geometry.py",
+      "to": "source/ch03/J_level8/retarget_observable.py"
+    },
+    {
+      "from": "source/ch03/J_level8/project_dual_face.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/project_dual_face.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/project_dual_face.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/rebuild_bosonic_kinematics.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/replay_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/recession_faces.py",
+      "to": "source/ch03/J_level8/mosek_endpoint_check.py"
+    },
+    {
+      "from": "source/ch03/J_level8/reduce_pencils.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/reduce_pencils.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/reduce_pencils.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/reduce_pencils.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/refine_recession_forms.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/refine_recession_forms.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/refine_recession_forms.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/refine_recession_forms.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/refine_recession_forms.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/replay_recession.py",
+      "to": "source/ch03/J_level8/find_recession_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/resolved_cascade.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/resolved_cascade.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retarget_observable.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retarget_observable.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retarget_observable.py",
+      "to": "source/ch03/J_level8/fourpoint_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/eliminate_graded_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/energy_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/retarget_observable.py"
+    },
+    {
+      "from": "source/ch03/J_level8/sparse_flow_worker.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/check_moment_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/close_exact_dynamics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/fermionic_kinematics.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/verify_original_bound.py",
+      "to": "source/ch03/J_level8/finite_schur_lift.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/accept_repair.py",
+      "to": "source/ch03/realtime_fit/prepare.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/accept_repair.py",
+      "to": "source/ch03/realtime_fit/collect.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/collect.py",
+      "to": "source/ch03/realtime_fit/prepare.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/repair_cones.py",
+      "to": "source/ch03/realtime_fit/compact.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/repair_cones.py",
+      "to": "source/ch03/realtime_fit/prepare.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/batch_worker.py",
+      "to": "source/ch03/realtime_fit/L8/prepare_input.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "to": "source/ch03/realtime_fit/L8/seed_codec.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "to": "source/ch03/realtime_fit/L8/compact.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/refine_certificate.py",
+      "to": "source/ch03/realtime_fit/repair_cones.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/solve_realtime_full.py",
+      "to": "source/ch03/realtime_fit/L8/compact.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/solve_realtime_manual_dual.py",
+      "to": "source/ch03/realtime_fit/L8/manual_dual.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/solve_realtime_manual_dual.py",
+      "to": "source/ch03/realtime_fit/L8/compact.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/basis.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/pairing.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/pairing.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/pairing.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/physical_model.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/physical_model.py",
+      "to": "source/ch04/full_color_rotation/representations.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/physical_model.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/physical_model.py",
+      "to": "source/ch04/full_color_rotation/pairing.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/preflight.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/sector_worker.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/source_supervisor.py",
+      "to": "source/ch04/full_color_rotation/sector_worker.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/source_worker.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/source_worker.py",
+      "to": "source/ch04/full_color_rotation/pairing.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/source_worker.py",
+      "to": "source/ch04/full_color_rotation/physical_model.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/source_worker.py",
+      "to": "source/ch04/full_color_rotation/sector_worker.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/basis.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/model.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/basis.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/model.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/moments.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/moments.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/model.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/moments.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/pairing.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/pairing.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/pairing.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/pairing.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/reduction.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/reduction.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/moments.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/reduction.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/pairing.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/reduction.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/problem.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/export-original-tensors.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/verify-encoded-fusion.py",
+      "to": "source/ch04/fusion_level10/finite_field.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_point_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_admission_rank.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_exact_gaps.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_packed_common_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_gram_audit_lib_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_integrity_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/build_physical_fixed_ward_gap.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/build_safe_sdp_chart_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/build_safe_sdp_chart_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/export_finite_forms_process_parallel.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/export_finite_form_strictness_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/extract_finite_forms_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v2.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/extract_finite_forms_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_basis.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_columns_mt.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/kmm7_point_specializer_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/prepare_finite_form_seed.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_point_specializer_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/prepare_modular_forms_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_point_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_worker_core16_guarded_v5.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_worker_core16_guarded_v5.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_point_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/select_finite_form_basis_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/validate_finite_form_transform.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py"
+    },
+    {
+      "from": "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
+      "to": "source/ch04/support/build_n8_fixed_dual_lift_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
+      "to": "source/ch04/support/reduce_n8_fixed_rows_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
+      "to": "source/ch04/support/check_n8_fixed_source_replay_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/build_n8_fixed_dual_lift_20261120.py",
+      "to": "source/ch04/support/reduce_n8_fixed_rows_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/check_n8_fixed_source_replay_20261120.py",
+      "to": "source/ch04/support/reduce_n8_fixed_rows_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/compile_n8_fixed_pencil_20261120.py",
+      "to": "source/ch04/support/reduce_n8_fixed_rows_20261120.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_form_rank_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_form_rank_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_form_rank_20261124.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_exact_q2_psd_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_exact_q2_psd_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/support/su3_formal_facial_reduction_20261125.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/support/su3_formal_ward_reduction_20261125.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/support/su3_fast_exact_kernel_20261126.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fast_formal_reduction_worker_20261126.py",
+      "to": "source/ch04/support/su3_formal_reduction_worker_20261125.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fixed_pencil_kernel_check_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fixed_pencil_kernel_check_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fixed_x2_specialization_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fixed_x2_specialization_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/problem.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_facial_reduction_20261125.py",
+      "to": "source/ch04/support/verify_su3_facial_exact_20261124.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_reduction_worker_20261125.py",
+      "to": "source/ch04/support/su3_formal_ward_reduction_20261125.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_reduction_worker_20261125.py",
+      "to": "source/ch04/support/su3_formal_facial_reduction_20261125.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_reduction_worker_20261125.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_formal_reduction_worker_20261125.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_gram_projection_worker_adaptive_20261121.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_original_audit_worker_20261126.py",
+      "to": "source/ch04/support/su3_original_cone_audit_math_20261126.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_original_audit_worker_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_original_audit_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/problem.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/support/su3_fixed_x2_specialization_20261126.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/support/su3_exact_equilibration_20261126.py"
+    },
+    {
+      "from": "source/ch04/support/su3_partial146_modular_worker_reuse_20261123.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_structured_reconstruction_audit_worker_20261126.py",
+      "to": "source/ch04/support/su3_independent_residue_audit_20261126.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/basis.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_project_20261124.py",
+      "to": "source/ch04/support/su3_full_20261121/__init__.py"
+    },
+    {
+      "from": "source/ch05/joint/compare_stages.py",
+      "to": "source/ch05/joint/combined.py"
+    },
+    {
+      "from": "source/ch05/joint/publish.py",
+      "to": "source/ch05/joint/combined.py"
+    },
+    {
+      "from": "source/ch05/joint/refine_stage_plot.py",
+      "to": "source/ch05/joint/combined.py"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-parametric-dual.py",
+      "to": "source/ch02/level10plus/reconstruct-parametric-original.py"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-parametric-dual.py",
+      "to": "source/ch02/level10plus/parametric-elimination.py"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-parametric-dual.py",
+      "to": "source/ch02/level10plus/audit-plus-dual-psd.wls"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-parametric-original-primal.wls",
+      "to": "source/ch02/level10plus/next-common.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-parametric-original-primal.wls",
+      "to": "source/ch02/level9_joint_square/native-psd-certificate.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-plus-dual-psd.wls",
+      "to": "source/ch02/level10plus/next-common.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/audit-plus-dual-psd.wls",
+      "to": "source/ch02/level9_joint_square/native-psd-certificate.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/next-common.wl",
+      "to": "source/ch02/level9_joint_square/assembly-common.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/next-common.wl",
+      "to": "source/ch02/level10plus/export-common.wl"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-common-model.py",
+      "to": "source/ch02/level10plus/parametric-elimination.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-common-model.py",
+      "to": "source/ch02/level10plus/product-linear-consequences.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-crt.py",
+      "to": "source/ch02/level10plus/crt-reconstruction.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-elimination.py",
+      "to": "source/ch02/level10plus/incremental-algebra.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-elimination.py",
+      "to": "source/ch02/level10plus/parametric-crt.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-lift.py",
+      "to": "source/ch02/level10plus/incremental-algebra.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-symbolic-finalize.py",
+      "to": "source/ch02/level10plus/parametric-elimination.py"
+    },
+    {
+      "from": "source/ch02/level10plus/parametric-symbolic-finalize.py",
+      "to": "source/ch02/level10plus/parametric-rational-library.py"
+    },
+    {
+      "from": "source/ch02/level10plus/product-linear-consequences.py",
+      "to": "source/ch02/level10plus/incremental-algebra.py"
+    },
+    {
+      "from": "source/ch02/level10plus/run-parametric-physical-gap-sdpb.py",
+      "to": "source/ch02/level10plus/audit-physical-sdpa-state.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/assembly-common.wl",
+      "to": "source/common/largeN_frozen/common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/assembly-common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/export-common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/exact-radical-export.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/admitted-math.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/native-psd-certificate.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/point_config.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/modular-exact.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/reduced-sdpb.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/native9_phase_fold.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-assemble.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-model.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-seed.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-solve.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-audit.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-audit-psd.wls"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/build-xy-square.py",
+      "to": "source/ch02/level9_joint_square/joint-extrapolate.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/export-native9-polynomial.wls",
+      "to": "source/ch02/level9_joint_square/assembly-common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/export-native9-polynomial.wls",
+      "to": "source/ch02/level9_joint_square/export-common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/export-native9-polynomial.wls",
+      "to": "source/ch02/level9_joint_square/exact-radical-export.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-assemble.py",
+      "to": "source/ch02/level9_joint_square/modular-exact.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-audit-psd.wls",
+      "to": "source/ch02/level9_joint_square/assembly-common.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-audit-psd.wls",
+      "to": "source/ch02/level9_joint_square/native-psd-certificate.wl"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-eliminate.py",
+      "to": "source/ch02/level9_joint_square/crt-reconstruction.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-eliminate.py",
+      "to": "source/ch02/level9_joint_square/modular-exact.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-model.py",
+      "to": "source/ch02/level9_joint_square/reduced-sdpb.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-model.py",
+      "to": "source/ch02/level9_joint_square/native9_phase_fold.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-model.py",
+      "to": "source/ch02/level9_joint_square/joint-seed.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-project-physical.py",
+      "to": "source/ch02/level9_joint_square/joint-assemble.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/joint-project-physical.py",
+      "to": "source/ch02/level9_joint_square/joint-audit.py"
+    },
+    {
+      "from": "source/ch02/level9_joint_square/reduced-sdpb.py",
+      "to": "source/ch02/level9_joint_square/modular-exact.py"
+    },
+    {
+      "from": "source/ch02/static_standard/assemble_allp80_model.wls",
+      "to": "source/ch02/static_standard/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/assemble_allp80_model.wls",
+      "to": "source/ch02/static_standard/gauss-level8-noqward-checkpoint.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/assemble_allp80_model.wls",
+      "to": "source/ch02/static_standard/P80NumericExport.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.py",
+      "to": "source/ch02/static_standard/bfss-static-unified-level7-x2-affine-template.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.py",
+      "to": "source/ch02/static_standard/solve_bfss_level7_primal_native_mosek.py"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.py",
+      "to": "source/ch02/static_standard/solve_bfss_level7_lower_native_mosek.py"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.py",
+      "to": "source/ch02/static_standard/assemble_allp80_model.wls"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.py",
+      "to": "source/ch02/static_standard/build_templates.wls"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.wls",
+      "to": "source/ch02/static_standard/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.wls",
+      "to": "source/ch02/static_standard/gauss-level8-noqward-checkpoint.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/build_templates.wls",
+      "to": "source/ch02/static_standard/bfss-static-unified-level7-x2-affine-template.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/export_point.wls",
+      "to": "source/ch02/static_standard/P80NumericExport.wl"
+    },
+    {
+      "from": "source/ch02/static_standard/verify_run.py",
+      "to": "source/ch02/static_standard/finite_primal_solver.py"
+    },
+    {
+      "from": "source/ch02/static_standard/verify_run.py",
+      "to": "source/ch02/static_standard/solve_bfss_level7_primal_native_mosek.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/align_full_exact_basis.wls",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/assemble_full_exact.wls",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_exact_loworder.wls",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_exact_loworder.wls",
+      "to": "source/ch03/realtime_fit/L6/bfss-vector-force-channels.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_full_exact_block.wls",
+      "to": "source/ch02/thermal_eeb/full-exact-20261019/exact_context.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_full_exact_block.wls",
+      "to": "source/ch03/realtime_fit/L6/bfss-vector-force-channels.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_full_exact_block.wls",
+      "to": "source/ch02/thermal_eeb/full-exact-20261019/hamiltonian_actions_exact.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_full_exact_block.wls",
+      "to": "source/ch02/thermal_eeb/full-exact-20261019/grouped_contractions.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/build_full_exact_kinematics.wls",
+      "to": "source/ch02/thermal_eeb/full-exact-20261019/exact_context.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/full-exact-20261019/exact_context.wl",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/full-exact-20261019/exact_context.wl",
+      "to": "source/ch02/thermal_eeb/full-exact-20261019/analytic_2s6v_exact.wl"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/solve_workpoint.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/project_dual.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/lift_reuse_solution.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/refine_original_certificate.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/gmp-full-20261020/multicore/hpc/audit_point.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/repair_primal.py"
+    },
+    {
+      "from": "source/ch02/thermal_eeb/temperature-scan-20261025/run_point.py",
+      "to": "source/ch02/thermal_eeb/temperature-scan-20261025/polish_source_dual.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/assembly-common.wl",
+      "to": "source/common/largeN_frozen/common.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "to": "source/ch02/thermal_level10/assembly-common.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "to": "source/ch02/thermal_level10/export-common.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "to": "source/ch02/thermal_level10/exact-radical-export.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "to": "source/ch02/thermal_level10/parametric-encoding.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/export-parametric-full769.wls",
+      "to": "source/ch02/thermal_level10/complex-affine.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/higher_exact_component.py",
+      "to": "source/ch02/thermal_level10/modular-exact.py"
+    },
+    {
+      "from": "source/ch02/thermal_level10/runtime-v4.wl",
+      "to": "source/ch02/thermal_level10/tn-backend-bondorder.wl"
+    },
+    {
+      "from": "source/ch02/thermal_level10/tn-backend-bondorder.wl",
+      "to": "source/ch02/thermal_level10/branch-invariants.wl"
+    },
+    {
+      "from": "source/ch02/thermal_reference/plot_reference.py",
+      "to": "source/ch02/thermal_reference/plot_blackhole_strings.py"
+    },
+    {
+      "from": "source/ch03/gaussian/publish_larger_n.py",
+      "to": "source/ch03/gaussian/extend_large_n.py"
+    },
+    {
+      "from": "source/ch03/gaussian/publish_larger_n.py",
+      "to": "source/ch03/gaussian/gaussian_bfss.py"
+    },
+    {
+      "from": "source/ch03/gaussian_quench/run_quench.py",
+      "to": "source/ch03/gaussian_quench/gaussian_core.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/reduce_pencils.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/find_recession_witness.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/refine_recession_forms.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/project_dual_face.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/replay_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/partial_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/complete_faces.py",
+      "to": "source/ch03/J_level8/dominant_recession.py"
+    },
+    {
+      "from": "source/ch03/J_level8/drive_radial.py",
+      "to": "source/ch03/J_level8/audit_energy_source.py"
+    },
+    {
+      "from": "source/ch03/J_level8/drive_radial.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/drive_radial.py",
+      "to": "source/ch03/J_level8/audit_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/fourpoint_observables.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/complete_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/drive_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/audit_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/fourpoint_pipeline.py",
+      "to": "source/ch03/J_level8/retarget_observable.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/drive_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/prepare_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/audit_radial.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/exact_qsqrt2.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_cache_pipeline.py",
+      "to": "source/ch03/J_level8/complete_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/native_stage_worker.py",
+      "to": "source/ch03/J_level8/native_recession_faces.py"
+    },
+    {
+      "from": "source/ch03/J_level8/retime_source.py",
+      "to": "source/ch03/J_level8/build_radial_sdp.py"
+    },
+    {
+      "from": "source/ch03/J_level8/sparse_flow_worker.py",
+      "to": "source/ch03/J_level8/fourpoint_pipeline.py"
+    },
+    {
+      "from": "source/ch03/J_level8/sparse_flow_worker.py",
+      "to": "source/ch03/J_level8/retime_source.py"
+    },
+    {
+      "from": "source/ch03/J_level8/sparse_flow_worker.py",
+      "to": "source/ch03/J_level8/prepare_sparse_geometry.py"
+    },
+    {
+      "from": "source/ch03/J_level8/sparse_flow_worker.py",
+      "to": "source/ch03/J_level8/reduce_pencils.py"
+    },
+    {
+      "from": "source/ch03/J_level8/submit_native_solver.py",
+      "to": "source/ch03/J_level8/native_cache_pipeline.py"
+    },
+    {
+      "from": "source/ch03/J_level8/submit_native_solver.py",
+      "to": "source/ch03/J_level8/cluster_runtime.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/accept_repair.py",
+      "to": "source/ch03/realtime_fit/L8/audit_raw_identity.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/accept_repair.py",
+      "to": "source/ch03/realtime_fit/L8/replay_realtime.wls"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/replay_realtime.wls"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/audit_raw_identity.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/refine_certificate.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/repair_cones.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/compact.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/solve_realtime_full.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/solve_realtime_manual_dual.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/L8/manual_dual.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/portable_prepare.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/cluster_audit_worker.py",
+      "to": "source/ch03/realtime_fit/prepare.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/all.wls",
+      "to": "source/ch03/realtime_fit/L8/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/batch_worker.py",
+      "to": "source/ch03/realtime_fit/L8/solve_realtime_full.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/batch_worker.py",
+      "to": "source/ch03/realtime_fit/L8/solve_realtime_manual_dual.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/nested.wls",
+      "to": "source/ch03/realtime_fit/L6/bfss-all-irrep-dynamics-level6.wl"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/nested.wls",
+      "to": "source/ch03/realtime_fit/L8/bfss-all-irrep-dynamics-level8.wl"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "to": "source/ch03/realtime_fit/L8/reduce_orthonormal.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "to": "source/ch03/realtime_fit/L8/assemble_native.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/prepare_input.py",
+      "to": "source/ch03/realtime_fit/L8/prepare_terminal_lift.py"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/vector.wls",
+      "to": "source/ch03/realtime_fit/L8/bfss-vector-force-channels.wl"
+    },
+    {
+      "from": "source/ch03/realtime_fit/L8/vector.wls",
+      "to": "source/ch03/realtime_fit/L8/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/basis.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/kinematics.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/basis.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/model.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/audit-repaired-contact-pencil-20261130.py",
+      "to": "source/ch04/fusion_level10/full-contact-arithmetic.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/audit-repaired-contact-pencil-20261130.py",
+      "to": "source/ch04/fusion_level10/rational-fusion-kernel-v3.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/block-metric-factor.py",
+      "to": "source/ch04/fusion_level10/block-q4-gauge.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/complete-contact-map.py",
+      "to": "source/ch04/fusion_level10/exact-q4-v2.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/complete-contact-map.py",
+      "to": "source/ch04/fusion_level10/materialize-radical-gauge-v2.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/complete-contact-map.py",
+      "to": "source/ch04/fusion_level10/prove-radical-gauge.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/exact-recursive-q4.py",
+      "to": "source/ch04/fusion_level10/exact-q4-v2.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/export-original-tensors.py",
+      "to": "source/ch04/full_color_rotation/physical_model.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/fermion-map-arithmetic.py",
+      "to": "source/ch04/fusion_level10/exact-q4-v2.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/fermion-map-arithmetic.py",
+      "to": "source/ch04/fusion_level10/verify-encoded-fusion.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-contact-arithmetic.py",
+      "to": "source/ch04/fusion_level10/fermion-map-arithmetic.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-404-20261130.py",
+      "to": "source/ch04/fusion_level10/mixed-projector-core.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-404-20261130.py",
+      "to": "source/ch04/fusion_level10/exact-q4-v2.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-404-20261130.py",
+      "to": "source/ch04/fusion_level10/verify-encoded-fusion.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-404-20261130.py",
+      "to": "source/ch04/fusion_level10/block-metric-factor.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-grade-20261130.py",
+      "to": "source/ch04/fusion_level10/exact-recursive-q4.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-gram-grade-20261130.py",
+      "to": "source/ch04/fusion_level10/finite_field.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-moment-ward-character-worker.py",
+      "to": "source/ch04/fusion_level10/moment-character-core.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/full-moment-ward-seeds.py",
+      "to": "source/ch04/fusion_level10/moment-character-core.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/fusion-exterior-kernel.py",
+      "to": "source/ch04/fusion_level10/fusion-point-kernel.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/fusion-point-kernel.py",
+      "to": "source/ch04/fusion_level10/verify-encoded-fusion.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/moment-character-seeds.py",
+      "to": "source/ch04/fusion_level10/moment-character-core.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/moment-character-worker.py",
+      "to": "source/ch04/fusion_level10/moment-character-core.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/rational-fusion-kernel-v3.py",
+      "to": "source/ch04/fusion_level10/fusion-exterior-kernel.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/rebuild-contact-pencils-20261130.py",
+      "to": "source/ch04/fusion_level10/complete-contact-map.py"
+    },
+    {
+      "from": "source/ch04/fusion_level10/repair-contact-channel-identity-20261130.py",
+      "to": "source/ch04/fusion_level10/complete-contact-map.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/verify_release.py",
+      "to": "source/ch04/su3_level10_finite_norm/tail/tail_kernel.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/verify_release.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_maximum_contract_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/verify_release.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_integrity_v1.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/prepare_numeric_export.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/remap_sdpa.cpp"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v4.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_worker_core16_guarded_v5.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v3.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/select_finite_form_basis_v2.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/modular_form_pivots.cpp"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/validate_finite_form_transform.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/export_finite_form_strictness_v2.py"
+    },
+    {
+      "from": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_converter_v1.py",
+      "to": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_input_v1.cpp"
+    },
+    {
+      "from": "source/ch04/support/component_context.wls",
+      "to": "source/common/static_wolfram/BFSSFiniteNBootstrap.wl"
+    },
+    {
+      "from": "source/ch04/support/rebuild_finiteN_aux_20261122.wls",
+      "to": "source/ch04/support/component_context.wls"
+    },
+    {
+      "from": "source/ch04/support/rebuild_finiteN_aux_20261122.wls",
+      "to": "source/ch04/support/n8_fixed_ward_basis_20261120.wl"
+    },
+    {
+      "from": "source/ch04/support/rebuild_finiteN_aux_20261122.wls",
+      "to": "source/ch04/support/n8_fixed_gram_basis_20261120.wl"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/support/su3_cached_backmap_crt_20261124.py",
+      "to": "source/ch04/full_color_rotation/pairing.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/basis.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/pairing.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/physical_model.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/moments.py"
+    },
+    {
+      "from": "source/ch04/support/su3_ward_inputs_20261124.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/reduction.py"
+    },
+    {
+      "from": "source/ch05/joint/combined.py",
+      "to": "source/ch05/inverse_square/verify.py"
+    },
+    {
+      "from": "source/ch05/joint/combined.py",
+      "to": "source/ch05/three_moment/optimize_and_verify.py"
+    },
+    {
+      "from": "source/ch05/joint/refine_stage_plot.py",
+      "to": "source/ch05/three_moment/explore.py"
+    },
+    {
+      "from": "source/common/largeN_frozen/common.wl",
+      "to": "source/common/largeN_frozen/source/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/common/largeN_frozen/common.wl",
+      "to": "source/common/largeN_frozen/worker.wl"
+    },
+    {
+      "from": "source/common/largeN_frozen/worker.wl",
+      "to": "source/common/largeN_frozen/common.wl"
+    },
+    {
+      "from": "source/common/static_wolfram/BFSSFiniteNBootstrap.wl",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "source/common/static_wolfram/BFSSFiniteNBootstrap.wl",
+      "to": "source/common/static_wolfram/q-level6-checkpoint-v2.wl"
+    },
+    {
+      "from": "source/common/static_wolfram/BFSSFiniteNBootstrap.wl",
+      "to": "source/common/static_wolfram/q-level7-generation-result.wl"
+    },
+    {
+      "from": "source/common/static_wolfram/BFSSUngaugedKMSBootstrap.wl",
+      "to": "source/common/static_wolfram/BFSSGroundStateBootstrap.wl"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/prepare.py"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/portable_prepare.py"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/L8/seed_codec.py"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/collect.py"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/accept_repair.py"
+    },
+    {
+      "from": "tools/materialize_realtime.py",
+      "to": "source/ch03/realtime_fit/plot_current_bounds.py"
+    },
+    {
+      "from": "source/ch04/support/su3_exact_q2_psd_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/sdp.py"
+    },
+    {
+      "from": "source/ch04/support/su3_fixed_x2_specialization_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/sdp.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_original_audit_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/sdp.py"
+    },
+    {
+      "from": "source/ch04/support/su3_kbound_worker_20261126.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/sdp.py"
+    },
+    {
+      "from": "source/ch04/full_color_rotation/vendor/bfss/sdp.py",
+      "to": "source/ch04/full_color_rotation/vendor/bfss/problem.py"
+    }
+  ],
+  "workflows": "CALCULATIONS.json",
+  "dependency_audit": "DEPENDENCIES.json",
+  "curation_report": "CURATION_REPORT.json"
+}

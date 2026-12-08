@@ -1,0 +1,178 @@
+{
+  "ClusterTime": "2026-11-26T22:15:54.228388",
+  "Model": "same-source exact native9",
+  "Points": [
+    {
+      "X2": "0.355",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "L9-scan-upper-solve-16915922.err",
+        "phase1-positive-solve-16918044.err",
+        "L9-scan-lower-solve-16915911.err",
+        "phase1-validate-16917755.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.35525",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "fresh-native-modular-rank-16917861-4294967294.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.355375",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "fresh-native-modular-rank-16917895-4294967294.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.3554375",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "fresh-native-modular-rank-16917929-4294967294.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.3555",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "phase1-validate-16917750.err",
+        "phase1-positive-solve-16918057.err",
+        "L9-scan-upper-solve-16915889.err",
+        "L9-scan-lower-solve-16915878.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.35575",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "overlap-native-exact-128-16918082.err",
+        "cached-symbolic-specialization-157-16918080.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.3559",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "cached-symbolic-specialization-157-16918087.err",
+        "overlap-native-exact-128-16918089.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.35598",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "cached-symbolic-specialization-157-16918094.err",
+        "overlap-native-exact-128-16918096.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.35599",
+      "Lower": null,
+      "Upper": null,
+      "KBoundPairPassed": false,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "overlap-native-exact-128-16918103.err",
+        "cached-symbolic-specialization-157-16918101.err"
+      ],
+      "Phase1Classification": "stopped-by-user",
+      "NumericallyFeasible": false,
+      "NumericallyExcluded": false,
+      "StoppedByUser": true
+    },
+    {
+      "X2": "0.356",
+      "Lower": "0.485853311705018229915694890903178749692870711650275042377014584175644000379801529518948673191524712202576177901057065978254870776324471286054150595835878119072667490008447374759353162959762659442869658817433104970023754100848244561384962489337912014842783682820499885605315175682963683163878969374745949501925043610733304893611182391766276342531295925184195701844474994650813729995412069117281654965793313082252848682446753781979686486183456370450875243672242039355475150213733696240440595007657422869149455325249752809400252603351621755478923532330240778445458499402894738377578617966268726113337654",
+      "Upper": "0.497975294168264577909227778093757623849791319979886021309266563552264348475168162577680937307912713366756785057813838239370266926919865301955280351030181868871511528982461731094284095527452175320470410796000845257430176783807868652145263112230063708140063268171511292634420389790820484700310234634742477024209460053104084413969441867469613668108318127870141925163340113160526804541150800121751028580331589871529547663174292666942829251061151164416335510856027028160355400392152982754756291238823174601686714411035410291563112903286865997531938726551555295483273713942688223414075064743772146182455520",
+      "KBoundPairPassed": true,
+      "AllocatedCPUs": 0,
+      "ErrorLogs": [
+        "phase1-validate-16917745.err",
+        "phase1-positive-solve-16918052.err"
+      ],
+      "Phase1Classification": "stopped-after-K-bounds-passed",
+      "LowerAudit": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\native9-minimum-x2-20261126\\results\\x0p356-lower-validated-result.json",
+      "UpperAudit": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\native9-minimum-x2-20261126\\results\\x0p356-upper-validated-result.json",
+      "Width": "0.012121982463246347993532887190578874156920608329610978932251979376620348095366633",
+      "NumericallyFeasible": true,
+      "NumericallyExcluded": false,
+      "StoppedByUser": false
+    }
+  ],
+  "PreviousSmallestFeasibleKPair": {
+    "X2": "0.3565",
+    "Lower": "0.482290216217815966353763358115776997310862746367033439845577287188500316535326788523554612781978010663099919847222804269014937295013546587297197314660377571828887094305437198505356659395171027017632109601387824127982469732407166634216235606969379775407468889402326267931802228368684871485861278029906349346748726884233616109078303684979613868773388612349789076600861420198652776929742262410828685578886580273683708520143597585658984572407965704842922281545437131304498961835269322283555635223478273569568258561063281700817955104712180656131668092658797589509149927201391507430459574794144636175536606",
+    "Upper": "0.500380338785967264791115699541475590564092005843608501864494106128113498853401145309076843917854481291467720801061533188198077244677070678917101944554560350876436018404790924032017990475619343388660883495795780255544708736168934789642969917368068249048271755891069291182385927415941037541078188136115249620660783632897140108372240513812445814372948733402484458742584529937090447247188021726883496173811689060498178678959153474835001001249761922520772854941042910414222588104806379463901698802383398595242787075872347899927871636829908330464212453612974292485813173409969022218246853643435658338453894",
+    "Passed": true,
+    "AllocatedCPUs": 0,
+    "Errors": {},
+    "LowerAudit": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p3565-lower-validated-result.json",
+    "UpperAudit": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p3565-upper-validated-result.json",
+    "Width": "0.01809012256815129843735234143"
+  },
+  "LowestVerifiedFeasibleSample": "0.356",
+  "LargestNumericallyExcludedSampleBelowIt": null,
+  "KAbsoluteNumericalAcceptanceTolerance": "1e-7",
+  "ExactOrIntervalCertificate": false,
+  "GlobalMinimumProved": false,
+  "BoundaryIntervalInterpretation": "Sampled lower boundary of the currently investigated branch; a global minimum or absence of a disconnected feasible interval is not proved.",
+  "CompletedRequestedScope": true
+}

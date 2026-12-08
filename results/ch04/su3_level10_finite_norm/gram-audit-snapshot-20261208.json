@@ -1,0 +1,129 @@
+{
+  "SourceFile": "kmm7-monitor-latest.json",
+  "SourceSHA256": "daa1aa072eddb70440c2336e9061e2aefd766d748ea795ff26f0dff70bab9ed2",
+  "ObservedTime": "2026-12-08T10:19:37.637913+00:00",
+  "Audit": {
+    "Points": [
+      {
+        "Point": "0.320",
+        "SourceJobID": "17225754",
+        "LastLoggedIteration": 231,
+        "Generation": 217,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "d9d52f34a1e64a8c39b3becec4452e246212a1e7f04a3420fd182513bfd78b2b",
+        "ResultDigestSHA256": "a44b38fcf219a3fd7363981a5f8f1796a8d22bcc1e7a50341e405698bab983c4"
+      },
+      {
+        "Point": "0.325",
+        "SourceJobID": "17224293",
+        "LastLoggedIteration": 265,
+        "Generation": 263,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "871ceaf93f78aeeff09d0fc835ce472a3a566750fc684b8c81d74d2d666da7fe",
+        "ResultDigestSHA256": "ce206cbd52a7fc3d1aa1f35154e24ff1d5b06f54180250fa1f89653bde7d80ff"
+      },
+      {
+        "Point": "0.330",
+        "SourceJobID": "17226954",
+        "LastLoggedIteration": 137,
+        "Generation": 117,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "66500767dee9fe20fb6ea2e2de9bfcfadd644e795db6f3c9ac3d8a3116952642",
+        "ResultDigestSHA256": "21007ddc2eff55d2285217bf1bc4eae0b52eb37d7a2f1ba91b9d70cf84729f02"
+      },
+      {
+        "Point": "0.335",
+        "SourceJobID": "17226858",
+        "LastLoggedIteration": 411,
+        "Generation": 412,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "6a40bdee94d42dfd8b05d9ec03a09eff82a0b4684af4157e99efe0162567cb36",
+        "ResultDigestSHA256": "59e7cb55c55eb9b7651380ec729a847f09b349fe28c0ccc7bba72b8639dc6d4f"
+      },
+      {
+        "Point": "0.375",
+        "SourceJobID": "17226952",
+        "LastLoggedIteration": 238,
+        "Generation": 223,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "57c8864822cbfe3703eb89d98e7dcf47b5f1aab4bc75d519d294c5a1bd4e4002",
+        "ResultDigestSHA256": "a5f26c5c364040a06727da3e9562e037559d14ac0696c40ee324ccbb2d0318ff"
+      },
+      {
+        "Point": "0.450",
+        "SourceJobID": "17226951",
+        "LastLoggedIteration": 120,
+        "Generation": 65,
+        "Checked": 348,
+        "Positive": 346,
+        "NegativeBlocks": [
+          83,
+          88
+        ],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "a068160e0611ceb16dff69326ad9b47bbd201c6092694c1a12bf43c34f946f9b",
+        "ResultDigestSHA256": "689385319e9508e7aa0b8e2f94f2ba62b8e384279f262105af898b886fa69af2"
+      },
+      {
+        "Point": "0.550",
+        "SourceJobID": "17226953",
+        "LastLoggedIteration": 150,
+        "Generation": 136,
+        "Checked": 348,
+        "Positive": 348,
+        "NegativeBlocks": [],
+        "UncertainBlocks": [],
+        "NativeXNegativeBlocks": [],
+        "ReplayDisagreement": [],
+        "WorkerErrors": [],
+        "SourceProofSHA256": "5e44952e2cbb3717a5d822b6d47b3143e29e15ddb929d8a9d7ac554b50c0c2b5",
+        "ResultDigestSHA256": "765184456b5f48ca62b619a45c3b52997a6e479dd7e401dc9ae3dd6fef99f95b"
+      }
+    ],
+    "Preparation": {
+      "Alive": false,
+      "Stage": "completed-frozen-source-audit"
+    },
+    "InitialStderr": "",
+    "BatchStderr": "",
+    "FrozenSourceAuditComplete": true,
+    "FrozenEvidenceObservedAtUTC": "2026-12-08T03:14:14.677331+00:00",
+    "EvidenceSummarySHA256": "6be313cb106c47c5164159aa2b2153f0f3c86c8245925e06b6f77efa0f18bb6d",
+    "Scope": "Completed frozen source states only; not current iterates or certified bounds",
+    "Jobs": []
+  },
+  "Note": "Historical checkpoint Gram replay. Positive primal blocks alone do not certify a dual bound or convergence."
+}

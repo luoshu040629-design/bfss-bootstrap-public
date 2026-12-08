@@ -1,0 +1,884 @@
+{
+  "KnownFeasibleX2": 0.357,
+  "Scope": "Necessary frozen partial Level9 relaxation of the whole smaller-x2 interval",
+  "AuditThreshold": 1e-07,
+  "Relaxation": {
+    "InheritedBlocks": 19,
+    "LiftedProducts": 8,
+    "LiftedProductVariableIndices": [
+      1,
+      8,
+      9,
+      10,
+      2528,
+      2535,
+      2536,
+      2537
+    ],
+    "FixedProductVariableIndices": [
+      2,
+      3,
+      4,
+      2529,
+      2530,
+      2531
+    ],
+    "FixedProductAnchorRows": [
+      1,
+      619,
+      3,
+      8891,
+      9509,
+      8893
+    ],
+    "Variables": 24160,
+    "EqualityRows": 70082,
+    "ProductEqualityRows": 31,
+    "ProductLocalizerBlocks": 6,
+    "OriginalBlocks": 24,
+    "IncludesFrozenNativeLevel9": true,
+    "Interval": [
+      0,
+      0.357
+    ],
+    "SquareEpigraphAndSecant": true,
+    "AllInheritedConstraintsRetained": true,
+    "BoundsOriginalFamilyOnlyAfterDualAudit": true
+  },
+  "Status": "finished-x2-relaxation",
+  "Bounds": {},
+  "Attempts": {},
+  "ModelSourceRun": "20261116-111220-18624",
+  "OptimizationCheckpoint": "20261116-120807-85033",
+  "SolverReturnCode": 0,
+  "RelaxationAudit": {
+    "Status": "original-coordinate-audit-complete",
+    "AuditThreshold": 1e-07,
+    "AuditScope": "Every equation and PSD block of saved partial Level 9 snapshot",
+    "EligibleSolverStatus": true,
+    "PrimalCompletion": [],
+    "DualCandidateCorrections": [],
+    "OriginalVariables": 24160,
+    "OriginalEqualities": 70113,
+    "OriginalPSDBlocks": 34,
+    "OriginalMomentMaxAbsolute": 2.960479366746314e+132,
+    "EqualityMultiplierMaxAbsolute": 1.5876935717873362e+16,
+    "PrimalK": 0.35598191502565796,
+    "DualCandidateK": 0.35598191503665816,
+    "SignedGap": -1.1000195249346563e-11,
+    "AuditMetrics": {
+      "EqualityMaxAbsolute": 1.8740545312328122e-16,
+      "PrimalPSDViolation": 1.9453327056048397e-28,
+      "DualStationarityMaxAbsolute": 6.097789600235019e-22,
+      "DualPSDViolation": 0.0,
+      "DualSymmetryMaxAbsolute": 0.0,
+      "GapAbsolute": 1.1000195249346563e-11,
+      "ComplementarityAbsoluteTraceSum": 6.195748967369174e-12
+    },
+    "PassedSavedModelAudit": true,
+    "AcceptedNumericalBound": 0.35598191503665816,
+    "ComplementarityTraceByBlock": [
+      5.6039713890663873e-14,
+      9.835515076236218e-14,
+      8.945723089393728e-14,
+      7.016207061506978e-14,
+      9.291898660548442e-14,
+      7.827511349549131e-14,
+      4.472862927357815e-14,
+      6.131628030894856e-14,
+      2.236948885922431e-14,
+      6.13201089530818e-14,
+      1.6773225734150562e-14,
+      3.354647757951295e-14,
+      1.67732323334737e-14,
+      3.336110986088781e-14,
+      5.591080208364388e-15,
+      1.677891201676856e-14,
+      1.0996600275310631e-14,
+      5.591079594609508e-15,
+      1.1182159193472151e-14,
+      2.8252758817480287e-12,
+      1.8346654131645694e-12,
+      4.415031338922542e-13,
+      1.903926688936188e-13,
+      3.354647768270693e-14,
+      2.7955398062471363e-15,
+      2.7955403304808162e-15,
+      4.243359893748943e-15,
+      2.7955403431145057e-15,
+      5.591079592370516e-15,
+      4.2433610557293494e-15,
+      5.59107960671034e-15,
+      5.591080649246369e-15,
+      5.59107960671034e-15,
+      5.591080649246369e-15
+    ],
+    "ComplementaritySignedSum": 6.195748967369174e-12,
+    "ComplementarityCancellationAmount": 0.0,
+    "PrimalMinimumEigenvalueByBlock": [
+      -1.2407175142397898e-174,
+      -2.0774687101181908e-47,
+      0.04063468385525263,
+      3.886185698322535e-08,
+      5.557374700014137e-10,
+      1.7590609747696038,
+      6.264654424770221,
+      2.4955645378582814,
+      105336566809.50914,
+      36.40848866844864,
+      72.9925193234058,
+      53.067531471703404,
+      32169.640708524006,
+      167.6924261175211,
+      3.2869309496392263e+24,
+      90844420011.76581,
+      74.62042264176317,
+      218.9177424838699,
+      1622.9437622142248,
+      -1.9453327056048397e-28,
+      1.1671059603025916e-10,
+      16.04959266114472,
+      1.442881816173686e-09,
+      454.5642356745867,
+      0.35598191502565796,
+      0.0010180849743420383,
+      2.392986375281758e-14,
+      0.00036241983879816434,
+      0.2560646795547661,
+      1.2768974715990679e-13,
+      1.1405081144282556,
+      0.003261778549183479,
+      1.1405081144282556,
+      0.003261778549183479
+    ],
+    "DualMinimumEigenvalueByBlock": [
+      1.7927220049852706e-39,
+      1.4980980873291317e-30,
+      6.661024814799746e-22,
+      2.8337728370512102e-40,
+      1.327438071991246e-28,
+      3.746933754466005e-22,
+      8.47116488353778e-18,
+      1.3358652395876081e-22,
+      1.0872967436401532e-30,
+      3.0698343493031284e-27,
+      4.579585905897056e-22,
+      1.1867606707394657e-19,
+      7.037928247117717e-20,
+      6.371941043879734e-27,
+      8.505016220340841e-40,
+      3.4235924788315064e-28,
+      3.1170236462348163e-24,
+      1.2769818314341208e-17,
+      3.3472316275888045e-19,
+      5.582516562159757e-45,
+      1.0101429224103228e-45,
+      6.014071428122133e-46,
+      2.358446505614313e-44,
+      3.346088905425351e-19,
+      7.853038843407658e-15,
+      2.7458811405084343e-12,
+      2.481124070979053e-15,
+      7.713541158190774e-12,
+      6.916349425561533e-16,
+      2.8830016120123116e-13,
+      8.853687975097517e-16,
+      4.344373414163701e-13,
+      8.853687975097517e-16,
+      4.344373414163701e-13
+    ],
+    "EqualityWeightedResidualAbsSum": 2.3989810114447e-23,
+    "StationarityWeightedResidualAbsSum": 2.293156182181972e-08,
+    "SpectrumImaginaryMax": 1.9330858007758e-309,
+    "CandidateDecimalParser": "exact-literal-then-adaptive-rounding",
+    "AuditPrecisionDigits": 366,
+    "MachinePrecisionCandidateValues": 0,
+    "IntervalArithmeticCertificate": false,
+    "SpectrumVerification": [
+      {
+        "Dimension": 24,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 2.846e-321,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 24,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 42,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 42,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 32,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 32,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 26,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 1.85e-320,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 26,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 34,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 34,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 28,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 28,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 16,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 16,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 22,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 22,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 8,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 8,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 22,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 22,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 6.6e-322,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 6,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 4,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 4,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 4,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 4,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 88,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 7.8090393233e-314,
+        "SpectrumAgreementAbsolute": 2.202427421559845e-307,
+        "ImaginaryMax": 9.89698783828335e-310
+      },
+      {
+        "Dimension": 88,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 100,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 4.7327511149e-313,
+        "SpectrumAgreementAbsolute": 2.3741136789669666e-308,
+        "ImaginaryMax": 2.0067887273767e-310
+      },
+      {
+        "Dimension": 100,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 42,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 3.08751506324e-313,
+        "SpectrumAgreementAbsolute": 1.8611388824056013e-308,
+        "ImaginaryMax": 1.9330858007758e-309
+      },
+      {
+        "Dimension": 42,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 48,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 4.24813389e-315,
+        "SpectrumAgreementAbsolute": 1.522216088918289e-308,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 48,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 12,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 1,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      },
+      {
+        "Dimension": 2,
+        "PrecisionDigits": [
+          326,
+          346
+        ],
+        "InputRoundingRadius": 0.0,
+        "SpectrumAgreementAbsolute": 0.0,
+        "ImaginaryMax": 0.0
+      }
+    ]
+  },
+  "RelaxedPrimalSquareExcess": 2.6950663922775675e-14,
+  "AcceptedRelaxationLowerX2": 0.35598191503665816,
+  "AuditRunID": "20261116-122452-76604",
+  "CertificateRemotePath": "local-control/runs/20261116-122452-76604/x2-lower/original-candidate.json"
+}

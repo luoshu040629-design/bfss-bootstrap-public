@@ -1,0 +1,81 @@
+$HistoryLength=0;$MaxExtraPrecision=10000;
+exactRoot=DirectoryName[$InputFileName];
+repoRoot=Nest[DirectoryName,exactRoot,4];
+sourceRoot=repoRoot<>"/source/common/static_wolfram";
+originalRoot="D:/CodexRuns/bfss-energy-eeb-fullspace-20261017";
+polynomialRoot="D:/CodexRuns/bfss-level8-static/special-q-output-bases";
+Get[sourceRoot<>"/BFSSGroundStateBootstrap.wl"];
+exactRequire[e_,tag_]:=If[!FreeQ[e,_Real]||!FreeQ[e,_ArrayReshape|_Inverse|_First|_Part|_Dot],Print["EXACT_SOURCE_FAILURE ",tag];Quit[20]];
+Clear[exactInvariant];
+exactInvariantBuild[reps_List]:=Block[
+ {Global`a,Global`b,Global`c,Global`d,Global`e,Global`f,Global`g,Global`h,Global`i,Global`j,Global`k,Global`l,Global`m,Global`n,Global`o,Global`p,Global`q,Global`r,Global`s,Global`t,Global`u,Global`v,Global`w,Global`x,Global`y,Global`z},
+ Module[{polys,heads,dims,formalDims,ordering,groups,tensor},
+ polys=GroupMath`Invariants[GroupMath`SO9,reps,GroupMath`NormalizeAndSymmetrize->False];
+ If[!FreeQ[polys,_Real],Print["INEXACT_POLYNOMIAL"];Quit[2]];
+ heads=Sort[DeleteDuplicates[Cases[polys,h_Symbol[i_Integer]:>h,Infinity]]];
+ dims=GroupMath`DimR[GroupMath`SO9,#]&/@reps;
+ formalDims=Table[Max[Cases[polys,h_[i_Integer]/;h===head:>i,Infinity]],{head,heads}];
+ If[formalDims=!=dims,ordering=Ordering[Table[{-dims[[q]],reps[[q]],False,q},{q,Length[reps]}]];
+  If[formalDims=!=dims[[ordering]],Print["BAD_ORDER ",InputForm[{reps,formalDims,dims}]];Quit[3]];
+  polys=polys/.Thread[heads->heads[[ordering]]]];
+ groups=Table[Select[Variables[polys],Head[#]===h&],{h,heads}];
+ tensor=Table[Module[{terms,indices,coefs},terms=If[Head[p]===Plus,List@@p,{p}];
+   indices=Function[t,Table[First@Cases[t,h_[i_Integer]/;h===heads[[j]]:>i,Infinity],{j,Length[heads]}]]/@terms;
+   coefs=terms/.Thread[Flatten[groups]->1];
+   ArrayReshape[SparseArray[MapThread[Rule,{indices,coefs}],dims],{Times@@dims}]],{p,polys}];
+ ArrayReshape[SparseArray[tensor],Prepend[dims,Length[polys]]]
+ ]];
+
+exactInvariant[reps_List]:=exactInvariant[reps]=Module[{path,data},
+ path=exactRoot<>"/tensors/inv-"<>StringJoin[ToString/@Flatten[reps]]<>".wxf";
+ If[FileExistsQ[path],Return[Import[path,"WXF"]]];
+ Print["EXACT_CG ",InputForm[reps]];data=exactInvariantBuild[reps];
+ If[!FreeQ[data,_Real]||Head[data]=!=SparseArray,Quit[21]];
+ Export[path,data,"WXF"];data];
+repOf["X"|"P"]={1,0,0,0};repOf["Psi"]={0,0,0,1};
+Clear[exactPolynomialRow];
+exactPolynomialRow[name_,channel_]:=Module[{path,src,meta,poly,terms,heads,idx,coef,row,dims},
+ path=exactRoot<>"/basis/"<>name<>"-"<>IntegerString[channel,10,3]<>".wxf";
+ If[FileExistsQ[path],Return[Import[path,"WXF"]]];
+ src=polynomialRoot<>"/"<>name;meta=Get[src<>"/metadata.wl"];dims=meta["Dimensions"];
+ Print["EXACT_POLYNOMIAL ",name," ",channel,"/",meta["Count"]];
+ poly=Import[src<>"/channel-"<>IntegerString[channel,10,3]<>".wxf","WXF"];
+ If[!FreeQ[poly,_Real],Quit[22]];
+ heads=DeleteDuplicates[Sort[Head/@Variables[poly]]];
+ terms=If[Head[poly]===Plus,List@@poly,{poly}];
+ idx=Function[t,Last/@SortBy[Cases[t,h_[i_Integer]/;MemberQ[heads,h]:>{h,i},Infinity],First]]/@terms;
+ If[!And@@(Length[#]===Length[dims]&/@idx),Quit[23]];
+ coef=terms/.Dispatch[Thread[Variables[poly]->1]];
+ If[!VectorQ[coef,NumericQ]||!FreeQ[coef,_Real],Quit[24]];
+ row=ArrayReshape[SparseArray[MapThread[Rule,{idx,coef}],dims],{Times@@dims}];
+ If[Length[row["NonzeroValues"]]=!=Length[terms],Print["DUPLICATE_MONOMIAL_INDEX"];Quit[25]];
+ Export[path,row,"WXF"];
+ Export[path<>".json",<|"Exact"->True,"Polynomial"->src<>"/channel-"<>IntegerString[channel,10,3]<>".wxf","Nonzeros"->Length[terms],"IndexMethod"->"all monomial field indices, not approximate matching"|>,"RawJSON"];row];
+exactSpecial[name_]:=exactSpecial[name]=Module[{meta},meta=Get[polynomialRoot<>"/"<>name<>"/metadata.wl"];
+ ArrayReshape[SparseArray[Table[exactPolynomialRow[name,q],{q,meta["Count"]}]],Prepend[meta["Dimensions"],meta["Count"]]]];
+exactFieldBasis[fields_List]:=Module[{s=Count[fields,"Psi"],v,name,positions,b},v=Length[fields]-s;
+ If[MemberQ[{{2,3},{2,4},{2,5},{4,1},{4,2}},{s,v}],
+  name=StringJoin[ConstantArray["s",s],ConstantArray["v",v]];b=exactSpecial[name];
+  positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];
+  Return[Transpose[b,Prepend[positions+1,1]]]];
+ If[{s,v}==={4,3},Print["FULL_LARGE_TENSOR_FORBIDDEN_USE_STREAMING"];Quit[26]];
+ exactInvariant[repOf/@fields]];
+BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[fields_List]:=exactFieldBasis[fields];
+Clear[BFSSGroundStateBootstrap`Private`irrepCGCached];
+BFSSGroundStateBootstrap`Private`irrepCGCached[{},rep_List]/;rep==={0,0,0,0}:=SparseArray[{{1,1}->1},{1,1}];
+BFSSGroundStateBootstrap`Private`irrepCGCached[word_List,rep_List]:=exactInvariant[Prepend[repOf/@word,rep]];
+pairings[{}]:={{}};
+pairings[list_List]:=With[{a=First[list],rest=Rest[list]},Flatten[Table[(Prepend[#,{a,rest[[i]]}]&)/@pairings[Delete[rest,i]],{i,Length[rest]}],1]];
+exactX8[]:=exactX8[]=Module[{g,tensor},g=BFSSGroundStateBootstrap`Private`invariantMetric["X"];
+ tensor[pairs_List]:=Transpose[TensorProduct@@ConstantArray[g,Length[pairs]],Flatten[pairs]];
+ SparseArray[tensor/@pairings[Range[8]]]];
+BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[fields_List]/;FreeQ[fields,"Psi"]&&Length[fields]==8:=exactX8[];
+BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[fields_List]/;FreeQ[fields,"Psi"]&&Length[fields]==9:=ArrayReshape[LeviCivitaTensor[9,SparseArray],Prepend[ConstantArray[9,9],1]];
+BFSSGroundStateBootstrap`Private`momentVector[ConstantArray["X",8]]:=Table[bfssX8PairingMoment[i],{i,105}];
+degree9FourSpinorQ[fields_]:=Count[fields,"Psi"]==4&&Length[fields]==7;
+fourSpinorChannel[fields_,q_]:=Module[{flat,positions},flat=exactPolynomialRow["ssssvvv",q];
+ positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];
+ Transpose[ArrayReshape[flat,Join[ConstantArray[16,4],ConstantArray[9,3]]],positions]];
+Get[exactRoot<>"/analytic_2s6v_exact.wl"];
+BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[fields_List]/;Count[fields,"Psi"]==2&&Length[fields]==8:=Module[{positions,b},
+ b=analyticTwoSpinorSixVectorBasis[];positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];Transpose[b,Prepend[positions+1,1]]];

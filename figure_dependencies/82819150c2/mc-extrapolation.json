@@ -1,0 +1,21 @@
+{
+  "N": "infinity",
+  "X2Proxy": 0.39032550903624497,
+  "KZeroT": 0.45183517532161116,
+  "RadiusCoefficients": [
+    3.5129295813262047,
+    17.947508622062806,
+    -3.4483452330451128
+  ],
+  "ForceCoefficients": [
+    16.266066311578,
+    4.994068793071534,
+    8.33911175865516,
+    -37.94256711124101
+  ],
+  "RadiusRMS": 0.04299429987540709,
+  "ForceRMS": 0.19595368080707218,
+  "SourceRows": 44,
+  "RadiusInterpretation": "N and lattice extrapolation; low-T proxy, no T->0 radius extrapolation",
+  "KInterpretation": "joint N->infinity, T->0, L->infinity extrapolation"
+}

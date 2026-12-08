@@ -1,0 +1,47 @@
+{
+  "Passed": true,
+  "OriginalReasonForRecomputation": "Previous cache stored exact elimination after fixing x2, not a parameterized elimination map.",
+  "ExactMapRows": 60964,
+  "RowsWithParameterDependentCoefficients": 1195,
+  "ParameterDependentCoefficients": 77520,
+  "ParameterBasisPowers": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "FiveTrainingPoints": [
+    "0.3565",
+    "0.3575",
+    "0.36",
+    "0.38",
+    "0.39"
+  ],
+  "FourIndependentNewPointChecks": [
+    "0.357",
+    "0.365",
+    "0.37",
+    "0.375"
+  ],
+  "AllFourWholeMapByteIdentitiesAndExactEquationGatesPassed": true,
+  "CurrentBatchIndependentRecomputationsPreservedAsControls": true,
+  "FuturePointCandidateGenerator": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-code\\reuse-laurent-map-at-point.py",
+  "FuturePointModularRankAndAllOriginalEquationVerificationStillRequired": true,
+  "UniversalParameterIdentityProved": false,
+  "NoClaimSDPSolveOrAuditsTake10Seconds": true,
+  "PerPointUpdateAndWholeMapHashComparisonSeconds": {
+    "x0p357": 10.17821741104126,
+    "x0p365": 10.297667980194092,
+    "x0p37": 10.414212226867676,
+    "x0p375": 10.363643646240234
+  },
+  "GramFold": {
+    "All21BlocksExactlyEquivalent": true,
+    "LargestDimensionBefore": 100,
+    "LargestDimensionAfter": 50,
+    "FirstFourSolvesPreserved": true,
+    "AppliedToFourLaterPointsWithTheirOwnExactGuards": true
+  },
+  "Provenance": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\reuse-proofs\\provenance.json"
+}

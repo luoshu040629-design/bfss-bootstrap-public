@@ -1,0 +1,18 @@
+{
+  "checked": "2026-12-08",
+  "manuscript_sha256": "d2091d7a8e0bcd7833cf6bc54e870c098e361c5811fe8b1c188b5d257beb0b7c",
+  "selection": "Current manuscript calculations and their transitive source dependencies; compact inputs and currently used figure data.",
+  "workflows": 14,
+  "internal_source_dependencies": 554,
+  "prior_git_history_included": false,
+  "retained_historical_candidates": "Only numerical records still used by current manuscript figures.",
+  "generated_inputs": "GENERATED_INPUTS.json",
+  "external_software": "THIRD_PARTY.md",
+  "upstream_solver_interface": {
+    "path": "source/ch04/full_color_rotation/vendor/bfss/sdp.py",
+    "repository": "https://github.com/asmichel/SU2-BFSS",
+    "revision": "96b19b1fef98486e43bc2527604966c86afd7ca7",
+    "sha256": "575d3261f3e5835d6d108482c7f32c0e307d987904b7b4cea14d5beaa70eb245"
+  },
+  "original_scientific_sources_and_records_unchanged": true
+}

@@ -1,0 +1,8 @@
+{
+  "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-07-26\\jie\\work\\bfss_gaussian_comparison\\gaussian_bfss.py",
+  "source_sha256": "b8cb57b136a00b7023487ddd4e93c5240ba0fe7a46a9977265793df88de46372",
+  "scope": "Copied thermal parameter, Lie algebra, and equal-time RHS/energy definitions only. Old unequal-time simulation and control-variate code excluded.",
+  "paper": "https://arxiv.org/abs/1810.03378",
+  "equations": "9, 13; Section IV.2; Appendices B and E",
+  "variables": "mu=sqrt(N)*<X>; pi=<P>/sqrt(N); q=N*sigmaXX_quantum; c=N*sigmaXX_centers; k=sigmaPP_quantum/N"
+}

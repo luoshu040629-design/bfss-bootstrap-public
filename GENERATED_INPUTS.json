@@ -1,0 +1,21 @@
+{
+  "checked": "2026-12-08",
+  "not_bundled": [
+    {
+      "name": "bfss-level8-x2-affine-exact-template.wl",
+      "bytes": 27727464,
+      "sha256": "cf2b086c048c322efd9c6461f14e3a061a5c7efd54a367507147ccd173a463ef",
+      "kind": "generated symbolic model/table, not a source library",
+      "required_by": "static template construction or cached Q-Ward reuse",
+      "regeneration": "BFSS static symbolic/Q-Ward generators and the exact source cache layout documented in INPUTS.md"
+    },
+    {
+      "name": "q-level7-checkpoint.wl",
+      "bytes": 1801914,
+      "sha256": "5212aacab55daddf6179473fc30841a25007719beed026939b3e102401526fea",
+      "kind": "generated symbolic model/table, not a source library",
+      "required_by": "static template construction or cached Q-Ward reuse",
+      "regeneration": "BFSS static symbolic/Q-Ward generators and the exact source cache layout documented in INPUTS.md"
+    }
+  ]
+}

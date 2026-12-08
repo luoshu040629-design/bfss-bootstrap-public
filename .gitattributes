@@ -1,0 +1,7 @@
+# Preserve source/record bytes and their SHA-256 hashes on every platform.
+# The collection includes both LF and CRLF files; neither is normalized.
+* -text whitespace=cr-at-eol
+source/** whitespace=-blank-at-eof,cr-at-eol
+# Wolfram exports retain their original formatting for source/hash replay.
+*.wl whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+*.wls whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol

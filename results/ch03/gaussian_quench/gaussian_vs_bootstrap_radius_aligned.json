@@ -1,0 +1,15 @@
+{
+  "transformation": "r_display(t) = r_native(t) - r_native(0) + r_bootstrap(0)",
+  "vertical_shift": 0.05672406133236907,
+  "native_initial_radius": 0.39738343866763093,
+  "displayed_initial_radius": 0.4541075,
+  "displayed_final_radius": 0.42777290973698295,
+  "numerical_trajectory_recomputed": false,
+  "source_csv_sha256": "16012892b2ac8321fb230dfeef5ad65f1fea201974dab0518f7e8bdec906a290",
+  "bootstrap_sha256": "29c1f9a3c90c20d771bc37de8e2a975cf30caf63cf059cf6a05e77f25ca4f730",
+  "figure_files": [
+    "gaussian_vs_bootstrap_radius_aligned.png",
+    "gaussian_vs_bootstrap_radius_aligned.svg",
+    "gaussian_vs_bootstrap_radius_aligned.pdf"
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "Date": "2026-12-08",
+  "Files": [
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_input_v1.cpp",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "assemble_kmm7_input_v1.cpp",
+      "bytes": 3431,
+      "sha256": "83c617ff0c9ce21d962eb8405fdc0471fabb788e256203f33030963512995bfb"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/assemble_kmm7_point_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "assemble_kmm7_point_v1.py",
+      "bytes": 1728,
+      "sha256": "280aaa53cfcedd52b3646fde59ae51484c385281ff762346935cac9450e47d6e"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_admission_rank.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "audit_finite_ward_admission_rank.py",
+      "bytes": 5272,
+      "sha256": "e0ae5b15a4890b0baf98c0a86a16f444eb77613a876f6afeca5839f181732740"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_finite_ward_exact_gaps.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "audit_finite_ward_exact_gaps.py",
+      "bytes": 9316,
+      "sha256": "650581d9191757ec967093a0b2355ec5e3c0d499c5b7f22eb33950728bfdc3f1"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "audit_kmm7_latest_grams_20261208_v1.py",
+      "bytes": 6417,
+      "sha256": "f76722e4661dc54f9992275976e720c60ade1481d4d4d8762cffa4c90be1b9c3"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/build_physical_fixed_ward_gap.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "build_physical_fixed_ward_gap.py",
+      "bytes": 4748,
+      "sha256": "bf2caf10ebd6b5e807e5fe026638af965ae8a17d7c4ca1857f7c0f75dc86ac93"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/build_safe_sdp_chart_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "build_safe_sdp_chart_v2.py",
+      "bytes": 5345,
+      "sha256": "adbc09d57431e37982ee69b8fa8772236403c585fe0e9c45dafe5106971b43f3"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/exact_finite_coordinates.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "exact_finite_coordinates.py",
+      "bytes": 11052,
+      "sha256": "1183904db9e8fca3a19ba2ee961cfe1634db6f76ad43f5656cff891d12cd0a6f"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/export_finite_form_strictness_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "export_finite_form_strictness_v2.py",
+      "bytes": 9304,
+      "sha256": "b5698ba590c5813f5860f44bdd244d6cc28af90160479349a10e8f278e2e8575"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/export_finite_forms_process_parallel.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "export_finite_forms_process_parallel.py",
+      "bytes": 12875,
+      "sha256": "59b8d4989a63c107913a8022e165b4b2aadeb070569327369130ad01e22f3788"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/extract_finite_forms_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "extract_finite_forms_v2.py",
+      "bytes": 4772,
+      "sha256": "3f4ff0015ecdba7873d705ea930dd2aaf93e7056a821ca30ee3b51cba1d6acf5"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "finite_form_common_v2.py",
+      "bytes": 1467,
+      "sha256": "7f9eddd500afaaa18ba7c2cd1080aff04a242c70bf5d64517705fe3453616930"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_form_common_v3.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "finite_form_common_v3.py",
+      "bytes": 1467,
+      "sha256": "5f48e0844e81ffd1e50b4290a6f6727635a99d56ff1f29eb3ad80071ab8dee26"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/finite_ward_admission.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "finite_ward_admission.py",
+      "bytes": 5107,
+      "sha256": "286fd0ca9699a5e6b528bb84c8d4b7d3649edb441242396513d41b48b480447f"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/fixed_kernel_projection.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "fixed_kernel_projection.py",
+      "bytes": 3028,
+      "sha256": "88183474090bdbdbca53d75394841ed2083b0755113e1d6082cbfa998334aaac"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_basis.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "invert_finite_form_basis.py",
+      "bytes": 2888,
+      "sha256": "21e9fc5c4a61615899226671042c2cd0d8cb137f87763c6f7965504f94a21088"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/invert_finite_form_columns_mt.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "invert_finite_form_columns_mt.py",
+      "bytes": 4952,
+      "sha256": "cb8a0ff7e9f61142e8942e9a55791aead58b28bdde893ce9022e30ee68041d8b"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_counter_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_checkpoint_counter_v1.py",
+      "bytes": 965,
+      "sha256": "2ef1b999889ff619ab491f034aa17fc33671595972763e6b1b9abde40098410d"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_checkpoint_integrity_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_checkpoint_integrity_v1.py",
+      "bytes": 4351,
+      "sha256": "72edb397942e760fef745df991ed131023efe0ab162a429a764433c26491725c"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_gram_audit_lib_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_gram_audit_lib_v1.py",
+      "bytes": 2801,
+      "sha256": "3a8555572cd871c3c961e45b4fc92bd8caa547db6de5705aeb8f90fa93d659d9"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_maximum_contract_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_maximum_contract_v1.py",
+      "bytes": 3734,
+      "sha256": "410174bc97a21afa99c477b3e8997eace3a7f65aac9b51e8d1e62fe0a8094c3f"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v3.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_memory_guard_v3.py",
+      "bytes": 3169,
+      "sha256": "e422c3b64245fc9b51dfcabbf1d129003d54a771d1d1ee5802b1ebc2f452c0ba"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_memory_guard_v4.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_memory_guard_v4.py",
+      "bytes": 3428,
+      "sha256": "56383ce15831b9203ab4f13db93cf75fbd8284906794e7af5538542934d93fcb"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_packed_common_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_packed_common_v1.py",
+      "bytes": 2714,
+      "sha256": "ab3a7b263a8fcfb255b7371bed06a55de7e748a06b7aca2ccc620562486f8811"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/kmm7_point_specializer_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "kmm7_point_specializer_v1.py",
+      "bytes": 5905,
+      "sha256": "588bb10c744c67a02ef09e91ab655f01d3132527d2d5e8ce29437d319920e8a8"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/modular_form_pivots.cpp",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "modular_form_pivots.cpp",
+      "bytes": 1709,
+      "sha256": "367ffc961b2298b6b7c9d2f5d696e5a31efcd7e6e78e7a1aad3c8d9dde227bd8"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_finite_form_seed.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "prepare_finite_form_seed.py",
+      "bytes": 4678,
+      "sha256": "39a82d3945196009e7a493fa0364a7d0b09b860516750fe9a7dca1fd1de61b04"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "prepare_kmm7_models_v1.py",
+      "bytes": 4339,
+      "sha256": "5794e1d9134efd507cfbfbfbc75dee758efbcd914f0292a03a24f7646cde8eb4"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_modular_forms_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "prepare_modular_forms_v2.py",
+      "bytes": 3110,
+      "sha256": "83dc301bf36a34238b8990cf381fd099bd59ba5c195030618b24a6e43d36bece"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/prepare_numeric_export.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "prepare_numeric_export.py",
+      "bytes": 4546,
+      "sha256": "f553ff511359249d65e560f2a58a4409229b605d11517021dd138db7ed4f3b4d"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/remap_sdpa.cpp",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "remap_sdpa.cpp",
+      "bytes": 2197,
+      "sha256": "7355deed22dcfaff70339328712952a80e45b5050c8ce7025f3fe8fe15f44fed"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "run_kmm7_binary_continuation_worker_v4.py",
+      "bytes": 7684,
+      "sha256": "15f4f4bbd8bd866f1005b1ae72bb81fa9833fc45b516a6358b5e60985e8dee83"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_layout_core16_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "run_kmm7_layout_core16_v1.py",
+      "bytes": 3193,
+      "sha256": "9672d4790a6769ec4cc814704b27ef344c4f61ebe2d83a0614ba7d0230a4edcc"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_layout_core8_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "run_kmm7_layout_core8_v1.py",
+      "bytes": 3189,
+      "sha256": "0c457c15e3715bded0a27bdb8a5949b8ef8b818d94cf332e2a93104b680b3e96"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/run_kmm7_worker_core16_guarded_v5.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "run_kmm7_worker_core16_guarded_v5.py",
+      "bytes": 5471,
+      "sha256": "4e745e59ed6cafbc03a7decd5cfa00930f790dd78e34d4867201dee8dd301dc2"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/safe_sdp_common.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "safe_sdp_common.py",
+      "bytes": 1274,
+      "sha256": "bb4106f057dee1a1d0ac5299dc8f3888f31431a468ccc014c0479612aac5f1b1"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/select_finite_form_basis_v2.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "select_finite_form_basis_v2.py",
+      "bytes": 3288,
+      "sha256": "6375f7806d8bb9d552bbac5239a8633bf72ec7d14e5815d9bc565774fd2df7e2"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_finite_form_transform.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "validate_finite_form_transform.py",
+      "bytes": 2489,
+      "sha256": "398e5e45c8fbccc14de0cd0ea233102c78ef4fd06eddbc84abe66902047f5b60"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_converter_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "validate_kmm7_converter_v1.py",
+      "bytes": 6599,
+      "sha256": "7fad3aee97a71cc61cba1a403fcd7c350f5f4d46b6325e5d3c081ec8d7063026"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_layout_core16_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "validate_kmm7_layout_core16_v1.py",
+      "bytes": 2774,
+      "sha256": "49df707ce9e7a5b6221c481eced374f8b5d6a2ab8fa456f5dc64466136caa9e5"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/workers/validate_kmm7_layout_core8_v1.py",
+      "source_group": "su3-finite-sdp-20261204",
+      "source_filename": "validate_kmm7_layout_core8_v1.py",
+      "bytes": 2770,
+      "sha256": "7b3e9d4384e95a431a8c3d52325fa29c956e29c0f0d37f8454e79f047ce2202a"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/tail/tail_kernel.py",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "tail_kernel.py",
+      "bytes": 9789,
+      "sha256": "14357926070803faf2031a4b746fbd134985208f35b8ef2a431d83fbceddead8"
+    },
+    {
+      "path": "source/ch04/su3_level10_finite_norm/tail/validate_tail_maps.py",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "validate_tail_maps.py",
+      "bytes": 4704,
+      "sha256": "92d62505d6959a6ce0c2ebdaed89fc06dd7669c62c817ef6876eaa76e1f39f69"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/retained-row-maps.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "retained-row-maps.json",
+      "bytes": 123883,
+      "sha256": "600151b9db0d894fcf6c63406eb79fbd5394aead6c5d8345f64c13a166232ead"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-review-compact.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "tail-kernel-review-compact.json",
+      "bytes": 36938,
+      "sha256": "38d5a72bfb31ae68da3c05b0321415aecbb1be6ef8479366d495c71d0ec39cb7"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-review-compact.json.gz",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "tail-kernel-review-compact.json.gz",
+      "bytes": 15510,
+      "sha256": "34e4943ff4d4095846a4f2daa15f1ca24aaaacba2fceef7d3e6298445c9098cc"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/tail-kernel-validation.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "tail-kernel-validation.json",
+      "bytes": 5433,
+      "sha256": "bfe905aa54394be256e4c6b53010302791865c816cc5fa1e6b63666c8a272a3f"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/grade-screen.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "grade-screen.json",
+      "bytes": 3496,
+      "sha256": "2a67741a6235cc182c9d44b0090c54c4bc68df15e74316bea425f57f1b8c8233"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/ward-finite-form-screen.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "ward-finite-form-screen.json",
+      "bytes": 24453,
+      "sha256": "d1d5fe8a2f208618bf7ba467b041b1ec3365259dfc5e72f277218c2d4257777a"
+    },
+    {
+      "path": "results/ch04/su3_level10_finite_norm/semantic-input-hashes.json",
+      "source_group": "su3-finite-norm-review-20261204",
+      "source_filename": "semantic-input-hashes.json",
+      "bytes": 198,
+      "sha256": "3c12fc04f56b3ffededdc224dee63175b2daa0706a1076ce7299d79ccc6e8760"
+    }
+  ],
+  "ExternalImports": [
+    "argparse",
+    "ast",
+    "base64",
+    "collections",
+    "decimal",
+    "fcntl",
+    "flint",
+    "fractions",
+    "functools",
+    "gzip",
+    "hashlib",
+    "json",
+    "math",
+    "multiprocessing",
+    "os",
+    "pathlib",
+    "random",
+    "re",
+    "resource",
+    "shutil",
+    "socket",
+    "struct",
+    "subprocess",
+    "sys",
+    "time",
+    "traceback"
+  ],
+  "SourceBytesPreserved": true,
+  "ProductionWorkersExecuted": false,
+  "LargeGeneratedInputsIncluded": false
+}

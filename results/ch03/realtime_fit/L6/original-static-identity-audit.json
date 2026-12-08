@@ -1,0 +1,764 @@
+{
+  "OriginalStaticEqualityRank": 287,
+  "AuditedDirections": 84,
+  "MaximumOriginalIdentityCoefficientResidual": 2.4723251053915467e-11,
+  "Passed": true,
+  "Directions": [
+    {
+      "Time": 0.1,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.405412055529146e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.5,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 8.262606103643454e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.02,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.042462231478015e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.04,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.297217250688519e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.06,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.4110512377749933e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.08,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.4653751750300323e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.12,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.473061473865938e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.14,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.666116889233795e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.16,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.300927982838157e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.18,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.811887623861903e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.125,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 8.640422629181472e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.25,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.744151795615548e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.375,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.7866931812402527e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.625,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.3178189415657955e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.75,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.532594473134306e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.875,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.558880114949982e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.0,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.5574818570634705e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.125,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.0782550767145247e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.25,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.625911772492428e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.375,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.1136116261132653e-11,
+      "Passed": true
+    },
+    {
+      "Time": 1.5,
+      "Component": "real",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 9.798924112594617e-12,
+      "Passed": true
+    },
+    {
+      "Time": 0.1,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.21922652266349e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.5,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.743006404234073e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.02,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.363785447193457e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.04,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.300593727304182e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.06,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.4610503870191283e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.08,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.898654546779742e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.12,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.551607741154918e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.14,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.318283148256995e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.16,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.912977135176135e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.18,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.430955320552414e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.125,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.655152143239088e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.25,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.302701135032012e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.375,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.076738946423575e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.625,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.781876582227491e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.75,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.008167814067583e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.875,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.808494784392712e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.0,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.067088539699314e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.125,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.74456280681238e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.25,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.901295847317428e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.375,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.1082926671401574e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.5,
+      "Component": "real",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.980024285954343e-12,
+      "Passed": true
+    },
+    {
+      "Time": 0.1,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.74362476416621e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.5,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 9.208757443487133e-14,
+      "Passed": true
+    },
+    {
+      "Time": 0.02,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.5010420359608647e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.04,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.6800474774480473e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.06,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.737592312915007e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.08,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 9.834955602974966e-14,
+      "Passed": true
+    },
+    {
+      "Time": 0.12,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.423548284989743e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.14,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.548551742787773e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.16,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.991020452162467e-14,
+      "Passed": true
+    },
+    {
+      "Time": 0.18,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.1784732709358042e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.125,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.1806850273833295e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.25,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.841651320993236e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.375,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.381980667674527e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.625,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.187363328238218e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.75,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.1132894533008066e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.875,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.215561147174009e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.0,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 8.834471010104282e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.125,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 6.6191680147827556e-12,
+      "Passed": true
+    },
+    {
+      "Time": 1.25,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.644802980915619e-11,
+      "Passed": true
+    },
+    {
+      "Time": 1.375,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.2049171716189666e-11,
+      "Passed": true
+    },
+    {
+      "Time": 1.5,
+      "Component": "imag",
+      "Sign": 1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.4723251053915467e-11,
+      "Passed": true
+    },
+    {
+      "Time": 0.1,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.722167295610969e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.5,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.6995295528722514e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.02,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.52317604448798e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.04,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.7012631482062216e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.06,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.948569238783523e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.08,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.0207863059400793e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.12,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 7.689568311878172e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.14,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.9082642844047786e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.16,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.630586365480939e-14,
+      "Passed": true
+    },
+    {
+      "Time": 0.18,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.4818700836508476e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.125,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.110467919007161e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.25,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 2.616672377043274e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.375,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.1217239617500102e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.625,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.449373305699225e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.75,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.5619747316853068e-13,
+      "Passed": true
+    },
+    {
+      "Time": 0.875,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.529768294393388e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.0,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.1601305978948158e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.125,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 3.6048674942431214e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.25,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 5.906681902216517e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.375,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 4.942367856172221e-13,
+      "Passed": true
+    },
+    {
+      "Time": 1.5,
+      "Component": "imag",
+      "Sign": -1,
+      "OriginalStaticCoordinates": 396,
+      "OriginalStaticEqualityRows": 552,
+      "OriginalIdentityCoefficientResidual": 1.8539221535978506e-12,
+      "Passed": true
+    }
+  ]
+}

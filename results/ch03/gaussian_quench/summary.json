@@ -1,0 +1,188 @@
+{
+  "status": "complete",
+  "parameters": {
+    "q": 0.1832088224037413,
+    "c": 0.17722967071882656,
+    "k": 1.364563107387206,
+    "kc": 0.0,
+    "f": 0.7013138172011822,
+    "radius": 0.36043849312256787,
+    "energy_per_color": 4.3906839586848,
+    "entropy_per_color": 4.887215173190637,
+    "temperature": 0.5,
+    "Af": 15.2661,
+    "kkt_momentum_derivative": 2.434347928474789,
+    "gradient_residual": 3.1482313772604186e-16,
+    "radius_constrained": false
+  },
+  "samples": {
+    "3": 24,
+    "5": 16,
+    "7": 12,
+    "9": 8
+  },
+  "trajectories": 120,
+  "Gaussian_EOS_initial_acceleration": {
+    "control": 3.9474596431116675e-16,
+    "quench": -1.0782452266519507
+  },
+  "primary_N_fit": [
+    5,
+    7,
+    9
+  ],
+  "primary_weights": [
+    -0.6107791727817117,
+    0.563722562641271,
+    1.0470566101404404
+  ],
+  "alternative_N_fit": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "initial_radius_gaussian": 0.3973834386676311,
+  "initial_radius_bootstrap": 0.45410750000000005,
+  "initial_relative_mismatch": -0.12491328888505249,
+  "maximum_numerical_residuals": {
+    "energy_relative_drift": 1.7577535182060247e-11,
+    "symplectic_residual": 2.4196644687890512e-11,
+    "fermion_purity_residual": 2.5338064979507635e-13
+  },
+  "statistical_controls": [
+    "Exactly known Gaussian initial radius.",
+    "Centered initial bosonic potential energy times 4*t^2/9; expectation known analytically; unbiased at every time.",
+    "Raw trajectories and estimates before bosonic control retained. No enforced thermal stationarity."
+  ],
+  "endpoint": {
+    "control": {
+      "value": 0.3616428314138964,
+      "statistical_se": 0.0010429998081582404,
+      "N_fit_sensitivity": 0.0005380258456493259
+    },
+    "quench": {
+      "value": 0.3710488484046139,
+      "statistical_se": 0.0013114925365685182,
+      "N_fit_sensitivity": 0.0006728351766717711
+    },
+    "delta_control": {
+      "value": 0.001204338291328583,
+      "statistical_se": 0.0010429998081582404,
+      "N_fit_sensitivity": 0.000538025845649274
+    },
+    "delta_quench": {
+      "value": -0.026334590263017175,
+      "statistical_se": 0.0013114925365685182,
+      "N_fit_sensitivity": 0.0006728351766716427
+    },
+    "paired_response": {
+      "value": -0.02753892855434576,
+      "statistical_se": 0.0002694732026636936,
+      "N_fit_sensitivity": 0.00013480933102237233
+    },
+    "control_radius_cv_only": {
+      "value": 0.3607921113896736,
+      "statistical_se": 0.0022693486604613033,
+      "N_fit_sensitivity": 0.0011510510305519084
+    },
+    "quench_radius_cv_only": {
+      "value": 0.3700147928981708,
+      "statistical_se": 0.0027126261925186587,
+      "N_fit_sensitivity": 0.0013802483230814233
+    },
+    "delta_control_radius_cv_only": {
+      "value": 0.0003536182671057342,
+      "statistical_se": 0.002269348660461303,
+      "N_fit_sensitivity": 0.0011510510305519739
+    },
+    "delta_quench_radius_cv_only": {
+      "value": -0.027368645769460236,
+      "statistical_se": 0.0027126261925186587,
+      "N_fit_sensitivity": 0.0013802483230814996
+    },
+    "paired_response_radius_cv_only": {
+      "value": -0.02772226403656597,
+      "statistical_se": 0.00044370106558876414,
+      "N_fit_sensitivity": 0.0002291972925295288
+    }
+  },
+  "limitations": [
+    "Gaussian truncation systematic error not included in bands.",
+    "Native Gaussian EOS is not the MC-constrained thermal state.",
+    "No MC radius calibration or equality scaling applied.",
+    "N extrapolation is a fit diagnostic, not certified convergence.",
+    "Paired background subtraction is a response diagnostic, not a replacement trajectory."
+  ],
+  "bootstrap_source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-18\\bfss-equal-time-eeb-level6-level8\\cluster_sdpb_short_quench_radius_level6_7_8_K10.csv",
+  "bootstrap_source_sha256": "29c1f9a3c90c20d771bc37de8e2a975cf30caf63cf059cf6a05e77f25ca4f730",
+  "sample_sha256": {
+    "native-N3-sample000.npz": "fa8613897c2b10aded31231b801e43778d25bc86b017f88e9aecb877e1615446",
+    "native-N3-sample001.npz": "bb9e2ca6ed2a6cf21ddf275b2ae6fd28542ca8bcddf1cf7d8ca5e7e6a418e53e",
+    "native-N3-sample002.npz": "2a6412f75cc16ac534e780f7dac1f2eea3954ea4d3911ac70ad910196e0a100f",
+    "native-N3-sample003.npz": "de743fc00cb39f6776485a018953532d0da6628bc283c5010f447034433d9014",
+    "native-N3-sample004.npz": "71df89a04ebbec935e0f821e3b8e039fc3bf8e4d4026966971d93ed99833d221",
+    "native-N3-sample005.npz": "7a26a3868bc06eaa1db3d6b36a8d8ed7a64f90bf69b09ccebf8256c6a352fb9e",
+    "native-N3-sample006.npz": "ea8a39cc05207145347426f71caa4dadd91a4f345b08174e04e5ad16a4df49e8",
+    "native-N3-sample007.npz": "c798212c717507978933c884bca9baaae1a2678f490af1d9fe7e7151f741fef6",
+    "native-N3-sample008.npz": "11056c464e353d9b6889a3d0c63943bc3bf2a5038fe5c8f18ff7ac01f807ebaa",
+    "native-N3-sample009.npz": "5b403ab621de55ebf173a03b41391e61c83d94b6a0b73cc0f624bb6a495309b5",
+    "native-N3-sample010.npz": "3e384c138321f83fa9f86fe565a731a4c8fcb17d5cc001da8de5ef761d4f5abf",
+    "native-N3-sample011.npz": "5aca61bfa6a91ba13be9325710acf2e55728d2323be458e842c3ac3fe5b7bc28",
+    "native-N3-sample012.npz": "19a0a8fd4825cbd505c381f20fe8fb462768c60b07a32bdbdf7a3345ab43778e",
+    "native-N3-sample013.npz": "72de53b43be1528181b9f7be7a390a0413bfd720e08cc0b88091d575be7bfa59",
+    "native-N3-sample014.npz": "241a19352388e138de64d47186b79bfbe3d3276c905758c9cf802ee338512ab5",
+    "native-N3-sample015.npz": "9bc5fb8f2f38de659ef977e368cd1bd0de2d780791b9401f311993181c95d846",
+    "native-N3-sample016.npz": "465a6b4f3b111a3d9c0f1a9dc2650e72d8b0cf83dd7a8fa453ce049307d80015",
+    "native-N3-sample017.npz": "a083f3cd9ce6192f12b19c81b23413b288766fcd929e62875b961dfb962c263d",
+    "native-N3-sample018.npz": "49c954b4b82a7e62457c4c3f066c82d43f4e1a8507d4b5c7873b5ed644da8726",
+    "native-N3-sample019.npz": "a593e52019cb47233f4a1be7c4d5b636ad6d145b537a50e86ef565cff6cda73b",
+    "native-N3-sample020.npz": "f27d8f41692c22cfa7f20ae56a88c7567c0ee3e87e2627620e46417baedfc8f7",
+    "native-N3-sample021.npz": "297d75d3a4e2b64c20965bd9e082b37c12fe000b09ee62d758fa456c83370df2",
+    "native-N3-sample022.npz": "c5215bd4173243370644c59f5997b98c2b78133f0599f3a152050cda2ac89be2",
+    "native-N3-sample023.npz": "b69c8d850779ea18439b89a35a3c63b79883b6bd9d93037e041db03c93f65910",
+    "native-N5-sample000.npz": "b8797d5ffa9659604269c20d29f79fc4840e0137f93e91710c911a58b247da05",
+    "native-N5-sample001.npz": "2f09330d95ccb22520ef7acb92151e440b6660bd9b72ee85d8a45a2b4fc5ac52",
+    "native-N5-sample002.npz": "6bcd809c43aea3ddceb81d5b2acdf2c007226f7f2d413332e12593ecf0f37abf",
+    "native-N5-sample003.npz": "eb9cb1e4c93c86a4abb51efa0f56009ca744a980f9981a02782def094ad314bc",
+    "native-N5-sample004.npz": "c75e76f21ed74022135f84eed9564b51455e0b9732041fb01beb460f0085e243",
+    "native-N5-sample005.npz": "5d64e6aa3e94d7fd0a81cfffc88d8a68cc43527dc9833a7856f366aa240fca1d",
+    "native-N5-sample006.npz": "034a95adf360aa5c93b6995c14c69e3278f6ee6f95b522068726a79e7a05614e",
+    "native-N5-sample007.npz": "28ea7e7b3bcfa0b41902f74ee53fab7428f06285057bec0865e01fc99bb8ba88",
+    "native-N5-sample008.npz": "794e8c2a8fa5e08221ba878839052cc23f9ccebe6c0ca120faf4933e44840bf5",
+    "native-N5-sample009.npz": "ec0571c372437c50f537a6b06ec93e9d5d12c237c7cf3b511e586931cce5074f",
+    "native-N5-sample010.npz": "8f82cbf58a17114810122aa934a6c3d22db5a5b92b738fd951dd370fcc69b417",
+    "native-N5-sample011.npz": "9c44fdfe473634ee7f3b45501bb9d2cd3c7f3655308017afb749ea0a557c9ee4",
+    "native-N5-sample012.npz": "f28cb3cd742037277bf2a22884de3b584eaaa29cfd70cd7fa0f39c1a9ccdf174",
+    "native-N5-sample013.npz": "33a3c117e0e65cc3ccb4d36479907e14e7125a01f2b998812025201fe02050b6",
+    "native-N5-sample014.npz": "3e3c7ec4818402aa860fdfd5fb417bdaf08184772e3fdf1a9e45fb482fe24eca",
+    "native-N5-sample015.npz": "7806a62b6238183290a5310d4ebe3106cdff42fad420685f37ac98eb67150c65",
+    "native-N7-sample000.npz": "a816f21d299fba0b8b86e6ae0fe65e4a5417c7d00031cf4a042ee08d37de7e0c",
+    "native-N7-sample001.npz": "bb4b9ac58557ab05115662fc3e131eaf3ce921afec2aaf573885c0622fed299f",
+    "native-N7-sample002.npz": "8e19fa992a9b3b76d68603b572cb67695dc1ffbfa40cd64e3507b44814d7c10b",
+    "native-N7-sample003.npz": "8e415bb359766874de53d837e5e513dc7e46ef342b0ee6bea12e01f71ea585f9",
+    "native-N7-sample004.npz": "134748719c068b3ff29084d9d9ce5dc5f530b52d0bf9f03724cd6fa805a7cf9e",
+    "native-N7-sample005.npz": "ee955f8a97d94d95d1db488c0fdbbb40bb9a366d1248a8816ebfc3502dec26b7",
+    "native-N7-sample006.npz": "a2589b3a35a138c22e237629b75be25035f6245af3e81639723ff6322de5a83c",
+    "native-N7-sample007.npz": "308872fae3495447a22fb0f6692dd6f99a88b4723ca597031201adf3ac237dca",
+    "native-N7-sample008.npz": "59d662da23a91a197e911589b1be31c149fef0239f591ba47d1d15f65046906d",
+    "native-N7-sample009.npz": "4a47750698fa30c1c0c6cc234d684fea5dde195e26d11581dd638e616466c2b2",
+    "native-N7-sample010.npz": "c8e147eba12c10843f29dd7cb42bcfa9be88d54aacd4124eb62f531761bbc7f0",
+    "native-N7-sample011.npz": "a6f7c06d6e21b8ac31bea9be3c24ba97f26d9be876f7c7ef55c83897117ac4d0",
+    "native-N9-sample000.npz": "ace029f357177ee9766a9248d5e46a62f2d848f6e7ab5aaae74e6cd9fb1c3d75",
+    "native-N9-sample001.npz": "452ccfd675096bea20fa07039c34a7637481f4ce85b687f6f7aa947ac867a0b8",
+    "native-N9-sample002.npz": "c2c6dfb2754dd7e8690d120dffff45d4be157d03159ca53401ad9a4bc0073185",
+    "native-N9-sample003.npz": "93d3df0aed91ac2b53108921d7063987f1296f00cccbb0db4a7307fd1e7e235b",
+    "native-N9-sample004.npz": "aa54aeb24d69ecd0f2a6dc696003e7cdcc00a77704c4bca4b91b21a37d14fa86",
+    "native-N9-sample005.npz": "1a232bd201cccf151aa97c6c01101c8818f0f463d2b68b66470fe4e7b6ff52eb",
+    "native-N9-sample006.npz": "2ab8efc0a1526ed41df82b69347cd2ea3d20e91446c44d8596fbe416a97b890b",
+    "native-N9-sample007.npz": "9e5020feb41e47a8bc35254168423a9c188c8e8f736373f50cb389614664e9f2"
+  },
+  "program_sha256": {
+    "cluster_status.py": "9dd6f3c254aa07c10b4a6ab2b7a1cbec06dd87275790d1b042f31bc73301d9f9",
+    "cluster_transfer.py": "5b0475b5339b436a0959897673e5c0ad828e062503e192b38ae47e2ad25402c0",
+    "gaussian_core.py": "c7f7ab6cbe0d3a6d17d6a19b82b4337a44b7b5990b5bfdbb83322230f0579ad3",
+    "publish_comparison.py": "b5fb2d63a2141069fda966cf99b6595af8d1bcd7f73b0afa882a90382956ef8e",
+    "run_quench.py": "6a5ff6546521a7b7534a3a1b0a9cc0d7b1bbcf1e05c368b4aae7bacd5ef9252a"
+  }
+}

@@ -1,0 +1,10 @@
+out=DirectoryName[$InputFileName];level=ToExpression[Environment["BFSS_LEVEL"]];
+stem="ungauged-bfss-level"<>ToString[level]<>"-x2-0p4117468457181111";
+z=Get[FileNameJoin[{out,stem<>"-complete-eeb-primal.wl"}]];vars=z["StaticPrimalVariables"];
+affine[expr_]:=Module[{ca,a,b},ca=CoefficientArrays[N[Flatten[expr],MachinePrecision],vars];
+ b=Re[N[Normal[ca[[1]]]]];a=If[Length[ca]>1,SparseArray[Re[N[Normal[ca[[2]]]]]],SparseArray[{},{Length[b],Length[vars]}]];
+ <|"shape"->Dimensions[a],"positions"->a["NonzeroPositions"],"values"->a["NonzeroValues"],"constant"->b|>];
+lower[m_]:=Flatten[Table[m[[i,j]],{i,Length[m]},{j,i}]];
+blocks=MapIndexed[<|"index"->First[#2],"dimension"->Length[#1],"affine"->affine[lower[#1]]|>&,z["StaticPSDExpressions"]];
+Export[FileNameJoin[{out,"static-numeric-L"<>ToString[level]<>".json"}],<|"level"->level,"n"->Length[vars],"blocks"->blocks|>,"RawJSON"];
+Print["STATIC NUMERIC EXPORTED ",level," dims ",Lookup[blocks,"dimension"]];Quit[];

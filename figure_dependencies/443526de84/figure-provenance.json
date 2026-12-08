@@ -1,0 +1,27 @@
+{
+  "SourceFigureProvenance": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\outputs\\level10plus-original-20261129-solid-connected\\figure-provenance.json",
+  "SourceSHA256": "8399704d8f0623a1582c004c52522fc25b7ce98f2b2a5787b96922af15f5d036",
+  "ExistingSamplesUnchanged": true,
+  "NewSDPBResults": false,
+  "VisualClosureOnly": true,
+  "ClosureRule": "Direct vertical connector between the existing lower and upper endpoints at x2=0.3595; no smaller x2 locations added.",
+  "NewCertifiedBounds": false,
+  "L10plusMinimumClaimed": false,
+  "ClosureLineStyle": "solid",
+  "ClosureX2": [
+    0.3595,
+    0.3595
+  ],
+  "ClosureK": [
+    0.493633397149966,
+    0.4991173774775638
+  ],
+  "PausedPoints": [
+    "0.3591",
+    "0.3592",
+    "0.3593",
+    "0.3594"
+  ],
+  "Figure": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\outputs\\level10plus-closed-current-xmin-20261130\\BFSS-largeN-level10plus-closed-current-xmin-20261130.png",
+  "PDF": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\outputs\\level10plus-closed-current-xmin-20261130\\BFSS-largeN-level10plus-closed-current-xmin-20261130.pdf"
+}

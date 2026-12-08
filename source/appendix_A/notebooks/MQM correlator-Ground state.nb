@@ -1,0 +1,652 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     24875,        642]
+NotebookOptionsPosition[     23086,        606]
+NotebookOutlinePosition[     23594,        625]
+CellTagsIndexPosition[     23551,        622]
+WindowTitle->MQM Fig. 6 bootstrap (Mathematica + MOSEK)
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Large-N one-matrix MQM two-point bootstrap", "Title",ExpressionUUID->"c4551efa-1c18-1841-b766-8801d5bbce36"],
+
+Cell["\<\
+Gauge-aware implementation of the paper's Appendix A.1 dual matrix-SOS \
+procedure. The zero-time matrices are constructed from the exact large-N \
+Fermi-sea moments; Eq. (67), Eq. (68), the gauge reordering identity (181), \
+the full A_L and C_L spaces, and both M(tau)>=0 and N(tau)>=0 are included. \
+MOSEK is used through SemidefiniteOptimization.\
+\>", "Text",ExpressionUUID->"0433d7d0-fe8f-9f41-9155-11fc540711da"],
+
+Cell["\<\
+Set MQM_LEVEL to 4, 6, or 8; MQM_DEGREE to the desired polynomial degree; \
+MQM_TIMES to a Mathematica list such as {0.5,1,1.5}; and MQM_DIRECTION to \
+lower, upper, or both before evaluating the input cell.\
+\>", "Text",ExpressionUUID->"d874682c-5f8e-654b-b02b-5f7706832631"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Clear[\"Global`*\"];
+
+levelSetting = Quiet@Environment[\"MQM_LEVEL\"];
+degreeSetting = Quiet@Environment[\"MQM_DEGREE\"];
+timeSetting = Quiet@Environment[\"MQM_TIMES\"];
+directionSetting = Quiet@Environment[\"MQM_DIRECTION\"];
+
+gCoupling = 1;
+bootstrapLevel = If[StringQ[levelSetting],
+  ToExpression[levelSetting], 4];
+polyDegree = If[StringQ[degreeSetting],
+  ToExpression[degreeSetting], 8];
+timeGrid = If[StringQ[timeSetting],
+  N@ToExpression[timeSetting], {5.}];
+If[! ListQ[timeGrid], timeGrid = {timeGrid}];
+direction = If[StringQ[directionSetting], directionSetting, \"both\"];
+If[! MemberQ[{4, 6, 8}, bootstrapLevel],
+  Print[\"MQM_LEVEL must be 4, 6, or 8\"]; Quit[2]];
+If[! MemberQ[{\"lower\", \"upper\", \"both\"}, direction],
+  Print[\"MQM_DIRECTION must be lower, upper, or both\"]; Quit[2]];
+
+halfLevel = bootstrapLevel/2;
+maxMomentWeight = 2 bootstrapLevel + 2;
+outDir =
+  \"C:\\\\Users\\\\HUAWEI\\\\Documents\\\\Codex\\\\2026-07-26\\\\jie\\\\\
+outputs\";
+outputStem = \"mqm_fig6_g1_level\" <> ToString[bootstrapLevel] <>
+  \"_d\" <> ToString[polyDegree] <> \"_mosek\";
+
+potential[z_] := z^2/2 + gCoupling z^4;
+normalization[a_?NumericQ] :=
+  2/Pi Quiet@NIntegrate[
+    Sqrt[2 (potential[a] - potential[z])], {z, 0, a},
+    WorkingPrecision -> 45, AccuracyGoal -> 32, PrecisionGoal -> 30];
+turningPoint = a /. FindRoot[
+    normalization[a] == 1, {a, SetPrecision[1, 45]},
+    WorkingPrecision -> 40, AccuracyGoal -> 30, PrecisionGoal -> 30];
+fermiLevel = potential[turningPoint];
+
+Clear[xMoment];
+xMoment[k_Integer?OddQ] := 0;
+xMoment[k_Integer?EvenQ] := xMoment[k] =
+  2/Pi Quiet@NIntegrate[
+    z^k Sqrt[2 (fermiLevel - potential[z])],
+    {z, 0, turningPoint}, WorkingPrecision -> 45,
+    AccuracyGoal -> 32, PrecisionGoal -> 30];
+
+wordWeight[word_List] := Count[word, xx] + 2 Count[word, pp];
+canonicalWord[m_, n_] := Join[ConstantArray[xx, m],
+  ConstantArray[pp, n]];
+opWeight[op[m_, n_]] := m + 2 n;
+canonicalOps[max_] := SortBy[
+  Flatten@Table[
+    If[m + 2 n <= max, {op[m, n]}, Nothing],
+    {n, 0, Floor[max/2]}, {m, 0, max}], {opWeight, Last}];
+opWord[op[m_, n_]] := canonicalWord[m, n];
+
+associationAdd[items__Association] := Merge[{items}, Total];
+associationScale[c_, item_Association] := Map[c # &, item];
+
+Clear[commRaw];
+commRaw[word_List] := Module[{terms = <||>, replacement},
+  Do[
+    replacement = If[word[[k]] === xx,
+      {{{pp}, 1}},
+      {{{xx}, 1}, {{xx, xx, xx}, 4 gCoupling}}];
+    Do[
+      terms = associationAdd[terms,
+        <|Join[Take[word, k - 1], pair[[1]],
+            Drop[word, k]] -> pair[[2]]|>],
+      {pair, replacement}],
+  {k, Length[word]}];
+  terms];
+
+Clear[reduceOpen, wordMoment, canonicalMoment];
+reduceOpen[{}] = <|op[0, 0] -> 1|>;
+reduceOpen[word_List] := reduceOpen[word] = Module[
+  {position, k, prefix, suffix, swapped},
+  position = FirstPosition[Partition[word, 2, 1], {pp, xx},
+    Missing[\"NotFound\"]];
+  If[MissingQ[position],
+    Return[<|op[Count[word, xx], Count[word, pp]] -> 1|>]];
+  k = position[[1]];
+  prefix = Take[word, k - 1];
+  suffix = Drop[word, k + 1];
+  swapped = Join[prefix, {xx, pp}, suffix];
+  associationAdd[
+    reduceOpen[swapped],
+    associationScale[-wordMoment[suffix], reduceOpen[prefix]]]];
+
+reduceExpression[expression_Association] := Module[{pieces},
+  pieces = KeyValueMap[associationScale[#2, reduceOpen[#1]] &,
+    expression];
+  If[pieces === {}, <||>, Merge[pieces, Total]]];
+
+momentOfAssociation[expression_Association, target_: None,
+    targetSymbol_: None] :=
+  Total@KeyValueMap[
+    Function[{key, coefficient},
+      coefficient Which[
+        target =!= None && key === target, targetSymbol,
+        True, canonicalMoment @@ (List @@ key)]],
+    expression];
+
+wordMoment[word_List] := wordMoment[word] =
+  momentOfAssociation[reduceOpen[word]];
+
+canonicalMoment[m_Integer, 0] := xMoment[m];
+canonicalMoment[m_Integer, n_Integer?Positive] :=
+  canonicalMoment[m, n] = Module[
+    {unknown = Unique[\"u\"], input, equation, solution},
+    input = canonicalWord[m + 1, n - 1];
+    equation = momentOfAssociation[
+      reduceExpression[commRaw[input]], op[m, n], unknown];
+    solution = Solve[equation == 0, unknown];
+    If[solution === {},
+      Print[\"Could not solve moment \", op[m, n],
+        \"; equation = \", equation]; Abort[]];
+    unknown /. First[solution]];
+
+adjointSign[word_List] := (-1)^Count[word, pp];
+innerMoment[left_op, right_op] :=
+  adjointSign[opWord[left]]*
+    wordMoment[Join[Reverse[opWord[left]], opWord[right]]];
+
+activeOps = canonicalOps[halfLevel];
+ambientOps = canonicalOps[halfLevel + 1];
+nActive = Length[activeOps];
+nAmbient = Length[ambientOps];
+ambientPosition = AssociationThread[ambientOps -> Range[nAmbient]];
+
+m0 = N[Table[innerMoment[activeOps[[i]], activeOps[[j]]],
+    {i, nActive}, {j, nActive}], 25];
+m0 = Chop[(m0 + Transpose[m0])/2, 10^-20];
+
+dMatrix = ConstantArray[0, {nAmbient, nAmbient}];
+Do[
+  reduced = reduceExpression[commRaw[opWord[ambientOps[[j]]]]];
+  KeyValueMap[
+    If[KeyExistsQ[ambientPosition, #1],
+      dMatrix[[ambientPosition[#1], j]] += #2] &,
+    reduced],
+  {j, nAmbient}];
+dMatrix = N[dMatrix, 25];
+
+innerCommMoment[left_op, right_op] := Module[
+  {leftWord = Reverse[opWord[left]], sign, expression},
+  sign = adjointSign[opWord[left]];
+  expression = commRaw[opWord[right]];
+  sign Total@KeyValueMap[
+    Function[{word, coefficient},
+      coefficient wordMoment[Join[leftWord, word]]],
+    expression]];
+
+n0 = N[Table[
+    innerCommMoment[activeOps[[i]], activeOps[[j]]],
+    {i, nActive}, {j, nActive}], 25];
+n0 = Chop[(n0 + Transpose[n0])/2, 10^-20];
+
+(* Appendix A.1 spaces, constructed in an ambient space one level
+   above the active operator space.  Z2 parity is imposed exactly. *)
+activePositions =
+  (First@FirstPosition[ambientOps, #] &) /@ activeOps;
+sourcePositions = Flatten@Position[
+   opWeight /@ ambientOps, _?(# <= halfLevel - 1 &)];
+ambientParity = Mod[Total[List @@ #], 2] & /@ ambientOps;
+activeParity = Mod[Total[List @@ #], 2] & /@ activeOps;
+parityBlocks = (Flatten@Position[activeParity, #]) & /@ {0, 1};
+
+unit[n_, i_, j_] := SparseArray[{{i, j} -> 1}, {n, n}];
+symBasisOn[indices_] := Flatten[
+  Table[With[{i = indices[[ii]], j = indices[[jj]]},
+    If[ambientParity[[i]] =!= ambientParity[[j]], Nothing,
+     If[i == j, unit[nAmbient, i, i],
+      (unit[nAmbient, i, j] + unit[nAmbient, j, i])/Sqrt[2]]]],
+   {ii, Length[indices]}, {jj, ii, Length[indices]}], 1];
+antiBasisOn[indices_] := Flatten[
+  Table[With[{i = indices[[ii]], j = indices[[jj]]},
+    If[ambientParity[[i]] =!= ambientParity[[j]], Nothing,
+     (unit[nAmbient, i, j] - unit[nAmbient, j, i])/Sqrt[2]]],
+   {ii, Length[indices] - 1}, {jj, ii + 1, Length[indices]}], 1];
+dPlus[m_] := dMatrix.m + m.Transpose[dMatrix];
+dMinus[m_] := m.Transpose[dMatrix] - dMatrix.m;
+
+independentIndices[vectors_] := Module[
+  {chosen = {}, rows = {}, rank = 0, newRank},
+  Do[
+   newRank = MatrixRank[N[Append[rows, Flatten[vectors[[i]]]], 30],
+     Tolerance -> 10^-18];
+   If[newRank > rank,
+    AppendTo[chosen, i]; AppendTo[rows, Flatten[vectors[[i]]]];
+    rank = newRank],
+   {i, Length[vectors]}];
+  chosen];
+
+symActive = symBasisOn[activePositions];
+antiActive = antiBasisOn[activePositions];
+antiSource = antiBasisOn[sourcePositions];
+aCandidates = If[antiSource === {}, {},
+   (dMinus /@ antiSource)[[All, activePositions, activePositions]]];
+aBasis = If[aCandidates === {}, {},
+   aCandidates[[independentIndices[aCandidates]]]];
+
+upperPairs = Flatten[
+   Table[{i, j}, {i, nAmbient}, {j, i, nAmbient}], 1];
+upperPairs = Select[upperPairs,
+   ambientParity[[#[[1]]]] == ambientParity[[#[[2]]]] &];
+outsidePairs = Select[upperPairs,
+   ! MemberQ[activePositions, #[[1]]] ||
+     ! MemberQ[activePositions, #[[2]]] &];
+outsideVector[m_] := (m[[#[[1]], #[[2]]]] &) /@ outsidePairs;
+cHigh = outsideVector /@ (dPlus /@ symActive);
+kHigh = outsideVector /@ (dMinus /@ antiActive);
+clConstraint = Transpose@Join[cHigh, kHigh];
+clNull = NullSpace[N[clConstraint, 30], Tolerance -> 10^-18];
+nSym = Length[symActive];
+cRows = clNull[[All, ;; nSym]];
+nonzero = Select[Range[Length[cRows]],
+   Norm[cRows[[#]]] > 10^-16 &];
+selected = nonzero[[independentIndices[cRows[[nonzero]]]]];
+clChosen = clNull[[selected]];
+
+fullC[q_] := Total[
+   MapThread[#1 #2 &, {clChosen[[q, ;; nSym]], symActive}]];
+fullK[q_] := Total[
+   MapThread[#1 #2 &, {clChosen[[q, nSym + 1 ;;]], antiActive}]];
+cBasis = Table[fullC[q][[activePositions, activePositions]],
+   {q, Length[clChosen]}];
+gBasis = Table[
+   (dPlus[fullC[q]] + dMinus[fullK[q]])[[
+       activePositions, activePositions]]/2,
+   {q, Length[clChosen]}];
+dBasis = -gBasis;
+
+aResidual = If[aBasis === {}, 0,
+  Max@Abs[Tr[#.m0] & /@ aBasis]];
+eomResidual = Max@Abs@Table[
+   Tr[dBasis[[q]].m0] + Tr[cBasis[[q]].n0],
+   {q, Length[cBasis]}];
+mnResidual = Max@Abs@Table[
+   Tr[gBasis[[q]].m0] - Tr[cBasis[[q]].n0],
+   {q, Length[cBasis]}];
+
+Print[\"g = \", gCoupling, \", level = \", bootstrapLevel,
+  \", degree = \", polyDegree];
+Print[\"turning point = \", N[turningPoint, 18],
+  \", muF = \", N[fermiLevel, 18]];
+Print[\"active operators = \", activeOps,
+  \", parity blocks = \", Length /@ parityBlocks];
+Print[\"dim A_L = \", Length[aBasis], \", dim C_L = \",
+  Length[cBasis]];
+Print[\"min eig M0 = \", Min@Eigenvalues[m0],
+  \", min eig N0 = \", Min@Eigenvalues[n0]];
+Print[\"exact-data residuals: A = \", aResidual,
+  \", EOM = \", eomResidual, \", M/N = \", mnResidual];
+Print[\"checks: <tr X Pi> = \", N[canonicalMoment[1, 1], 18],
+  \", <tr Pi X> = \", N[wordMoment[{pp, xx}], 18],
+  \", <tr Pi X^2> = \", N[wordMoment[{pp, xx, xx}], 18]];
+
+If[Max[aResidual, eomResidual, mnResidual] > 10^-12,
+  Print[\"Exact-data validation failed; refusing to solve SDP.\"];
+  Quit[3]];
+
+targetIndex = First@FirstPosition[activeOps, op[1, 0]];
+targetMatrix[sign_] := SparseArray[
+  {{targetIndex, targetIndex} -> sign}, {nActive, nActive}];
+
+counter = 0;
+newVar[] := Symbol[\"z\" <> ToString[++counter]];
+linearCombination[coeff_, basis_] := If[basis === {},
+  ConstantArray[0, {nActive, nActive}],
+  Sum[coeff[[q]] Normal[basis[[q]]], {q, Length[basis]}]];
+symVariableMatrix[n_] := Module[{upper},
+  upper = Table[newVar[], {n}, {n}];
+  Table[If[i <= j, upper[[i, j]], upper[[j, i]]],
+   {i, n}, {j, n}]];
+gramCoefficient[q_, r_, shift_, k_, blockSize_] := Table[
+  Sum[If[a + b + shift == k,
+    q[[a blockSize + i, b blockSize + j]], 0],
+   {a, 0, r}, {b, 0, r}],
+  {i, blockSize}, {j, blockSize}];
+
+sosIntervalBlockConstraints[poly_, y_] := Module[
+  {deg, r0, r1, q0, q1, maxDeg, equations, cones, blockSize},
+  deg = Max[Exponent[poly, y]];
+  r0 = Ceiling[deg/2];
+  r1 = Floor[(deg - 2)/2];
+  blockSize = Length[poly];
+  q0 = symVariableMatrix[blockSize (r0 + 1)];
+  q1 = symVariableMatrix[blockSize (r1 + 1)];
+  maxDeg = Max[deg, 2 r0];
+  equations = Flatten@Table[
+    Thread[Flatten[
+       Coefficient[poly, y, k] -
+        gramCoefficient[q0, r0, 0, k, blockSize] -
+        gramCoefficient[q1, r1, 0, k, blockSize] +
+        gramCoefficient[q1, r1, 2, k, blockSize]] == 0],
+    {k, 0, maxDeg}];
+  cones = {
+    VectorGreaterEqual[{q0, 0},
+     {\"SemidefiniteCone\", Length[q0]}],
+    VectorGreaterEqual[{q1, 0},
+     {\"SemidefiniteCone\", Length[q1]}]};
+  {equations, cones, {q0, q1}}];
+
+sosConstraints[poly_, y_] := Module[{parts},
+  parts =
+   sosIntervalBlockConstraints[poly[[#, #]], y] & /@ parityBlocks;
+  {Flatten[parts[[All, 1]], 1], Flatten[parts[[All, 2]], 1],
+   Flatten[parts[[All, 3]], 1]}];
+
+solveFull[t_?NumericQ, sign_Integer] := Module[
+  {y, aCoeff, gCoeff, dCoeff, pA, pG, pD, dt,
+   mPoly, nPoly, boundary, sosM, sosN, equalityConstraints,
+   coneConstraints, constraints, vars, objective, solution, value,
+   blocks, minEig, residual, status},
+  counter = 0;
+  aCoeff = Table[newVar[], {Length[aBasis]}, {polyDegree + 1}];
+  gCoeff = Table[newVar[], {Length[cBasis]}, {polyDegree + 1}];
+  dCoeff = Table[newVar[], {Length[cBasis]}, {polyDegree + 1}];
+  (* A direct power basis is substantially better conditioned here than
+     expanding ChebyshevT into the monomial coefficient equations used by
+     the interval-SOS Gram matrices. *)
+  pA = Table[Sum[aCoeff[[q, k + 1]] y^k,
+     {k, 0, polyDegree}], {q, Length[aBasis]}];
+  pG = Table[Sum[gCoeff[[q, k + 1]] y^k,
+     {k, 0, polyDegree}], {q, Length[cBasis]}];
+  pD = Table[Sum[dCoeff[[q, k + 1]] y^k,
+     {k, 0, polyDegree}], {q, Length[cBasis]}];
+  dt[p_] := Expand[2 D[p, y]/t];
+  mPoly = Expand[
+    linearCombination[pA, aBasis] +
+     linearCombination[pG, gBasis] +
+     linearCombination[pD, dBasis] +
+     linearCombination[dt /@ pD, cBasis]];
+  nPoly = Expand[-linearCombination[pG, cBasis]];
+  boundary = Thread[Flatten[
+      linearCombination[Total[dCoeff, {2}], cBasis] -
+       targetMatrix[sign]] == 0];
+  sosM = sosConstraints[mPoly, y];
+  sosN = sosConstraints[nPoly, y];
+  equalityConstraints = DeleteDuplicates@DeleteCases[
+     N[Join[boundary, sosM[[1]], sosN[[1]]], MachinePrecision],
+     True];
+  coneConstraints =
+    N[Join[sosM[[2]], sosN[[2]]], MachinePrecision];
+  constraints = Join[equalityConstraints, coneConstraints];
+  objective =
+    N[(dCoeff.Table[(-1)^k, {k, 0, polyDegree}]) .
+      (Tr[#.m0] & /@ cBasis), MachinePrecision];
+  vars = Union@Cases[{objective, constraints},
+    s_Symbol /; StringMatchQ[SymbolName[s],
+      \"z\" ~~ DigitCharacter ..], Infinity];
+  Print[\"tau \", t, \", sign \", sign, \": \", Length[vars],
+    \" variables, \", Length[equalityConstraints],
+    \" equalities, \", Length[coneConstraints], \" PSD constraints\"];
+  solution = Check[
+    SemidefiniteOptimization[-objective, constraints, vars,
+     Method -> \"MOSEK\", MaxIterations -> 100000,
+     Tolerance -> 10^-8, PerformanceGoal -> \"Quality\"],
+    $Failed];
+  value = Quiet@Check[objective /. solution, Indeterminate];
+  If[! NumericQ[N[value]],
+   Print[\"solver diagnostic: nonnumeric result (head = \",
+    Head[solution], \").\"]];
+  blocks = Quiet@Check[
+    N[Join[sosM[[3]], sosN[[3]]] /. solution], {}];
+  minEig = If[blocks === {}, Indeterminate,
+    Min[Flatten[Eigenvalues[(# + Transpose[#])/2] & /@ blocks]]];
+  residual = Quiet@Check[
+    Max@Abs@N[(equalityConstraints /. Equal -> Subtract) /.
+       solution], Indeterminate];
+  status = If[NumericQ[N[value]] && NumericQ[minEig] &&
+     minEig >= -10^-6 && NumericQ[residual] &&
+     residual <= 10^-6, \"verified\", \"failed\"];
+  {N[t], N[value], N[minEig], N[residual], status}];
+
+rows = Table[
+   lower = If[MemberQ[{\"lower\", \"both\"}, direction],
+     solveFull[t, 1],
+     {t, Indeterminate, Indeterminate, Indeterminate, \"not-run\"}];
+   upperRaw = If[MemberQ[{\"upper\", \"both\"}, direction],
+     solveFull[t, -1],
+     {t, Indeterminate, Indeterminate, Indeterminate, \"not-run\"}];
+   upper = {upperRaw[[1]], -upperRaw[[2]], upperRaw[[3]],
+     upperRaw[[4]], upperRaw[[5]]};
+   Print[\"tau = \", t, \": lower = \", lower[[2]],
+     \", upper = \", upper[[2]]];
+   {t, lower[[2]], upper[[2]], lower[[3]], upper[[3]],
+    lower[[4]], upper[[4]], lower[[5]], upper[[5]]},
+   {t, timeGrid}];
+
+Export[FileNameJoin[{outDir, outputStem <> \"_\" <> direction <>
+     \"_values.csv\"}],
+  Prepend[rows, {\"tau\", \"lower\", \"upper\", \"lower_min_eig\",
+    \"upper_min_eig\", \"lower_residual\", \"upper_residual\",
+    \"lower_status\", \"upper_status\"}]];
+Quit[];\
+\>", "Input",
+ CellLabel->"In[1]:=",ExpressionUUID->"4a642a87-26d4-0d48-ab0f-92f15daede1e"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"g = \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\", level = \"\>", "\[InvisibleSpace]", "4", 
+   "\[InvisibleSpace]", "\<\", degree = \"\>", "\[InvisibleSpace]", "8"}],
+  SequenceForm["g = ", 1, ", level = ", 4, ", degree = ", 8],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994134808653263*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"e29bb106-3d83-424a-b8b7-\
+5d6588960438"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"turning point = \"\>", "\[InvisibleSpace]", 
+   "1.02579062157136369783420870519660904518`18.", 
+   "\[InvisibleSpace]", "\<\", muF = \"\>", "\[InvisibleSpace]", 
+   "1.63334568449962013849021138720929161404`18."}],
+  SequenceForm[
+  "turning point = ", 1.02579062157136369783420870519660904518`18., 
+   ", muF = ", 1.63334568449962013849021138720929161404`18.],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994134808653263*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"c5dfb186-ac19-b747-aefb-\
+09c56cefc7af"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"active operators = \"\>", "\[InvisibleSpace]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"op", "[", 
+      RowBox[{"0", ",", "0"}], "]"}], ",", 
+     RowBox[{"op", "[", 
+      RowBox[{"1", ",", "0"}], "]"}], ",", 
+     RowBox[{"op", "[", 
+      RowBox[{"2", ",", "0"}], "]"}], ",", 
+     RowBox[{"op", "[", 
+      RowBox[{"0", ",", "1"}], "]"}]}], "}"}], 
+   "\[InvisibleSpace]", "\<\", parity blocks = \"\>", "\[InvisibleSpace]", 
+   RowBox[{"{", 
+    RowBox[{"2", ",", "2"}], "}"}]}],
+  SequenceForm["active operators = ", {
+    $CellContext`op[0, 0], 
+    $CellContext`op[1, 0], 
+    $CellContext`op[2, 0], 
+    $CellContext`op[0, 1]}, ", parity blocks = ", {2, 2}],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994134808653263*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"f721581d-dc7c-384e-a9ff-\
+c51786cfe322"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"dim A_L = \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\", dim C_L = \"\>", "\[InvisibleSpace]", "4"}],
+  SequenceForm["dim A_L = ", 0, ", dim C_L = ", 4],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348086692314`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"893916f0-3366-8443-ae3a-\
+1772f5c87ab0"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"min eig M0 = \"\>", "\[InvisibleSpace]", 
+   "0.00128286819772406349753016000158160643`25.", 
+   "\[InvisibleSpace]", "\<\", min eig N0 = \"\>", "\[InvisibleSpace]", "0"}],
+  SequenceForm[
+  "min eig M0 = ", 0.00128286819772406349753016000158160643`25., 
+   ", min eig N0 = ", 0],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348086692314`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"49da16d1-8870-5844-82f6-\
+18914662cba9"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"exact-data residuals: A = \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\", EOM = \"\>", "\[InvisibleSpace]", 
+   "0``24.273791155677912", "\[InvisibleSpace]", "\<\", M/N = \"\>", "\[InvisibleSpace]",
+    "0``24.273791155677912"}],
+  SequenceForm[
+  "exact-data residuals: A = ", 0, ", EOM = ", 0``24.273791155677912, 
+   ", M/N = ", 0``24.273791155677912],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348086692314`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"a7d3a0cb-ffa1-db42-b725-\
+3a97b964aa19"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"checks: <tr X Pi> = \"\>", "\[InvisibleSpace]", "0.5`18.", 
+   "\[InvisibleSpace]", "\<\", <tr Pi X> = \"\>", "\[InvisibleSpace]", 
+   RowBox[{"-", "0.5`18."}], "\[InvisibleSpace]", "\<\", <tr Pi X^2> = \"\>", 
+   "\[InvisibleSpace]", "0"}],
+  SequenceForm[
+  "checks: <tr X Pi> = ", 0.5`18., ", <tr Pi X> = ", -0.5`18., 
+   ", <tr Pi X^2> = ", 0],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348086692314`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"6d0ec606-05d7-624e-9572-\
+0a1710841643"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"tau \"\>", "\[InvisibleSpace]", "5.`", 
+   "\[InvisibleSpace]", "\<\", sign \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\": \"\>", "\[InvisibleSpace]", "436", 
+   "\[InvisibleSpace]", "\<\" variables, \"\>", "\[InvisibleSpace]", "112", 
+   "\[InvisibleSpace]", "\<\" equalities, \"\>", "\[InvisibleSpace]", "8", 
+   "\[InvisibleSpace]", "\<\" PSD constraints\"\>"}],
+  SequenceForm[
+  "tau ", 5., ", sign ", 1, ": ", 436, " variables, ", 112, " equalities, ", 
+   8, " PSD constraints"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348086692314`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"846b1156-e47c-904b-a4dd-\
+c9ba6ed14989"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"tau \"\>", "\[InvisibleSpace]", "5.`", 
+   "\[InvisibleSpace]", "\<\", sign \"\>", "\[InvisibleSpace]", 
+   RowBox[{"-", "1"}], "\[InvisibleSpace]", "\<\": \"\>", "\[InvisibleSpace]",
+    "436", "\[InvisibleSpace]", "\<\" variables, \"\>", "\[InvisibleSpace]", 
+   "112", "\[InvisibleSpace]", "\<\" equalities, \"\>", "\[InvisibleSpace]", 
+   "8", "\[InvisibleSpace]", "\<\" PSD constraints\"\>"}],
+  SequenceForm[
+  "tau ", 5., ", sign ", -1, ": ", 436, " variables, ", 112, " equalities, ", 
+   8, " PSD constraints"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348091938114`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"3587c636-daaa-644c-a702-\
+aa60ed184229"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"tau = \"\>", "\[InvisibleSpace]", "5.`", 
+   "\[InvisibleSpace]", "\<\": lower = \"\>", "\[InvisibleSpace]", 
+   "0.00003310149020376718`", "\[InvisibleSpace]", "\<\", upper = \"\>", "\[InvisibleSpace]",
+    "0.280974681699551`"}],
+  SequenceForm[
+  "tau = ", 5., ": lower = ", 0.00003310149020376718, ", upper = ", 
+   0.280974681699551],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9941348117745724`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1]:=",ExpressionUUID->"845b6400-321b-cb48-af61-\
+711cb3e22702"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1152, 579.6},
+WindowMargins->{{
+  Automatic, -5.399999999999864}, {-5.399999999999977, Automatic}},
+WindowTitle->"MQM Fig. 6 bootstrap (Mathematica + MOSEK)",
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (2025\:5e747\:67088\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"a77708bf-b3b1-834a-8a8b-a76e8f0c8867"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[632, 23, 114, 0, 96, "Title",ExpressionUUID->"c4551efa-1c18-1841-b766-8801d5bbce36"],
+Cell[749, 25, 430, 6, 77, "Text",ExpressionUUID->"0433d7d0-fe8f-9f41-9155-11fc540711da"],
+Cell[1182, 33, 286, 4, 55, "Text",ExpressionUUID->"d874682c-5f8e-654b-b02b-5f7706832631"],
+Cell[CellGroupData[{
+Cell[1493, 41, 15393, 400, 6452, "Input",ExpressionUUID->"4a642a87-26d4-0d48-ab0f-92f15daede1e"],
+Cell[CellGroupData[{
+Cell[16911, 445, 475, 10, 22, "Print",ExpressionUUID->"e29bb106-3d83-424a-b8b7-5d6588960438"],
+Cell[17389, 457, 590, 13, 22, "Print",ExpressionUUID->"c5dfb186-ac19-b747-aefb-09c56cefc7af"],
+Cell[17982, 472, 899, 25, 22, "Print",ExpressionUUID->"f721581d-dc7c-384e-a9ff-c51786cfe322"],
+Cell[18884, 499, 401, 9, 22, "Print",ExpressionUUID->"893916f0-3366-8443-ae3a-1772f5c87ab0"],
+Cell[19288, 510, 510, 12, 22, "Print",ExpressionUUID->"49da16d1-8870-5844-82f6-18914662cba9"],
+Cell[19801, 524, 602, 13, 22, "Print",ExpressionUUID->"a7d3a0cb-ffa1-db42-b725-3a97b964aa19"],
+Cell[20406, 539, 578, 13, 22, "Print",ExpressionUUID->"6d0ec606-05d7-624e-9572-0a1710841643"],
+Cell[20987, 554, 734, 15, 22, "Print",ExpressionUUID->"846b1156-e47c-904b-a4dd-c9ba6ed14989"],
+Cell[21724, 571, 750, 15, 22, "Print",ExpressionUUID->"3587c636-daaa-644c-a702-aa60ed184229"],
+Cell[22477, 588, 569, 13, 22, "Print",ExpressionUUID->"845b6400-321b-cb48-af61-711cb3e22702"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

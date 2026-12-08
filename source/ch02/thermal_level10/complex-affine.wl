@@ -1,0 +1,25 @@
+(* Sparse real coordinates; Hermitian auxiliaries need exactly n^2 real entries. *)
+emptyRow=<|"Constant"->0,"Indices"->{},"Coefficients"->{}|>;
+unitRow[index_,sign_:1]:=<|"Constant"->0,"Indices"->{index},"Coefficients"->{sign}|>;
+cxZero[n_]:=ConstantArray[emptyRow,{2,n,n}];
+cxFromAffine[m_]:={Map[realAffine,m,{2}],Map[realAffine[#,True]&,m,{2}]};
+cxPlus[terms_]:=Module[{n=Length[terms[[1,2,1]]]},Table[
+ combineRows[({#[[1]],#[[2,part,i,j]]}&/@terms)],{part,2},{i,n},{j,n}]];
+cxBlock[blocks_]:=Table[ArrayFlatten[Map[#[[part]]&,blocks,{2}]],{part,2}];
+cxAux[n_]:=Module[{r=ConstantArray[emptyRow,{n,n}],s=ConstantArray[emptyRow,{n,n}],index},
+ Do[index=++nextCoordinate;r[[i,j]]=r[[j,i]]=unitRow[index],{i,n},{j,i,n}];
+ Do[index=++nextCoordinate;s[[i,j]]=unitRow[index];s[[j,i]]=unitRow[index,-1],{i,n},{j,i+1,n}];{r,s}];
+cxAdjointRows[m_,meta_]:=Module[{n=Length[m[[1]]]},Do[
+ If[i<j,emit[combineRows[{{1,m[[1,i,j]]},{-1,m[[1,j,i]]}}],Join[meta,<|"I"->i,"J"->j,"Component"->"real"|>]]];
+ emit[combineRows[{{1,m[[2,i,j]]},{1,m[[2,j,i]]}}],Join[meta,<|"I"->i,"J"->j,"Component"->"imaginary"|>]],{i,n},{j,i,n}]];
+cxKernelRows[m_,v_,meta_]:=Module[{n=Length[m[[1]]],support},support=Select[Range[Length[v]],v[[#]]=!=0&];
+ Do[emit[combineRows[Table[{v[[j]],m[[part,i,j]]},{j,support}]],Join[meta,<|"Row"->i,"Component"->part|>]],{part,2},{i,n}]];
+cxQuadratic[m_,v_]:=Module[{support=Select[Range[Length[v]],v[[#]]=!=0&]},Table[
+ combineRows[Flatten[Table[{v[[i]]v[[j]],m[[part,i,j]]},{i,support},{j,support}],1]],{part,2}]];
+cxExportCone[m_,path_,meta_,delete_:{}]:=Module[{n=Length[m[[1]]],keep,rr,ii},
+ keep=Complement[Range[Length[m[[1]]]],delete];n=Length[keep];rr=m[[1,keep,keep]];ii=m[[2,keep,keep]];
+ stream=OpenWrite[path<>".tmp"];jsonLine[stream,Join[<|"Schema"->"BFSSExactRadicalCone-v1","Dimension"->2n,"IndexBase"->1,
+  "ComplexDimensionBeforeQuotient"->Length[m[[1]]],"DeletedComplexCoordinates"->delete,"KernelEqualitiesRetained"->True|>,meta]];
+ Do[If[i<=j,r=combineRows[{{1/2,rr[[i,j]]},{1/2,rr[[j,i]]}}];emit[r,<|"I"->i,"J"->j|>];emit[r,<|"I"->n+i,"J"->n+j|>]];
+  r=combineRows[{{-1/2,ii[[i,j]]},{1/2,ii[[j,i]]}}];emit[r,<|"I"->i,"J"->n+j|>],{i,n},{j,n}];
+ finish[path,"EEB-cone"]];

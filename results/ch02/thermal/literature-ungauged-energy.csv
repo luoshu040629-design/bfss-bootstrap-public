@@ -1,0 +1,8 @@
+temperature,energy_per_N2,error,source
+0.45,0.848,0.060,arXiv:1802.02985 Table 1
+0.50,1.180,0.100,arXiv:1802.02985 Table 1
+0.60,1.500,0.034,arXiv:1802.02985 Table 1
+0.70,2.029,0.040,arXiv:1802.02985 Table 1
+0.80,2.588,0.047,arXiv:1802.02985 Table 1
+0.90,3.164,0.050,arXiv:1802.02985 Table 1
+1.00,3.805,0.056,arXiv:1802.02985 Table 1

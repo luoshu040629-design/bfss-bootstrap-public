@@ -1,0 +1,1061 @@
+{
+  "ExtractedAtCluster": "2026-12-04T00:49:40.804953",
+  "Points": [
+    {
+      "Point": "0.320",
+      "Direction": "lower",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 33,
+        "PrimalK": 0.41530991799395456,
+        "DualK": 0.4155931503199368,
+        "AbsoluteGapK": 0.00028323232598228345,
+        "SignedMinimizationPDK": -0.00028323232598228345,
+        "PErr": 1.081197204666812e-27,
+        "DErr": 1.2266653112342013e-23,
+        "RErr": 0.09698263831221665,
+        "Mu": 2.556483306144777e-15,
+        "QConditionExponent": 72,
+        "MaxBlockConditionExponent": 25,
+        "PStep": 0.17695405787240628,
+        "DStep": 0.17695405787240628,
+        "Beta": 0.5099528755841974,
+        "Seconds": 330.605
+      },
+      "Marker": {
+        "Iteration": 33,
+        "PrimalK": 0.41530991799395456,
+        "DualK": 0.4155931503199368,
+        "AbsoluteGapK": 0.00028323232598228345,
+        "SignedMinimizationPDK": -0.00028323232598228345,
+        "PErr": 1.081197204666812e-27,
+        "DErr": 1.2266653112342013e-23,
+        "RErr": 0.09698263831221665,
+        "Mu": 2.556483306144777e-15,
+        "QConditionExponent": 72,
+        "MaxBlockConditionExponent": 25,
+        "PStep": 0.17695405787240628,
+        "DStep": 0.17695405787240628,
+        "Beta": 0.5099528755841974,
+        "Seconds": 330.605
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 24,
+        "End": 33,
+        "DeltaP": -0.001289921492032109,
+        "DeltaD": -0.0013157222633480847,
+        "DeltaMid": -0.0013028218776900968,
+        "MidRange": 0.0013028218776900968,
+        "GapChangePercent": -8.348869924129732,
+        "RErrRatio": 5.709940279673359
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 14,
+        "End": 33,
+        "DeltaP": -0.002636501029888716,
+        "DeltaD": -0.002687552924847958,
+        "DeltaMid": -0.002662026977368337,
+        "MidRange": 0.002662026977368337,
+        "GapChangePercent": -15.272002613657943,
+        "RErrRatio": 12.468923516165441
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 24,
+        "End": 33,
+        "DeltaP": -0.001289921492032109,
+        "DeltaD": -0.0013157222633480847,
+        "DeltaMid": -0.0013028218776900968,
+        "MidRange": 0.0013028218776900968,
+        "GapChangePercent": -8.348869924129732,
+        "RErrRatio": 5.709940279673359
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-x0p32-512-original-audit-v1/lower/out/iterations.json",
+          "SHA256": "6ec632954ee8f088402cd073c712c0d101d7f2ff55f40adca968307db3567b26",
+          "Bytes": 72325
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.320",
+      "Direction": "upper",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 152,
+        "PrimalK": 0.45070823934867776,
+        "DualK": 0.4507025127792438,
+        "AbsoluteGapK": 5.72656943399978e-06,
+        "SignedMinimizationPDK": -5.72656943399978e-06,
+        "PErr": 1.6113687454573657e-63,
+        "DErr": 7.620884719022297e-43,
+        "RErr": 3096100646.8733387,
+        "Mu": 5.755352915563173e-17,
+        "QConditionExponent": 111,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.10822413437052827,
+        "DStep": 0.10822413437052827,
+        "Beta": 0.4327253565816037,
+        "Seconds": 297.578
+      },
+      "Marker": {
+        "Iteration": 152,
+        "PrimalK": 0.45070823934867776,
+        "DualK": 0.4507025127792438,
+        "AbsoluteGapK": 5.72656943399978e-06,
+        "SignedMinimizationPDK": -5.72656943399978e-06,
+        "PErr": 1.6113687454573657e-63,
+        "DErr": 7.620884719022297e-43,
+        "RErr": 3096100646.8733387,
+        "Mu": 5.755352915563173e-17,
+        "QConditionExponent": 111,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.10822413437052827,
+        "DStep": 0.10822413437052827,
+        "Beta": 0.4327253565816037,
+        "Seconds": 297.578
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 143,
+        "End": 152,
+        "DeltaP": 1.7398710452254385e-05,
+        "DeltaD": 1.7739202359701167e-05,
+        "DeltaMid": 1.7568956405977776e-05,
+        "MidRange": 1.7568956405977776e-05,
+        "GapChangePercent": -5.612138863991767,
+        "RErrRatio": 1.6401034510234467
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 133,
+        "End": 152,
+        "DeltaP": 3.8214471268338546e-05,
+        "DeltaD": 3.905998180570025e-05,
+        "DeltaMid": 3.86372265370194e-05,
+        "MidRange": 3.86372265370194e-05,
+        "GapChangePercent": -12.865189422859125,
+        "RErrRatio": 3.6661369507270707
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 143,
+        "End": 152,
+        "DeltaP": 1.7398710452254385e-05,
+        "DeltaD": 1.7739202359701167e-05,
+        "DeltaMid": 1.7568956405977776e-05,
+        "MidRange": 1.7568956405977776e-05,
+        "GapChangePercent": -5.612138863991767,
+        "RErrRatio": 1.6401034510234467
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-x0p32-512-upper-strict-feas-v1/upper/out/iterations.json",
+          "SHA256": "85ab6557fd736291edaef59fd77a7f84799c58e0dd3c5710c621ff57f2561dff",
+          "Bytes": 333169
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.325",
+      "Direction": "upper",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 192,
+        "PrimalK": 0.4547410917191061,
+        "DualK": 0.4547238158169622,
+        "AbsoluteGapK": 1.727590214387992e-05,
+        "SignedMinimizationPDK": -1.727590214387992e-05,
+        "PErr": 2.1549388319907934e-32,
+        "DErr": 1.28610090705142e-28,
+        "RErr": 602.5087429845884,
+        "Mu": 1.5136647214906556e-16,
+        "QConditionExponent": 83,
+        "MaxBlockConditionExponent": 30,
+        "PStep": 0.11103953465578907,
+        "DStep": 0.11103953465578907,
+        "Beta": 0.4973056257883317,
+        "Seconds": 375.567
+      },
+      "Marker": {
+        "Iteration": 192,
+        "PrimalK": 0.4547410917191061,
+        "DualK": 0.4547238158169622,
+        "AbsoluteGapK": 1.727590214387992e-05,
+        "SignedMinimizationPDK": -1.727590214387992e-05,
+        "PErr": 2.1549388319907934e-32,
+        "DErr": 1.28610090705142e-28,
+        "RErr": 602.5087429845884,
+        "Mu": 1.5136647214906556e-16,
+        "QConditionExponent": 83,
+        "MaxBlockConditionExponent": 30,
+        "PStep": 0.11103953465578907,
+        "DStep": 0.11103953465578907,
+        "Beta": 0.4973056257883317,
+        "Seconds": 375.567
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 183,
+        "End": 192,
+        "DeltaP": 4.7138636294408176e-05,
+        "DeltaD": 4.827439811938561e-05,
+        "DeltaMid": 4.770651720692465e-05,
+        "MidRange": 4.770651720692465e-05,
+        "GapChangePercent": -6.168708199814432,
+        "RErrRatio": 2.2238615752012927
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 173,
+        "End": 192,
+        "DeltaP": 9.433424518706657e-05,
+        "DeltaD": 9.954882901302975e-05,
+        "DeltaMid": 9.694153710004816e-05,
+        "MidRange": 9.694153710004816e-05,
+        "GapChangePercent": -23.185732104554933,
+        "RErrRatio": 2.7740792174633166
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 183,
+        "End": 192,
+        "DeltaP": 4.7138636294408176e-05,
+        "DeltaD": 4.827439811938561e-05,
+        "DeltaMid": 4.770651720692465e-05,
+        "MidRange": 4.770651720692465e-05,
+        "GapChangePercent": -6.168708199814432,
+        "RErrRatio": 2.2238615752012927
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-scaled-x0p325-512-upper-recovery-v2/upper/out/iterations.json",
+          "SHA256": "3372606dd3de9ce2b265689beaebf39aac10424b25d49d8aafebc8c3805a9f3d",
+          "Bytes": 418463
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.330",
+      "Direction": "lower",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 142,
+        "PrimalK": 0.38946882089827334,
+        "DualK": 0.38952139074960934,
+        "AbsoluteGapK": 5.256985133598581e-05,
+        "SignedMinimizationPDK": -5.256985133598581e-05,
+        "PErr": 1.1438894770934386e-71,
+        "DErr": 1.4351974975261963e-42,
+        "RErr": 91348299253.93454,
+        "Mu": 4.924005171237516e-16,
+        "QConditionExponent": 112,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.1470421541654402,
+        "DStep": 0.1470421541654402,
+        "Beta": 0.46499696796256385,
+        "Seconds": 295.812
+      },
+      "Marker": {
+        "Iteration": 142,
+        "PrimalK": 0.38946882089827334,
+        "DualK": 0.38952139074960934,
+        "AbsoluteGapK": 5.256985133598581e-05,
+        "SignedMinimizationPDK": -5.256985133598581e-05,
+        "PErr": 1.1438894770934386e-71,
+        "DErr": 1.4351974975261963e-42,
+        "RErr": 91348299253.93454,
+        "Mu": 4.924005171237516e-16,
+        "QConditionExponent": 112,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.1470421541654402,
+        "DStep": 0.1470421541654402,
+        "Beta": 0.46499696796256385,
+        "Seconds": 295.812
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 133,
+        "End": 142,
+        "DeltaP": -0.00021104936926896745,
+        "DeltaD": -0.00021614691412102927,
+        "DeltaMid": -0.0002135981416950261,
+        "MidRange": 0.0002135981416950261,
+        "GapChangePercent": -8.839561327628765,
+        "RErrRatio": 2.3175578019449543
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 123,
+        "End": 142,
+        "DeltaP": -0.00046910698655650007,
+        "DeltaD": -0.0004925854652304551,
+        "DeltaMid": -0.00048084622589350534,
+        "MidRange": 0.00048084622589350534,
+        "GapChangePercent": -30.873102237651505,
+        "RErrRatio": 6.73188680217
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 133,
+        "End": 142,
+        "DeltaP": -0.00021104936926896745,
+        "DeltaD": -0.00021614691412102927,
+        "DeltaMid": -0.0002135981416950261,
+        "MidRange": 0.0002135981416950261,
+        "GapChangePercent": -8.839561327628765,
+        "RErrRatio": 2.3175578019449543
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-x0p33-512-lower-strict-feas-v1/lower/out/iterations.json",
+          "SHA256": "1b03b5a40d141d3f4beee396cb4d9e0f1d948d93d3a3ffae9c3afd1d43f9636c",
+          "Bytes": 310945
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.335",
+      "Direction": "upper",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 332,
+        "PrimalK": 0.4651694847693607,
+        "DualK": 0.4651584734272577,
+        "AbsoluteGapK": 1.1011342102982504e-05,
+        "SignedMinimizationPDK": -1.1011342102982504e-05,
+        "PErr": 5.397588177585014e-38,
+        "DErr": 2.65697287271833e-34,
+        "RErr": 317498.70862545166,
+        "Mu": 1.0578548175615875e-16,
+        "QConditionExponent": 94,
+        "MaxBlockConditionExponent": 36,
+        "PStep": 0.12495734448290292,
+        "DStep": 0.12495734448290292,
+        "Beta": 0.46949197672995696,
+        "Seconds": 316.675
+      },
+      "Marker": {
+        "Iteration": 332,
+        "PrimalK": 0.4651694847693607,
+        "DualK": 0.4651584734272577,
+        "AbsoluteGapK": 1.1011342102982504e-05,
+        "SignedMinimizationPDK": -1.1011342102982504e-05,
+        "PErr": 5.397588177585014e-38,
+        "DErr": 2.65697287271833e-34,
+        "RErr": 317498.70862545166,
+        "Mu": 1.0578548175615875e-16,
+        "QConditionExponent": 94,
+        "MaxBlockConditionExponent": 36,
+        "PStep": 0.12495734448290292,
+        "DStep": 0.12495734448290292,
+        "Beta": 0.46949197672995696,
+        "Seconds": 316.675
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 323,
+        "End": 332,
+        "DeltaP": 3.793759183262635e-05,
+        "DeltaD": 3.8286957808775224e-05,
+        "DeltaMid": 3.811227482070079e-05,
+        "MidRange": 3.811227482070079e-05,
+        "GapChangePercent": -3.0752130389386734,
+        "RErrRatio": 1.7275051311182317
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 313,
+        "End": 332,
+        "DeltaP": 8.148359746340539e-05,
+        "DeltaD": 8.219393428671173e-05,
+        "DeltaMid": 8.183876587508632e-05,
+        "MidRange": 8.183876587508632e-05,
+        "GapChangePercent": -6.060026279803554,
+        "RErrRatio": 3.2103856681115284
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 323,
+        "End": 332,
+        "DeltaP": 3.793759183262635e-05,
+        "DeltaD": 3.8286957808775224e-05,
+        "DeltaMid": 3.811227482070079e-05,
+        "MidRange": 3.811227482070079e-05,
+        "GapChangePercent": -3.0752130389386734,
+        "RErrRatio": 1.7275051311182317
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-scaled-x0p335-512-upper-v1/upper/out/iterations.json",
+          "SHA256": "8786747edcbac26ae8f4d9d3489787bce2bda4e764c93d67ef022f3e356d79c8",
+          "Bytes": 727598
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.375",
+      "Direction": "lower",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 129,
+        "PrimalK": 0.3316487416374865,
+        "DualK": 0.3317323772425103,
+        "AbsoluteGapK": 8.363560502383643e-05,
+        "SignedMinimizationPDK": -8.363560502383643e-05,
+        "PErr": 1.6160464056392656e-66,
+        "DErr": 1.3932746918328305e-41,
+        "RErr": 13248588589.43281,
+        "Mu": 7.276920408131252e-16,
+        "QConditionExponent": 110,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.16114270486785492,
+        "DStep": 0.16114270486785492,
+        "Beta": 0.5015154280610139,
+        "Seconds": 297.805
+      },
+      "Marker": {
+        "Iteration": 129,
+        "PrimalK": 0.3316487416374865,
+        "DualK": 0.3317323772425103,
+        "AbsoluteGapK": 8.363560502383643e-05,
+        "SignedMinimizationPDK": -8.363560502383643e-05,
+        "PErr": 1.6160464056392656e-66,
+        "DErr": 1.3932746918328305e-41,
+        "RErr": 13248588589.43281,
+        "Mu": 7.276920408131252e-16,
+        "QConditionExponent": 110,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.16114270486785492,
+        "DStep": 0.16114270486785492,
+        "Beta": 0.5015154280610139,
+        "Seconds": 297.805
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 120,
+        "End": 129,
+        "DeltaP": -0.00027499407721359725,
+        "DeltaD": -0.00031031373127476947,
+        "DeltaMid": -0.0002926539042442111,
+        "MidRange": 0.0002926539042442111,
+        "GapChangePercent": -29.69154481515215,
+        "RErrRatio": 0.5234049063150662
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 110,
+        "End": 129,
+        "DeltaP": -0.0009804835899492326,
+        "DeltaD": -0.0011098283545327714,
+        "DeltaMid": -0.0010451559722410297,
+        "MidRange": 0.0010451559722410297,
+        "GapChangePercent": -60.73083863174068,
+        "RErrRatio": 6.015999248588776
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 120,
+        "End": 129,
+        "DeltaP": -0.00027499407721359725,
+        "DeltaD": -0.00031031373127476947,
+        "DeltaMid": -0.0002926539042442111,
+        "MidRange": 0.0002926539042442111,
+        "GapChangePercent": -29.69154481515215,
+        "RErrRatio": 0.5234049063150662
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-x0p375-512-lower-strict-feas-v1/lower/out/iterations.json",
+          "SHA256": "436ba693fc19c782a5adaf2379a3a9035902cd02d7d52b8668d039ce18ef3292",
+          "Bytes": 282493
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.550",
+      "Direction": "lower",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 7,
+        "PrimalK": 0.22545592843230927,
+        "DualK": 0.225560558873224,
+        "AbsoluteGapK": 0.00010463044091472482,
+        "SignedMinimizationPDK": -0.00010463044091472482,
+        "PErr": 2.8507337284107174e-64,
+        "DErr": 8.150648412711293e-42,
+        "RErr": 33301492293.052475,
+        "Mu": 9.5363990798653e-16,
+        "QConditionExponent": 111,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.16670448592964704,
+        "DStep": 0.16670448592964704,
+        "Beta": 0.4581355154380898,
+        "Seconds": 298.742
+      },
+      "Marker": {
+        "Iteration": 7,
+        "PrimalK": 0.22545592843230927,
+        "DualK": 0.225560558873224,
+        "AbsoluteGapK": 0.00010463044091472482,
+        "SignedMinimizationPDK": -0.00010463044091472482,
+        "PErr": 2.8507337284107174e-64,
+        "DErr": 8.150648412711293e-42,
+        "RErr": 33301492293.052475,
+        "Mu": 9.5363990798653e-16,
+        "QConditionExponent": 111,
+        "MaxBlockConditionExponent": 45,
+        "PStep": 0.16670448592964704,
+        "DStep": 0.16670448592964704,
+        "Beta": 0.4581355154380898,
+        "Seconds": 298.742
+      },
+      "Window10": {
+        "N": 7,
+        "Start": 1,
+        "End": 7,
+        "DeltaP": -0.00028417802009342297,
+        "DeltaD": -0.0003034641676347427,
+        "DeltaMid": -0.0002938210938641106,
+        "MidRange": 0.0002938210938641106,
+        "GapChangePercent": -15.563814160483513,
+        "RErrRatio": 2.917141123255797
+      },
+      "Window20": {
+        "N": 7,
+        "Start": 1,
+        "End": 7,
+        "DeltaP": -0.00028417802009342297,
+        "DeltaD": -0.0003034641676347427,
+        "DeltaMid": -0.0002938210938641106,
+        "MidRange": 0.0002938210938641106,
+        "GapChangePercent": -15.563814160483513,
+        "RErrRatio": 2.917141123255797
+      },
+      "MarkerWindow10": {
+        "N": 7,
+        "Start": 1,
+        "End": 7,
+        "DeltaP": -0.00028417802009342297,
+        "DeltaD": -0.0003034641676347427,
+        "DeltaMid": -0.0002938210938641106,
+        "MidRange": 0.0002938210938641106,
+        "GapChangePercent": -15.563814160483513,
+        "RErrRatio": 2.917141123255797
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-x0p55-512-lower-strict-feas-memory-recovery-v2/lower/out/iterations.json",
+          "SHA256": "7b5b62272f483db95acddd3a5b3ae26e93d3d15ab4405961013a748e31f58091",
+          "Bytes": 15308
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.550",
+      "Direction": "upper",
+      "Historical": false,
+      "Latest": {
+        "Iteration": 173,
+        "PrimalK": 0.6277254223862732,
+        "DualK": 0.6277069653197148,
+        "AbsoluteGapK": 1.8457066558376835e-05,
+        "SignedMinimizationPDK": -1.8457066558376835e-05,
+        "PErr": 3.0513674947691106e-33,
+        "DErr": 3.386336324865833e-29,
+        "RErr": 1499.7970808183404,
+        "Mu": 1.7611899522293155e-16,
+        "QConditionExponent": 83,
+        "MaxBlockConditionExponent": 31,
+        "PStep": 0.15306775662106945,
+        "DStep": 0.15306775662106945,
+        "Beta": 0.4626256041788089,
+        "Seconds": 366.011
+      },
+      "Marker": {
+        "Iteration": 173,
+        "PrimalK": 0.6277254223862732,
+        "DualK": 0.6277069653197148,
+        "AbsoluteGapK": 1.8457066558376835e-05,
+        "SignedMinimizationPDK": -1.8457066558376835e-05,
+        "PErr": 3.0513674947691106e-33,
+        "DErr": 3.386336324865833e-29,
+        "RErr": 1499.7970808183404,
+        "Mu": 1.7611899522293155e-16,
+        "QConditionExponent": 83,
+        "MaxBlockConditionExponent": 31,
+        "PStep": 0.15306775662106945,
+        "DStep": 0.15306775662106945,
+        "Beta": 0.4626256041788089,
+        "Seconds": 366.011
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 164,
+        "End": 173,
+        "DeltaP": 8.182354240415801e-05,
+        "DeltaD": 8.422058122170561e-05,
+        "DeltaMid": 8.302206181298732e-05,
+        "MidRange": 8.302206181298732e-05,
+        "GapChangePercent": -11.494325813939666,
+        "RErrRatio": 1.9388542003535805
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 154,
+        "End": 173,
+        "DeltaP": 0.00018474972863835593,
+        "DeltaD": 0.00019071394175707024,
+        "DeltaMid": 0.00018773183519771308,
+        "MidRange": 0.00018773183519771308,
+        "GapChangePercent": -24.422197352469112,
+        "RErrRatio": 3.6659425292658994
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 164,
+        "End": 173,
+        "DeltaP": 8.182354240415801e-05,
+        "DeltaD": 8.422058122170561e-05,
+        "DeltaMid": 8.302206181298732e-05,
+        "MidRange": 8.302206181298732e-05,
+        "GapChangePercent": -11.494325813939666,
+        "RErrRatio": 1.9388542003535805
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p55-512-upper-recovery-v2/upper/out/iterations.json",
+          "SHA256": "cc9f290847d770646ec1c43c0e814c59424685859135c315b38a6064cd514087",
+          "Bytes": 379520
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.325",
+      "Direction": "lower",
+      "Historical": true,
+      "Latest": {
+        "Iteration": 110,
+        "PrimalK": 0.4180200727633431,
+        "DualK": 0.40132011798778094,
+        "AbsoluteGapK": 0.016699954775562163,
+        "SignedMinimizationPDK": 0.016699954775562163,
+        "PErr": 4.189562782306483e-23,
+        "DErr": 2.7362663960420913e-19,
+        "RErr": 0.010320655979344638,
+        "Mu": 9.504183327186237e-14,
+        "QConditionExponent": 61,
+        "MaxBlockConditionExponent": 21,
+        "PStep": 0.34109161765653206,
+        "DStep": 0.34109161765653206,
+        "Beta": 0.1,
+        "Seconds": 365.678
+      },
+      "Marker": {
+        "Iteration": 110,
+        "PrimalK": 0.4180200727633431,
+        "DualK": 0.40132011798778094,
+        "AbsoluteGapK": 0.016699954775562163,
+        "SignedMinimizationPDK": 0.016699954775562163,
+        "PErr": 4.189562782306483e-23,
+        "DErr": 2.7362663960420913e-19,
+        "RErr": 0.010320655979344638,
+        "Mu": 9.504183327186237e-14,
+        "QConditionExponent": 61,
+        "MaxBlockConditionExponent": 21,
+        "PStep": 0.34109161765653206,
+        "DStep": 0.34109161765653206,
+        "Beta": 0.1,
+        "Seconds": 365.678
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 101,
+        "End": 110,
+        "DeltaP": -0.018051911520591657,
+        "DeltaD": 0.124060341889706,
+        "DeltaMid": 0.05300421518455711,
+        "MidRange": 0.05300421518455711,
+        "GapChangePercent": -89.48446409358026,
+        "RErrRatio": 0.07989647081280493
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 91,
+        "End": 110,
+        "DeltaP": -0.020309283302732628,
+        "DeltaD": 1.6477461628775534,
+        "DeltaMid": 0.8137184397874103,
+        "MidRange": 0.8137184397874103,
+        "GapChangePercent": -99.00876087020778,
+        "RErrRatio": 0.006063819698265722
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 101,
+        "End": 110,
+        "DeltaP": -0.018051911520591657,
+        "DeltaD": 0.124060341889706,
+        "DeltaMid": 0.05300421518455711,
+        "MidRange": 0.05300421518455711,
+        "GapChangePercent": -89.48446409358026,
+        "RErrRatio": 0.07989647081280493
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-scaled-x0p325-512-v1/lower/out/iterations.json",
+          "SHA256": "ee28363bba467a741f276c1359c9729a7d754cd9b9869b0c2b804d58bbb8ab1f",
+          "Bytes": 240337
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.340",
+      "Direction": "lower",
+      "Historical": true,
+      "Latest": {
+        "Iteration": 114,
+        "PrimalK": 0.39406894532817394,
+        "DualK": 0.39073443159743304,
+        "AbsoluteGapK": 0.0033345137307409125,
+        "SignedMinimizationPDK": 0.0033345137307409125,
+        "PErr": 9.964581734558546e-24,
+        "DErr": 5.63691290160258e-20,
+        "RErr": 0.005775801789196278,
+        "Mu": 2.6997726027200244e-14,
+        "QConditionExponent": 63,
+        "MaxBlockConditionExponent": 22,
+        "PStep": 0.27808864459075644,
+        "DStep": 0.27808864459075644,
+        "Beta": 0.1,
+        "Seconds": 447.552
+      },
+      "Marker": {
+        "Iteration": 114,
+        "PrimalK": 0.39406894532817394,
+        "DualK": 0.39073443159743304,
+        "AbsoluteGapK": 0.0033345137307409125,
+        "SignedMinimizationPDK": 0.0033345137307409125,
+        "PErr": 9.964581734558546e-24,
+        "DErr": 5.63691290160258e-20,
+        "RErr": 0.005775801789196278,
+        "Mu": 2.6997726027200244e-14,
+        "QConditionExponent": 63,
+        "MaxBlockConditionExponent": 22,
+        "PStep": 0.27808864459075644,
+        "DStep": 0.27808864459075644,
+        "Beta": 0.1,
+        "Seconds": 447.552
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 105,
+        "End": 114,
+        "DeltaP": -0.02141897411093957,
+        "DeltaD": 0.045507886366800254,
+        "DeltaMid": 0.012044456127930314,
+        "MidRange": 0.012044456127930314,
+        "GapChangePercent": -95.25412964334188,
+        "RErrRatio": 0.1046604853980247
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 95,
+        "End": 114,
+        "DeltaP": -0.043790207451248175,
+        "DeltaD": 0.558221736055818,
+        "DeltaMid": 0.25721576430228493,
+        "MidRange": 0.25721576430228493,
+        "GapChangePercent": -99.44915615002418,
+        "RErrRatio": 0.017169406847330662
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 105,
+        "End": 114,
+        "DeltaP": -0.02141897411093957,
+        "DeltaD": 0.045507886366800254,
+        "DeltaMid": 0.012044456127930314,
+        "MidRange": 0.012044456127930314,
+        "GapChangePercent": -95.25412964334188,
+        "RErrRatio": 0.1046604853980247
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p34-512-shared-v1/lower/out/iterations.json",
+          "SHA256": "e3cdf72163e8cf0f96bb4b0967c395332b4fc7df5c15f4df435b626351f4dca7",
+          "Bytes": 249081
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.350",
+      "Direction": "lower",
+      "Historical": true,
+      "Latest": {
+        "Iteration": 90,
+        "PrimalK": 0.3784942969172183,
+        "DualK": 0.37912096350362606,
+        "AbsoluteGapK": 0.0006266665864077539,
+        "SignedMinimizationPDK": -0.0006266665864077539,
+        "PErr": 7.905106614517246e-25,
+        "DErr": 5.709727328784277e-21,
+        "RErr": 0.005361224351331727,
+        "Mu": 7.391749963646911e-15,
+        "QConditionExponent": 65,
+        "MaxBlockConditionExponent": 22,
+        "PStep": 0.2218838037068496,
+        "DStep": 0.2218838037068496,
+        "Beta": 0.44250896219222235,
+        "Seconds": 330.315
+      },
+      "Marker": {
+        "Iteration": 78,
+        "PrimalK": 0.3861333693778864,
+        "DualK": 0.3761465398784654,
+        "AbsoluteGapK": 0.009986829499420983,
+        "SignedMinimizationPDK": 0.009986829499420983,
+        "PErr": 2.1326033413157594e-23,
+        "DErr": 1.5403440045964344e-19,
+        "RErr": 0.007890130069585747,
+        "Mu": 6.194510959310691e-14,
+        "QConditionExponent": 62,
+        "MaxBlockConditionExponent": 21,
+        "PStep": 0.2775581717570806,
+        "DStep": 0.2775581717570806,
+        "Beta": 0.1,
+        "Seconds": 335.02
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 81,
+        "End": 90,
+        "DeltaP": -0.004457601174221115,
+        "DeltaD": -0.000891802704485245,
+        "DeltaMid": -0.0026747019393531524,
+        "MidRange": 0.0026747019393531524,
+        "GapChangePercent": -78.67851422515449,
+        "RErrRatio": 1.0111043543428153
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 71,
+        "End": 90,
+        "DeltaP": -0.03235426449061468,
+        "DeltaD": 0.05656814093921636,
+        "DeltaMid": 0.012106938224300867,
+        "MidRange": 0.014861246601301059,
+        "GapChangePercent": -99.29026406640185,
+        "RErrRatio": 0.08625773029686777
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 69,
+        "End": 78,
+        "DeltaP": -0.037161820820920455,
+        "DeltaD": 0.08348322285209658,
+        "DeltaMid": 0.023160701015588037,
+        "MidRange": 0.023160701015588037,
+        "GapChangePercent": -92.35498254990337,
+        "RErrRatio": 0.08739915850671003
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p35-512-v4/lower/scaled-solver-output/iterations.json",
+          "SHA256": "0a49080ac4dedd826b7f07ee2e1e1db26a7921da9025eeab3a092c73ce3caf33",
+          "Bytes": 166560
+        },
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p35-512-v4/lower/out/iterations.json",
+          "SHA256": "e1ba4f99089595e037396fce69c8f18a4b32e9168ca9b546f0b3f1b3e54f91b6",
+          "Bytes": 30721
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.400",
+      "Direction": "lower",
+      "Historical": true,
+      "Latest": {
+        "Iteration": 179,
+        "PrimalK": 0.3382465663641094,
+        "DualK": 0.3395636048325507,
+        "AbsoluteGapK": 0.0013170384684413638,
+        "SignedMinimizationPDK": -0.0013170384684413638,
+        "PErr": 1.4905870710456586e-30,
+        "DErr": 1.527115597732941e-26,
+        "RErr": 27560.609991770783,
+        "Mu": 1.0564154160675118e-14,
+        "QConditionExponent": 79,
+        "MaxBlockConditionExponent": 29,
+        "PStep": 0.14196299092457695,
+        "DStep": 0.14196299092457695,
+        "Beta": 0.26302424150758386,
+        "Seconds": 328.526
+      },
+      "Marker": {
+        "Iteration": 165,
+        "PrimalK": 0.3367253811411865,
+        "DualK": 0.33952545456799865,
+        "AbsoluteGapK": 0.0028000734268121127,
+        "SignedMinimizationPDK": -0.0028000734268121127,
+        "PErr": 1.9205339754389256e-29,
+        "DErr": 1.967598838631681e-25,
+        "RErr": 3842.895780362553,
+        "Mu": 4.3066715163685764e-14,
+        "QConditionExponent": 77,
+        "MaxBlockConditionExponent": 28,
+        "PStep": 0.2022181419242808,
+        "DStep": 0.2022181419242808,
+        "Beta": 0.13246528110076167,
+        "Seconds": 328.092
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 170,
+        "End": 179,
+        "DeltaP": -0.000963302345075634,
+        "DeltaD": -0.001575835896757083,
+        "DeltaMid": -0.0012695691209163584,
+        "MidRange": 0.001283256343245609,
+        "GapChangePercent": -31.744529112856902,
+        "RErrRatio": 1.7299601996066751
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 160,
+        "End": 179,
+        "DeltaP": 0.008617628318555115,
+        "DeltaD": 0.004109014264589539,
+        "DeltaMid": 0.006363321291572299,
+        "MidRange": 0.007646577634817908,
+        "GapChangePercent": -77.39243006039737,
+        "RErrRatio": 49.164884650090386
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 156,
+        "End": 165,
+        "DeltaP": 0.010984066798532477,
+        "DeltaD": 0.008029687566742716,
+        "DeltaMid": 0.009506877182637652,
+        "MidRange": 0.009506877182637652,
+        "GapChangePercent": -51.34075136361591,
+        "RErrRatio": 4.192432571231304
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p4-512-v4/lower/scaled-solver-output/iterations.json",
+          "SHA256": "ab5e6f325028cb6f672fd4f4eea45ed9f3420fd5dd688ed6cb46a902a4387420",
+          "Bytes": 354833
+        },
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p4-512-v4/lower/out/iterations.json",
+          "SHA256": "0da0b1335e34e88da75e28968ded7e4ba26eb61e8c49068cc9e469e60845d7d7",
+          "Bytes": 35072
+        }
+      ],
+      "AuditFiles": []
+    },
+    {
+      "Point": "0.450",
+      "Direction": "lower",
+      "Historical": true,
+      "Latest": {
+        "Iteration": 91,
+        "PrimalK": 0.29955458457219253,
+        "DualK": 0.3009799939199771,
+        "AbsoluteGapK": 0.0014254093477845213,
+        "SignedMinimizationPDK": -0.0014254093477845213,
+        "PErr": 9.442543396164331e-26,
+        "DErr": 6.558485366516161e-22,
+        "RErr": 0.1273123922248331,
+        "Mu": 1.4075656958375224e-14,
+        "QConditionExponent": 69,
+        "MaxBlockConditionExponent": 24,
+        "PStep": 0.1560867437737868,
+        "DStep": 0.1560867437737868,
+        "Beta": 0.4286528183045935,
+        "Seconds": 356.251
+      },
+      "Marker": {
+        "Iteration": 78,
+        "PrimalK": 0.30408456214894675,
+        "DualK": 0.3055078556085874,
+        "AbsoluteGapK": 0.0014232934596407037,
+        "SignedMinimizationPDK": -0.0014232934596407037,
+        "PErr": 7.707595982070956e-25,
+        "DErr": 5.3534469833588665e-21,
+        "RErr": 0.010106580502206353,
+        "Mu": 1.2569398715350996e-14,
+        "QConditionExponent": 67,
+        "MaxBlockConditionExponent": 23,
+        "PStep": 0.13498897182642675,
+        "DStep": 0.13498897182642675,
+        "Beta": 0.5852681187586882,
+        "Seconds": 358.996
+      },
+      "Window10": {
+        "N": 10,
+        "Start": 82,
+        "End": 91,
+        "DeltaP": -0.0030931642018025007,
+        "DeltaD": -0.003212112112317367,
+        "DeltaMid": -0.003152638157059906,
+        "MidRange": 0.003152638157059906,
+        "GapChangePercent": -7.702098065435314,
+        "RErrRatio": 4.8865141126716125
+      },
+      "Window20": {
+        "N": 20,
+        "Start": 72,
+        "End": 91,
+        "DeltaP": -0.008920630537820606,
+        "DeltaD": -0.008109833261309485,
+        "DeltaMid": -0.008515231899565046,
+        "MidRange": 0.008515231899565046,
+        "GapChangePercent": 131.92016792496824,
+        "RErrRatio": 18.855183627450717
+      },
+      "MarkerWindow10": {
+        "N": 10,
+        "Start": 69,
+        "End": 78,
+        "DeltaP": -0.006883817815519222,
+        "DeltaD": -0.0044189962523795145,
+        "DeltaMid": -0.0056514070339493405,
+        "MidRange": 0.0056514070339493405,
+        "GapChangePercent": 36.65434997472903,
+        "RErrRatio": 2.5279007006111107
+      },
+      "Sources": [
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p45-512-v4/lower/scaled-solver-output/iterations.json",
+          "SHA256": "c8c421cddb3a3a1a4712fa03a9d02bff18351908c35097a538df101ba9b1bd31",
+          "Bytes": 166603
+        },
+        {
+          "Path": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/full-generation-20261130/contact-repair-v2/sdpb-complete-x0p45-512-v4/lower/out/iterations.json",
+          "SHA256": "337913a5b0f56c2e9fc75ac730ab30227e3f74dd8c07012ce5548635b8013c8c",
+          "Bytes": 32898
+        }
+      ],
+      "AuditFiles": []
+    }
+  ],
+  "Source": "Read-only native histories; no jobs changed"
+}

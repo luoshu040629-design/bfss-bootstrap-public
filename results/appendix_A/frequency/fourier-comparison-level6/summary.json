@@ -1,0 +1,37 @@
+{
+  "level": 6,
+  "beta": 1.0,
+  "g": 1.0,
+  "convergence": [
+    {
+      "cutoff": 2,
+      "maximum_endpoint_difference_to_time_sos": 0.0002536136076212725,
+      "uniform_contact_corrected_remainder_bound": 0.00010280783344640666,
+      "midpoint_band_width": 0.0311312538279446
+    },
+    {
+      "cutoff": 4,
+      "maximum_endpoint_difference_to_time_sos": 5.395548551107021e-05,
+      "uniform_contact_corrected_remainder_bound": 1.8521604699314677e-05,
+      "midpoint_band_width": 0.03087397933139216
+    },
+    {
+      "cutoff": 8,
+      "maximum_endpoint_difference_to_time_sos": 1.957930873824898e-05,
+      "uniform_contact_corrected_remainder_bound": 2.795719867880797e-06,
+      "midpoint_band_width": 0.030827010498266638
+    }
+  ],
+  "all_numerically_validated": true,
+  "time_and_frequency_intervals_overlap": true,
+  "maximum_same_example_change_N2_to_N8": 9.485879102144601e-05,
+  "maximum_same_example_change_N4_to_N8": 1.5027320043659032e-05,
+  "frequency_witness_factorization_gaps": {
+    "lift_0": 4.517802798531534e-12
+  },
+  "legacy_time_results_valid_comparison": false,
+  "legacy_reason": "invalid adjacent matrix-word reduction and external digitized x2 interval",
+  "infinite_hierarchy_convergence_proved": false,
+  "unique_physical_correlator_determined": false,
+  "rigorously_certified": false
+}

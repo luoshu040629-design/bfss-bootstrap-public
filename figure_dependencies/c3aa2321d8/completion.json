@@ -1,0 +1,55 @@
+{
+  "Time": "2026-11-26T22:15:25.633725",
+  "CompletedRequestedScope": true,
+  "UserRequestedSearchFloor": "0.356",
+  "X2": "0.356",
+  "KBounds": {
+    "lower": "0.485853311705018229915694890903178749692870711650275042377014584175644000379801529518948673191524712202576177901057065978254870776324471286054150595835878119072667490008447374759353162959762659442869658817433104970023754100848244561384962489337912014842783682820499885605315175682963683163878969374745949501925043610733304893611182391766276342531295925184195701844474994650813729995412069117281654965793313082252848682446753781979686486183456370450875243672242039355475150213733696240440595007657422869149455325249752809400252603351621755478923532330240778445458499402894738377578617966268726113337654",
+    "upper": "0.497975294168264577909227778093757623849791319979886021309266563552264348475168162577680937307912713366756785057813838239370266926919865301955280351030181868871511528982461731094284095527452175320470410796000845257430176783807868652145263112230063708140063268171511292634420389790820484700310234634742477024209460053104084413969441867469613668108318127870141925163340113160526804541150800121751028580331589871529547663174292666942829251061151164416335510856027028160355400392152982754756291238823174601686714411035410291563112903286865997531938726551555295483273713942688223414075064743772146182455520"
+  },
+  "AbsoluteNumericalAcceptanceTolerance": "1e-7",
+  "KProofs": {
+    "lower": {
+      "AcceptedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/lower-accepted.json",
+      "AcceptedSHA256": "7c22d5c481b3a590c8d24b6af3cc998dde752c5e7cfebcac14d70e0dd743f8a1",
+      "ValidatedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/trials/extrapolated-dual/lower/validated-result.json",
+      "ValidatedSHA256": "ea1a18e42205241a6e42bde5e22eb3de43ef741c36030e610421f9b19687a80f"
+    },
+    "upper": {
+      "AcceptedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/upper-accepted.json",
+      "AcceptedSHA256": "82cd2984d0c2dd96d23f35b789b505243c2e6a9da9712387621b4282f31d290d",
+      "ValidatedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/trials/extrapolated-dual/upper/validated-result.json",
+      "ValidatedSHA256": "23e08efa04fb73374e4b751a36f992bdd6b2f40b8fcbe7c7132035f8102fd7e7"
+    }
+  },
+  "LowerPointsStopped": 9,
+  "ExactOrIntervalCertificate": false,
+  "GlobalMinimumProved": false,
+  "AuxiliaryPhase1Stopped": {
+    "Time": "2026-11-26T22:15:25.596698",
+    "Reason": "both K endpoints already passed original-coordinate primal/dual and PSD audits; user stopped the search below x2=.356",
+    "CancelledAuxiliaryJobs": [
+      "16918052",
+      "16918053",
+      "16918054",
+      "16918055"
+    ],
+    "PreviouslyRunningCPUs": 56,
+    "DataFilesPreserved": true,
+    "Phase1ClassificationNotUsed": true,
+    "KProofs": {
+      "lower": {
+        "AcceptedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/lower-accepted.json",
+        "AcceptedSHA256": "7c22d5c481b3a590c8d24b6af3cc998dde752c5e7cfebcac14d70e0dd743f8a1",
+        "ValidatedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/trials/extrapolated-dual/lower/validated-result.json",
+        "ValidatedSHA256": "ea1a18e42205241a6e42bde5e22eb3de43ef741c36030e610421f9b19687a80f"
+      },
+      "upper": {
+        "AcceptedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/upper-accepted.json",
+        "AcceptedSHA256": "82cd2984d0c2dd96d23f35b789b505243c2e6a9da9712387621b4282f31d290d",
+        "ValidatedPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/largeN-native9-x0p356-20261126-v1/reduction/native9-control/trials/extrapolated-dual/upper/validated-result.json",
+        "ValidatedSHA256": "23e08efa04fb73374e4b751a36f992bdd6b2f40b8fcbe7c7132035f8102fd7e7"
+      }
+    }
+  }
+}

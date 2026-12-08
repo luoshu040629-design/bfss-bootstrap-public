@@ -1,0 +1,468 @@
+{
+  "original_figure_metadata": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\BFSS-finiteN-N3-N8-20261117\\BFSS-finiteN-N3-N8-redrawn-data-remote-candidates-20261123.json",
+  "original_metadata_sha256": "d79546caa763e221ff50668238cfd2956cc6360ebf1977b80ad8975a12bdd1c3",
+  "source_csv": "D:\\CodexRuns\\bfss-finiteN-level8plus-upper-grid-20261107\\radius-boundary\\BFSS-finiteN-four-panel-level8plus-full-audit-20261107-solid-added-20261109.csv",
+  "snapshot": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-18\\bfss-equal-time-eeb-level6-level8\\N3-N8-seven-lower-points-live-status.json",
+  "snapshot_sha256": "87798527a61589208d41625465c8a23bedc1c3a9dc41a622d05eee6be3e4d16d",
+  "snapshot_checked_at": "2026-11-24T14:25:26.305827",
+  "added_points": [
+    {
+      "case": "N8-x0p3355",
+      "N": 8,
+      "x2": 0.3355,
+      "K": 0.47270878470433225,
+      "K_primal": "0.472708774974106348201401357097",
+      "K_dual": "0.472708784704332256049215186427",
+      "absolute_gap": "0.00000000973022590784781382932991921648",
+      "audit_time": "2026-11-24T11:27:48",
+      "audit_job": "16791207",
+      "strict_interval_certificate": false
+    },
+    {
+      "case": "N8-x0p337",
+      "N": 8,
+      "x2": 0.337,
+      "K": 0.46473832387675174,
+      "K_primal": "0.464738313991867278156040819108",
+      "K_dual": "0.464738323876751733116627425966",
+      "absolute_gap": "0.0000000098848844549605866068577574731",
+      "audit_time": "2026-11-24T11:28:45",
+      "audit_job": "16791209",
+      "strict_interval_certificate": false
+    },
+    {
+      "case": "N8-x0p3385",
+      "N": 8,
+      "x2": 0.3385,
+      "K": 0.4581366576498855,
+      "K_primal": "0.458136652537885423380096771648",
+      "K_dual": "0.458136657649885469330423079892",
+      "absolute_gap": "0.00000000511200004595032630824424928811",
+      "audit_time": "2026-11-24T11:51:23",
+      "audit_job": "16791734",
+      "strict_interval_certificate": false
+    }
+  ],
+  "excluded_new_points": [
+    {
+      "case": "N3-x0p3",
+      "state": "audit-failed"
+    },
+    {
+      "case": "N3-x0p301",
+      "state": "audit-failed"
+    },
+    {
+      "case": "N3-x0p302",
+      "state": "audit-failed"
+    },
+    {
+      "case": "N8-x0p334",
+      "state": "audit-failed"
+    }
+  ],
+  "lower_counts_before": {
+    "3": 30,
+    "8": 19
+  },
+  "lower_counts_after": {
+    "3": 30,
+    "8": 22
+  },
+  "lower_points": {
+    "3": {
+      "0.3025": 0.4315146815970795,
+      "0.3075": 0.4081561879133042,
+      "0.31": 0.3995265710345565,
+      "0.32": 0.37236520125329353,
+      "0.325": 0.3615302610105886,
+      "0.33": 0.35176710228246555,
+      "0.335": 0.3428467088051073,
+      "0.34": 0.3346211211145379,
+      "0.345": 0.32698179386685744,
+      "0.35": 0.3198460364271726,
+      "0.355": 0.31314892096882246,
+      "0.36": 0.3068383116619617,
+      "0.365": 0.3008714620860781,
+      "0.37": 0.2952128994093516,
+      "0.38": 0.2847052530037376,
+      "0.4": 0.26632461850480604,
+      "0.42": 0.2506494646857969,
+      "0.44": 0.23702896331070927,
+      "0.45": 0.23084708658187095,
+      "0.46": 0.2250263923226192,
+      "0.48": 0.21433262094400518,
+      "0.4875": 0.2106114164583253,
+      "0.5": 0.20471977387794635,
+      "0.52": 0.19601467557811314,
+      "0.54": 0.18808231578502915,
+      "0.58": 0.17412651632728934,
+      "0.6": 0.1679448534171175,
+      "0.7": 0.14286093665699337,
+      "0.75": 0.13302075825799775,
+      "0.8": 0.1244824430056129
+    },
+    "8": {
+      "0.3355": 0.47270878470433225,
+      "0.337": 0.46473832387675174,
+      "0.3375": 0.46243286577188686,
+      "0.3385": 0.4581366576498855,
+      "0.34": 0.452,
+      "0.345": 0.43644995014279614,
+      "0.35": 0.4228730534101009,
+      "0.355": 0.41092641926746815,
+      "0.365": 0.3903942950388059,
+      "0.37": 0.3813752250499639,
+      "0.375": 0.37300370101966773,
+      "0.385": 0.35784719681584154,
+      "0.39": 0.35093070295221673,
+      "0.42": 0.316113314205694,
+      "0.425": 0.31117309087301714,
+      "0.46": 0.2813616807068394,
+      "0.49": 0.2607611105116896,
+      "0.54": 0.2331715247199504,
+      "0.58": 0.21536755165200375,
+      "0.62": 0.20031037345347516,
+      "0.65": 0.19,
+      "0.8": 0.153
+    }
+  },
+  "upper_points": {
+    "3": {
+      "0.3025": 0.43400804602766113,
+      "0.3075": 0.4403356165178823,
+      "0.30764": 0.4400323978936979,
+      "0.30804": 0.4407033715796216,
+      "0.30807": 0.4407473944203646,
+      "0.31": 0.44286406389737804,
+      "0.315": 0.4478623696856483,
+      "0.32": 0.4527858478306406,
+      "0.34": 0.4718002602333314,
+      "0.36": 0.48986291675939797,
+      "0.38": 0.5071163065839893,
+      "0.4": 0.5236693841655757,
+      "0.425": 0.5435047862275593,
+      "0.45": 0.5625103763858106,
+      "0.5": 0.59842458259439,
+      "0.55": 0.6320206530306521,
+      "0.6": 0.6637186090939624,
+      "0.65": 0.6938251016967945,
+      "0.7": 0.7225652484910512,
+      "0.75": 0.7501154804628128,
+      "0.8": 0.7766152773175182
+    },
+    "8": {
+      "0.3355": 0.48166938399304665,
+      "0.337": 0.4840322117096559,
+      "0.3375": 0.48454483116039915,
+      "0.3385": 0.4855677165619787,
+      "0.33962": 0.4858444262859067,
+      "0.34": 0.4867152439188817,
+      "0.34002": 0.4867514353274292,
+      "0.3401": 0.48688278431806087,
+      "0.35": 0.4971236397141178,
+      "0.36": 0.5068831805044968,
+      "0.38": 0.5256868985084246,
+      "0.4": 0.5436545486682448,
+      "0.45": 0.5855960828419856,
+      "0.475": 0.605250363644596,
+      "0.5": 0.6241718058900387,
+      "0.55": 0.660129274844805,
+      "0.6": 0.6939667781181481,
+      "0.65": 0.7260395673367261,
+      "0.7": 0.7566104477528673,
+      "0.75": 0.7858803881219815,
+      "0.8": 0.8140103964869818
+    }
+  },
+  "upper_counts_before": {
+    "3": 19,
+    "8": 17
+  },
+  "upper_counts_after": {
+    "3": 21,
+    "8": 21
+  },
+  "added_upper_points": [
+    {
+      "N": 3,
+      "x2": "0.3025",
+      "K_upper": "0.43400804602766114483000640860074578",
+      "K_moment": "0.43400804655155827515765975684738329",
+      "absolute_gap": "5.238971303276533482466375e-10",
+      "absolute_complementarity": "0.00000000328017217470861698400639110352",
+      "primal_PSD_violation": "1.10083087893468539105892761587e-76",
+      "dual_PSD_violation": "6.53891433789971214545052957726e-85",
+      "original_equality_residual": "1.240018812661758889185583e-239",
+      "original_dual_stationarity": "9.01053565365994483077399e-84",
+      "state": "certified",
+      "attempt": "checkpoint-recovery-20261124",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N3-x0p3025\\result.json"
+    },
+    {
+      "N": 3,
+      "x2": "0.3075",
+      "K_upper": "0.44033561651788229462762778649903486",
+      "K_moment": "0.44033561651710813113937258421544727",
+      "absolute_gap": "7.741634882552022835875965e-13",
+      "absolute_complementarity": "1.14602694376987827305812150515e-12",
+      "primal_PSD_violation": "6.57458952114825138701779868413e-58",
+      "dual_PSD_violation": "2.11086221240815125772113275411e-65",
+      "original_equality_residual": "3.158003956688937702266149e-264",
+      "original_dual_stationarity": "1.593982314211969218666788e-76",
+      "state": "certified",
+      "attempt": "attempt-0",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N3-x0p3075\\result.json"
+    },
+    {
+      "N": 8,
+      "x2": "0.3355",
+      "K_upper": "0.4816693839930466447885118094395062",
+      "K_moment": "0.48166938418498868866284662087193937",
+      "absolute_gap": "1.919420438743348114324332e-10",
+      "absolute_complementarity": "0.00000000102810395887582821015619541383",
+      "primal_PSD_violation": "2.13010704231815944119522835601e-76",
+      "dual_PSD_violation": "4.56994464513321207986278494638e-83",
+      "original_equality_residual": "4.363226841763915387402846e-242",
+      "original_dual_stationarity": "7.244977747048499334361164e-83",
+      "state": "certified",
+      "attempt": "checkpoint-recovery-20261124",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N8-x0p3355\\result.json"
+    },
+    {
+      "N": 8,
+      "x2": "0.337",
+      "K_upper": "0.48403221170965587426627879132016649",
+      "K_moment": "0.48403221180651545950238682346636171",
+      "absolute_gap": "9.685958523610803214619522e-11",
+      "absolute_complementarity": "5.28163493632009722204866837133e-10",
+      "primal_PSD_violation": "1.4494847060925081632278616202e-76",
+      "dual_PSD_violation": "8.28814045612336761956954877062e-83",
+      "original_equality_residual": "2.728581566413487403215416e-242",
+      "original_dual_stationarity": "5.648647003311784270328719e-83",
+      "state": "certified",
+      "attempt": "checkpoint-recovery-20261124",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N8-x0p337\\result.json"
+    },
+    {
+      "N": 8,
+      "x2": "0.3375",
+      "K_upper": "0.48454483116039912145729978148103916",
+      "K_moment": "0.48454483115972759960896454409806989",
+      "absolute_gap": "6.715218483352373829692668e-13",
+      "absolute_complementarity": "9.99044583920331207238583437778e-13",
+      "primal_PSD_violation": "1.86650800748753878616116841366e-57",
+      "dual_PSD_violation": "1.12821883816423869319963743216e-64",
+      "original_equality_residual": "4.22735591784517222079114e-265",
+      "original_dual_stationarity": "6.144232140544032948490469e-75",
+      "state": "certified",
+      "attempt": "attempt-0",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N8-x0p3375\\result.json"
+    },
+    {
+      "N": 8,
+      "x2": "0.3385",
+      "K_upper": "0.48556771656197872527064791220094073",
+      "K_moment": "0.48556771656103004759592541651108719",
+      "absolute_gap": "9.486776747224956898535366e-13",
+      "absolute_complementarity": "1.40606240413233425130647816828e-12",
+      "primal_PSD_violation": "2.01933949602057074569547537153e-57",
+      "dual_PSD_violation": "1.72804017728222639937434321295e-64",
+      "original_equality_residual": "5.800394866630904555012319e-265",
+      "original_dual_stationarity": "9.38673111375673623821072e-75",
+      "state": "certified",
+      "attempt": "attempt-0",
+      "result_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results\\N8-x0p3385\\result.json"
+    }
+  ],
+  "upper_results_source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-10-01\\c-users-huawei-documents-codex-2026\\outputs\\finiteN-upper-completion-20261124\\results-summary.json",
+  "upper_results_sha256": "656ffd7c90a696b072f0001a7dc951b42f825ad87de374e474d7d5230e0c2160",
+  "all_previous_points_unchanged": true,
+  "new_points_pass_numerical_audit_threshold": "1e-7",
+  "older_points_audit_status": "inherited from the original figure; not newly certified",
+  "line_interpolation": "piecewise linear for visualization; not a certified continuum bound",
+  "line_width_scale": 0.7,
+  "plot_only_tip_extensions": [
+    {
+      "method": "linear continuation of the first segment of each branch",
+      "plot_only": true,
+      "new_solver_result": false,
+      "lower_support": [
+        [
+          0.294,
+          0.4251386635676664
+        ],
+        [
+          0.296,
+          0.4184544002927361
+        ]
+      ],
+      "upper_support": [
+        [
+          0.294,
+          0.4343426608860679
+        ],
+        [
+          0.296,
+          0.4366510816790494
+        ]
+      ],
+      "intersection": [
+        0.2919530032971482,
+        0.4319799960100542
+      ],
+      "path": [
+        [
+          0.294,
+          0.4251386635676664
+        ],
+        [
+          0.2919530032971482,
+          0.4319799960100542
+        ],
+        [
+          0.294,
+          0.4343426608860679
+        ]
+      ],
+      "N": 3,
+      "level": "7"
+    },
+    {
+      "method": "linear continuation of the first segment of each branch",
+      "plot_only": true,
+      "new_solver_result": false,
+      "lower_support": [
+        [
+          0.3025,
+          0.4315146815970795
+        ],
+        [
+          0.3075,
+          0.4081561879133042
+        ]
+      ],
+      "upper_support": [
+        [
+          0.3025,
+          0.43400804602766113
+        ],
+        [
+          0.3075,
+          0.4403356165178823
+        ]
+      ],
+      "intersection": [
+        0.3020800446270062,
+        0.43347658658258803
+      ],
+      "path": [
+        [
+          0.3025,
+          0.4315146815970795
+        ],
+        [
+          0.3020800446270062,
+          0.43347658658258803
+        ],
+        [
+          0.3025,
+          0.43400804602766113
+        ]
+      ],
+      "N": 3,
+      "level": "8+"
+    },
+    {
+      "method": "linear continuation of the first segment of each branch",
+      "plot_only": true,
+      "new_solver_result": false,
+      "lower_support": [
+        [
+          0.326,
+          0.468028135515771
+        ],
+        [
+          0.328,
+          0.4610494937203814
+        ]
+      ],
+      "upper_support": [
+        [
+          0.326,
+          0.4814849552657643
+        ],
+        [
+          0.328,
+          0.4837900429072723
+        ]
+      ],
+      "intersection": [
+        0.32310098838156354,
+        0.4781437173386414
+      ],
+      "path": [
+        [
+          0.326,
+          0.468028135515771
+        ],
+        [
+          0.32310098838156354,
+          0.4781437173386414
+        ],
+        [
+          0.326,
+          0.4814849552657643
+        ]
+      ],
+      "N": 8,
+      "level": "7"
+    },
+    {
+      "method": "linear continuation of the first segment of each branch",
+      "plot_only": true,
+      "new_solver_result": false,
+      "lower_support": [
+        [
+          0.3355,
+          0.47270878470433225
+        ],
+        [
+          0.337,
+          0.46473832387675174
+        ]
+      ],
+      "upper_support": [
+        [
+          0.3355,
+          0.48166938399304665
+        ],
+        [
+          0.337,
+          0.4840322117096559
+        ]
+      ],
+      "intersection": [
+        0.3341992622072255,
+        0.4796204377871741
+      ],
+      "path": [
+        [
+          0.3355,
+          0.47270878470433225
+        ],
+        [
+          0.3341992622072255,
+          0.4796204377871741
+        ],
+        [
+          0.3355,
+          0.48166938399304665
+        ]
+      ],
+      "N": 8,
+      "level": "8+"
+    }
+  ],
+  "lower_branch_point_markers": "none, matching original figure"
+}

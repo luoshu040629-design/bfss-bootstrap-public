@@ -1,0 +1,70 @@
+(* Reconstruct all physical matrix entries from exact polynomial sources. *)
+$HistoryLength=0;$MaxExtraPrecision=10000;
+taskRoot=DirectoryName[$InputFileName];root=taskRoot<>"/full-exact-20261019";
+Get[root<>"/exact_context.wl"];
+force=Get[sourceRoot<>"/bfss-vector-force-channels.wl"];
+Get[root<>"/hamiltonian_actions_exact.wl"];
+Get[root<>"/grouped_contractions.wl"];
+blockNumber=ToExpression[Environment["BFSS_EXACT_BLOCK"]];
+dest=root<>"/blocks/full-"<>ToString[blockNumber];If[!DirectoryQ[dest],CreateDirectory[dest]];
+stage[name_,extra_:<||>]:=(Export[dest<>"/progress.json",Join[<|"Stage"->name,"Block"->blockNumber,"Updated"->DateString["ISODateTime"],"MemoryBytes"->MemoryInUse[]|>,extra],"RawJSON"];Print[name," ",InputForm[extra]]);
+old=Import[originalRoot<>"/blocks/full-"<>ToString[blockNumber]<>"/ABC.wxf","WXF"];
+ops=old["Operators"];n=Length[ops];
+entriesPath=dest<>"/entries.wxf";entries=If[FileExistsQ[entriesPath],Import[entriesPath,"WXF"],<||>];
+deferredPath=dest<>"/deferred-contractions.wxf";
+deferredSpecs=If[FileExistsQ[deferredPath],Import[deferredPath,"WXF"],<||>];
+contractionCache=<||>;
+directEntry[left_,rightWord_,rightTensor_]:=Module[
+ {wordL=left["Word"],cgL,lr,rr,fields,basis,order,bb,metric,coef,pL,pR,cacheKey},
+ cgL=BFSSGroundStateBootstrap`Private`irrepCGCached[wordL,left["Irrep"]][[left["Occurrence"]]];
+ pL=Times@@Rest[Dimensions[cgL]];pR=Times@@(fieldDim/@rightWord);
+ lr=ArrayReshape[cgL,{First[Dimensions[cgL]],pL}];rr=ArrayReshape[rightTensor,{First[Dimensions[cgL]],pR}];
+ fields=Join[Reverse[wordL],rightWord];If[fields==={},Return[First@Flatten[ConjugateTranspose[lr].rr]]];
+ order=Join[Reverse@Range[Length[wordL]],Range[Length[wordL]+1,Length[fields]]];
+ metric=Which[Length[wordL]==0,SparseArray[{{1,1}->1},{1,1}],Length[wordL]==1,BFSSGroundStateBootstrap`Private`invariantMetric[First[wordL]],True,KroneckerProduct@@(BFSSGroundStateBootstrap`Private`invariantMetric/@wordL)];
+ cacheKey=Hash[{left["Irrep"],left["Occurrence"],wordL/."P"->"X",rightWord/."P"->"X",rightTensor},"SHA256"];
+ If[KeyExistsQ[contractionCache,cacheKey],coef=contractionCache[cacheKey],
+  If[degree9FourSpinorQ[fields],
+   AssociateTo[deferredSpecs,ToString[cacheKey]-><|"LeftCovariant"->(Conjugate[lr].Transpose[metric]),"RightRows"->rr,"Fields"->fields,"Order"->order,"LeftDimension"->pL,"RightDimension"->pR|>];
+   Export[deferredPath,deferredSpecs,"WXF"];coef=Table[deferredCoefficient[cacheKey,q],{q,55}],
+   basis=BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[fields];
+   bb=ArrayReshape[If[Length[fields]>1,Transpose[basis,Prepend[order+1,1]],basis],{First[Dimensions[basis]],pL,pR}];
+   coef=Table[Total[Flatten[(Conjugate[lr].(Transpose[metric].bb[[q]]))rr]],{q,Length[bb]}]];
+  AssociateTo[contractionCache,cacheKey->coef]];
+ (-1)^Count[wordL,"P"] coef.BFSSGroundStateBootstrap`Private`momentVector[fields]];
+variation[op_]:=Module[{word=op["Word"],cg,t=<||>,words=<||>,out,k,v},
+ cg=BFSSGroundStateBootstrap`Private`irrepCGCached[word,op["Irrep"]][[op["Occurrence"]]];
+ Do[Do[out=Join[Take[word,pos-1],action[[2]],Drop[word,pos]];k=ToString[out,InputForm];
+  v=action[[1]]localVariationTensor[cg,word,pos,action[[2]],action[[3]]];
+  AssociateTo[words,k->out];AssociateTo[t,k->(Lookup[t,k,0]+v)],{action,localActions[word[[pos]]]}],{pos,Length[word]}];
+ Table[{words[k],t[k]},{k,Keys[t]}]];
+store[k_,v_]:=(exactRequire[v,k];AssociateTo[entries,k->Expand[v]];Export[entriesPath,entries,"WXF"]);
+stage["exact-block-start",<|"Sources"->n,"Irrep"->First[ops]["Irrep"]|>];
+Do[
+ Do[key=kind<>ToString[{i,j},InputForm];If[KeyExistsQ[entries,key],Continue[]];
+ stage["exact-"<>kind<>"-entry",<|"Row"->i,"Column"->j,"Sources"->n|>];
+ store[key,If[kind==="A",BFSSGroundStateBootstrap`Private`positivityEntry[ops[[i]],ops[[j]]],reverseEntry[ops[[i]],ops[[j]]]]];
+ ,{i,n},{j,n}],{kind,{"A","B"}}];
+Do[
+ If[AllTrue[Range[n],KeyExistsQ[entries,"C"<>ToString[{#,j},InputForm]]&],Continue[]];
+ stage["exact-Hamiltonian-variation",<|"Column"->j,"Sources"->n|>];terms=variation[ops[[j]]];
+ Do[key="C"<>ToString[{i,j},InputForm];If[KeyExistsQ[entries,key],Continue[]];
+  stage["exact-C-entry",<|"Row"->i,"Column"->j,"Sources"->n|>];
+  store[key,Total[(directEntry[ops[[i]],#[[1]],#[[2]]]&)/@terms]],{i,n}],{j,n}];
+groups=makeContractionGroups[deferredSpecs];rules={};
+Do[path=dest<>"/resolved-"<>IntegerString[q,10,3]<>".wxf";
+ If[FileExistsQ[path],qr=Import[path,"WXF"],
+ stage["exact-four-spinor-contractions",<|"Channel"->q,"Channels"->55,"Contractions"->Length[deferredSpecs]|>];
+ canonical=fourSpinorChannel[Join[ConstantArray["Psi",4],ConstantArray["X",3]],q];
+ qr=groupedContractionRules[deferredSpecs,groups,canonical,q];Clear[canonical];exactRequire[qr,"resolved"];
+ Export[path,qr,"WXF"]];rules=Join[rules,qr],{q,If[Length[deferredSpecs]>0,55,0]}];
+mat[k_]:=Table[entries[k<>ToString[{i,j},InputForm]],{i,n},{j,n}];
+aa=mat["A"];bb=mat["B"];cc=mat["C"]/.Dispatch[rules];
+exactRequire[{aa,bb,cc},"ABC"];If[!FreeQ[cc,_deferredCoefficient],Quit[27]];
+mm=DeleteDuplicates@Cases[{aa,bb,cc,old},_BFSSGroundStateBootstrap`Private`bfssMoment|_bfssX8PairingMoment,Infinity];
+diff=Flatten[{aa-old["A"],bb-old["B"],cc-old["C"]}];
+ca=CoefficientArrays[diff,mm];err=Max[0,Abs[Flatten[Normal/@ca]]];
+If[!NumberQ[err]||err>10^-55,stage["regression-failed",<|"Error"->N[err,16]|>];Quit[28]];
+audit=<|"Passed"->True,"SourceExact"->True,"NoDecimalRationalization"->True,"NoCoefficientCutoff"->True,"Block"->blockNumber,"Sources"->n,"OriginalCoefficientDifference"->N[err,16]|>;
+Export[dest<>"/ABC.wxf",<|"Operators"->ops,"SourceIndices"->old["SourceIndices"],"A"->aa,"B"->bb,"C"->cc,"Audit"->audit|>,"WXF"];
+Export[dest<>"/audit.json",audit,"RawJSON"];stage["completed",audit];Quit[];

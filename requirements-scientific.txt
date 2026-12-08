@@ -1,0 +1,11 @@
+numpy
+scipy
+sympy
+mpmath
+matplotlib
+python-flint
+gmpy2
+cvxpy
+clarabel
+psutil
+mosek

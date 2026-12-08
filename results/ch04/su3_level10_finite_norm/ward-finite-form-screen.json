@@ -1,0 +1,972 @@
+{
+  "Schema": "SU3-L10-Ward-finite-form-power-count-v1",
+  "Summary": {
+    "H": {
+      "Multipliers": 55,
+      "MaxGrowth": 7.0,
+      "OldRoutesUsingFiveXMultipliers": 8
+    },
+    "Gauss": {
+      "Multipliers": 644,
+      "MaxGrowth": 7.5,
+      "OldRoutesUsingFiveXMultipliers": 107
+    },
+    "J": {
+      "Multipliers": 447,
+      "MaxGrowth": 7.5,
+      "OldRoutesUsingFiveXMultipliers": 61
+    },
+    "Q": {
+      "Multipliers": 228,
+      "MaxGrowth": 5.5,
+      "OldRoutesUsingFiveXMultipliers": 32
+    }
+  },
+  "Total": 1374,
+  "Records": [
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        0,
+        0,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 1.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        2,
+        0,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        2,
+        0,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        4,
+        0,
+        0
+      ],
+      "Multiplicity": 3,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 5.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        4,
+        0,
+        0
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        4,
+        0,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        6,
+        0,
+        0
+      ],
+      "Multiplicity": 8,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 7.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        6,
+        0,
+        0
+      ],
+      "Multiplicity": 15,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 7.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        6,
+        0,
+        0
+      ],
+      "Multiplicity": 6,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 7.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        1,
+        0,
+        1
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        2,
+        0,
+        1
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        3,
+        0,
+        1
+      ],
+      "Multiplicity": 5,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 3.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        4,
+        0,
+        1
+      ],
+      "Multiplicity": 14,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        5,
+        0,
+        1
+      ],
+      "Multiplicity": 32,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 5.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        0,
+        0,
+        2
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        0,
+        0,
+        2
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        1,
+        0,
+        2
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 2.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        1,
+        0,
+        2
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        1,
+        0,
+        2
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        2,
+        0,
+        2
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        2,
+        0,
+        2
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        2,
+        0,
+        2
+      ],
+      "Multiplicity": 13,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        3,
+        0,
+        2
+      ],
+      "Multiplicity": 11,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        3,
+        0,
+        2
+      ],
+      "Multiplicity": 48,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        3,
+        0,
+        2
+      ],
+      "Multiplicity": 35,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        4,
+        0,
+        2
+      ],
+      "Multiplicity": 148,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        4,
+        0,
+        2
+      ],
+      "Multiplicity": 126,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        0,
+        0,
+        3
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 0.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        1,
+        0,
+        3
+      ],
+      "Multiplicity": 12,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        2,
+        0,
+        3
+      ],
+      "Multiplicity": 56,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        0,
+        0,
+        4
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 1.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "exceptional-multiplier"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        0,
+        0,
+        4
+      ],
+      "Multiplicity": 6,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        0,
+        0,
+        4
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        1,
+        0,
+        4
+      ],
+      "Multiplicity": 54,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "exceptional-multiplier"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        1,
+        0,
+        4
+      ],
+      "Multiplicity": 40,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "exceptional-multiplier"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        1,
+        1,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        1,
+        1,
+        0
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        1,
+        1,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        3,
+        1,
+        0
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        3,
+        1,
+        0
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        3,
+        1,
+        0
+      ],
+      "Multiplicity": 8,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 5.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        5,
+        1,
+        0
+      ],
+      "Multiplicity": 92,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 7.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        5,
+        1,
+        0
+      ],
+      "Multiplicity": 55,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 7.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": true,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        0,
+        1,
+        1
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 1.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        1,
+        1,
+        1
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 2.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        2,
+        1,
+        1
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        3,
+        1,
+        1
+      ],
+      "Multiplicity": 54,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        0,
+        1,
+        2
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        0,
+        1,
+        2
+      ],
+      "Multiplicity": 4,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        0,
+        1,
+        2
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        1,
+        1,
+        2
+      ],
+      "Multiplicity": 8,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        1,
+        1,
+        2
+      ],
+      "Multiplicity": 32,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        1,
+        1,
+        2
+      ],
+      "Multiplicity": 20,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 3.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        2,
+        1,
+        2
+      ],
+      "Multiplicity": 144,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        2,
+        1,
+        2
+      ],
+      "Multiplicity": 104,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        0,
+        1,
+        3
+      ],
+      "Multiplicity": 12,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 1.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        0,
+        2,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 2.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        0,
+        2,
+        0
+      ],
+      "Multiplicity": 1,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "H",
+      "MultiplierGrade": [
+        2,
+        2,
+        0
+      ],
+      "Multiplicity": 9,
+      "GeneratorWeight": 8,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        2,
+        2,
+        0
+      ],
+      "Multiplicity": 24,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        2,
+        2,
+        0
+      ],
+      "Multiplicity": 10,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        0,
+        2,
+        1
+      ],
+      "Multiplicity": 2,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 1.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Q",
+      "MultiplierGrade": [
+        1,
+        2,
+        1
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 7,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        0,
+        2,
+        2
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        0,
+        2,
+        2
+      ],
+      "Multiplicity": 13,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 2.5,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "Gauss",
+      "MultiplierGrade": [
+        1,
+        3,
+        0
+      ],
+      "Multiplicity": 16,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    },
+    {
+      "Family": "J",
+      "MultiplierGrade": [
+        1,
+        3,
+        0
+      ],
+      "Multiplicity": 8,
+      "GeneratorWeight": 6,
+      "TwoClusterExpectationGrowthBound": 4.0,
+      "PassesL1TailTest": true,
+      "OldSpanningProofUsedFiveXRows": false,
+      "PreviousRoute": "complete-row-product-spanning"
+    }
+  ],
+  "SourceSHA256": {
+    "full-moment-ward-character-inventory.json": "b89c6d4d507f27784de46dc65536d63cfb8a64da19f67383a849f674120829b0",
+    "full-ward-factorization-coverage.json": "86ad6b68f8af1deb8411ca5f6814aaa437652ac4892a611f4c28e7e71fef92cd",
+    "ward-fusion-plan.json": "d48fbbc04af856b130e34104c66a3501e3b0166ae6eaabf5fad038e862bca640"
+  },
+  "PhysicalBoundaryDomainProof": false
+}

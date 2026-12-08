@@ -1,0 +1,103 @@
+(* Certified invariant-component identities. The large Psi^6 basis is streamed. *)
+$HistoryLength=0;$MaxExtraPrecision=10000;
+root="D:/CodexRuns/bfss-N3-m2-complete-20261117";precision=80;
+Get["D:/CodexRuns/bfss-shared-source-output/BFSSFiniteNBootstrap.wl"];
+dest=root<>"/kinematics";If[!DirectoryQ[dest],CreateDirectory[dest]];
+stage[name_,more_:<||>]:=(Print[name," ",InputForm[more]];Export[dest<>"/progress.json",Join[<|"Stage"->name,"Time"->DateString["ISODateTime"],"KernelPID"->$ProcessID,"MemoryBytes"->MemoryInUse[]|>,more],"RawJSON"]);
+canonicalWord[ns_,nv_]:=Join[ConstantArray["Psi",ns],ConstantArray["X",nv]];
+componentDims[fields_]:=If[#==="Psi",16,9]&/@fields;
+radices[dims_]:=Reverse[Most[FoldList[Times,1,Reverse[dims]]]];
+flatIndex[coords_,dims_]:=1+(coords-1).radices[dims];
+coordinates[index_,dims_]:=Table[1+Mod[Quotient[index-1,radices[dims][[jj]]],dims[[jj]]],{jj,Length[dims]}];
+multiplicity[ns_,nv_]:=multiplicity[ns,nv]=BFSSGroundStateBootstrap`BFSSInvariantMultiplicity[canonicalWord[ns,nv]];
+canonicalFlat[ns_,nv_]:=canonicalFlat[ns,nv]=Module[{tensor,name},
+ stage["load-invariant-family",<|"Spinors"->ns,"Vectors"->nv|>];
+ Which[
+ ns==2&&MemberQ[{3,4,5},nv],name=StringJoin[ConstantArray["s",ns],ConstantArray["v",nv]];
+  Import["D:/CodexRuns/bfss-static-original-repair-20261008/"<>name<>"-basis-flat-p80.wxf","WXF"],
+ ns==4&&MemberQ[{1,2},nv],tensor=Import["D:/CodexRuns/bfss-level8plus-cross-psd-20261012/entries/exact-4s"<>ToString[nv]<>"v.wxf","WXF"];
+  ArrayReshape[N[tensor,precision],{First@Dimensions[tensor],Times@@Rest@Dimensions[tensor]}],
+ True,tensor=BFSSGroundStateBootstrap`BFSSInvariantTensorBasis[canonicalWord[ns,nv]];
+  ArrayReshape[N[tensor,precision],{First@Dimensions[tensor],Times@@Rest@Dimensions[tensor]}]]];
+canonicalRow[6,0,channel_]:=Flatten[N[Import["D:/CodexRuns/bfss-level8-static/psi6-symbolic-checkpoints/basis-channel-"<>IntegerString[channel,10,2]<>".wxf","WXF"],precision]];
+canonicalRow[ns_,nv_,channel_]:=canonicalFlat[ns,nv][[channel]];
+valueCache=<||>;
+pairings[{}]:={{}};
+pairings[list_List]:=With[{first=First[list],rest=Rest[list]},Flatten[Table[(Prepend[#,{first,rest[[ii]]}]&)/@pairings[Delete[rest,ii]],{ii,Length[rest]}],1]];
+pairings8=pairings[Range[8]];
+pairingValues[coords_]:=Table[Times@@(metric["X"][[coord[[#[[1]]]],coord[[#[[2]]]]]]&/@pairs),{pairs,pairings8},{coord,coords}];
+values[fields_,coords_]/;FreeQ[fields,"Psi"]&&Length[fields]==8:=N[pairingValues[coords],precision];
+values[fields_,coords_]:=Module[{ns=Count[fields,"Psi"],nv,positions,dims,columns,key,result,row},
+ If[fields==={},Return[{ConstantArray[1,Length[coords]]}]];
+ nv=Length[fields]-ns;positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];
+ dims=componentDims[canonicalWord[ns,nv]];columns=flatIndex[#[[positions]],dims]&/@coords;
+ key=ToString[{ns,nv,columns},InputForm];If[KeyExistsQ[valueCache,key],Return[valueCache[key]]];
+ result=Table[row=canonicalRow[ns,nv,ch];Normal[row[[columns]]],{ch,multiplicity[ns,nv]}];
+ AssociateTo[valueCache,key->result];result];
+samples[ns_,nv_]:=samples[ns,nv]=Module[{path,dims,channels,candidates={},row,positions,chosen,sample,reduced,pivots,square,inverse,error,result},
+ path=dest<>"/components-"<>ToString[ns]<>"s"<>ToString[nv]<>"v.wxf";
+ If[FileExistsQ[path],Return[Import[path,"WXF"]]];If[FileExistsQ["D:/CodexRuns/bfss-finiteN-level8plus-retry-20261025/kinematics/"<>FileNameTake[path]],Return[Import["D:/CodexRuns/bfss-finiteN-level8plus-retry-20261025/kinematics/"<>FileNameTake[path],"WXF"]]];
+ dims=componentDims[canonicalWord[ns,nv]];channels=multiplicity[ns,nv];
+ stage["select-full-rank-components",<|"Spinors"->ns,"Vectors"->nv,"Channels"->channels|>];
+ Do[row=canonicalRow[ns,nv,ch];If[Head[row]=!=SparseArray,Print["INVALID_ROW ",ns," ",nv," ",ch];Quit[10]];
+  positions=Flatten[row["NonzeroPositions"]];chosen=If[Length[positions]<=64,positions,positions[[DeleteDuplicates@Round@Subdivide[1,Length[positions],63]]]];
+  candidates=Union[candidates,chosen],{ch,channels}];
+ sample=Table[row=canonicalRow[ns,nv,ch];Normal[row[[candidates]]],{ch,channels}];
+ reduced=RowReduce[N[sample,45],Tolerance->10^-30];
+ pivots=Table[FirstPosition[reduced[[ch]],x_?NumberQ/;Abs[x]>10^-20,Missing["RankDeficient"]],{ch,channels}];
+ If[AnyTrue[pivots,MissingQ],stage["component-rank-failed",<|"Spinors"->ns,"Vectors"->nv|>];Quit[11]];
+ pivots=Flatten[pivots];square=sample[[All,pivots]];inverse=Inverse[square];error=Max[Abs[Flatten[square.inverse-IdentityMatrix[channels]]]];
+ If[!NumberQ[error]||error>10^-50,stage["component-inverse-failed",<|"Residual"->ToString[error,InputForm]|>];Quit[12]];
+ result=<|"Spinors"->ns,"Vectors"->nv,"Channels"->channels,"Coordinates"->(coordinates[#,dims]&/@candidates[[pivots]]),"Matrix"->square,"InverseResidual"->error,"Passed"->True|>;
+ Export[path,result,"WXF"];result];
+samples[0,8]:=samples[0,8]=Module[{previous,square,error,comparison,result},
+ stage["verify-retained-pure-X8-pairing-components"];
+ previous=Import["D:/CodexRuns/bfss-energy-eeb-fullspace-20261017/degree9-kinematics/components-0s8v.wxf","WXF"];
+ square=N[pairingValues[previous["Coordinates"]],80];
+ error=Max[Abs[Flatten[square.Inverse[square]-IdentityMatrix[105]]]];
+ comparison=Max[Abs[Flatten[square-previous["Matrix"]]]];
+ If[!TrueQ[error<10^-50&&comparison<10^-50],stage["X8-pairing-basis-order-failed"];Quit[14]];
+ result=Join[previous,<|"Matrix"->square,"InverseResidual"->error,"RetainedBasisComparison"->comparison,"Passed"->True|>];
+ Export[dest<>"/components-0s8v.wxf",result,"WXF"];result];
+coordsFor[fields_]:=Module[{ns=Count[fields,"Psi"],positions},
+ If[fields==={},Return[{{}}]];
+ positions=Join[Flatten@Position[fields,"Psi"],Flatten@Position[fields,"X"|"P"]];
+ (#[[Ordering[positions]]]&)/@samples[ns,Length[fields]-ns]["Coordinates"]];
+mv[structure_]:=BFSSFiniteNBootstrap`Private`finiteMomentVector[structure];
+metric[field_]:=BFSSGroundStateBootstrap`Private`invariantMetric[field];
+component[structure0_,coords_]:=Module[{structure=DeleteCases[structure0,{}],fields},
+ If[AnyTrue[structure,Length[#]==1&],Return[0]];
+ fields=Flatten[structure];If[fields==={},Return[1]];
+ If[multiplicity[Count[fields,"Psi"],Count[fields,"X"|"P"]]==0,Return[0]];
+ Flatten[values[fields,{coords}]].mv[structure]];
+cyclicCorrection[structure_,traceIndex_,coords_]:=Module[{trace,segments,segment,before,after,terms={},br,left,right,sgn,remaining,split,joined},
+ trace=structure[[traceIndex]];segments=BFSSFiniteNBootstrap`Private`globalTracePositions[structure];segment=segments[[traceIndex]];
+ before=Take[structure,traceIndex-1];after=Drop[structure,traceIndex];
+ Do[br=BFSSFiniteNBootstrap`Private`canonicalPair[First[trace],trace[[jj]]];If[First[br]==0,Continue[]];
+  left=Take[trace,{2,jj-1}];right=Drop[trace,jj];sgn=(-1)^(Boole[First[trace]==="Psi"]Count[left,"Psi"]);
+  remaining=Delete[coords,List/@Sort[{First[segment],segment[[jj]]}]];
+  split=Join[before,{left,right},after];joined=Join[before,{Join[left,right]},after];
+  AppendTo[terms,First[br]sgn metric[Last[br]][[coords[[First[segment]]],coords[[segment[[jj]]]]]](component[split,remaining]-invN2 component[joined,remaining])],
+ {jj,2,Length[trace]}];Total[terms]];
+cyclicRows[structure_,traceIndex_,coords_]:=Module[{trace,segment,permutation,rotated,sgn,fields=Flatten[structure]},
+ trace=structure[[traceIndex]];segment=BFSSFiniteNBootstrap`Private`globalTracePositions[structure][[traceIndex]];
+ permutation=Range[Length[fields]];permutation[[segment]]=RotateLeft[segment];
+ rotated=ReplacePart[structure,traceIndex->RotateLeft[trace]];sgn=(-1)^(Boole[First[trace]==="Psi"]Count[Rest[trace],"Psi"]);
+ Expand[Transpose[values[fields,coords]].mv[structure]-sgn Transpose[values[Flatten[rotated],(#[[permutation]]&)/@coords]].mv[rotated]-(cyclicCorrection[structure,traceIndex,#]&/@coords)]];
+daggerComponents[fields_,coords_]:=Module[{choices},
+ choices=Table[With[{row=SparseArray[metric[fields[[jj]]][[coords[[jj]]]]]},MapThread[List,{Flatten[row["NonzeroPositions"]],row["NonzeroValues"]}]],{jj,Length[fields]}];
+ ({Times@@#[[All,2]],Reverse[#[[All,1]]]}&)/@Tuples[choices]];
+hermitianRows[structure_,coords_]:=Module[{fields=Flatten[structure],left,daggerStructure,terms,allCoords,allValues,offset=0,right},
+ left=Transpose[values[fields,coords]].mv[structure];daggerStructure=Reverse[Reverse/@structure];
+ terms=daggerComponents[fields,#]&/@coords;allCoords=Join@@(#[[All,2]]&/@terms);
+ allValues=Transpose[values[Reverse[fields],allCoords]].mv[daggerStructure];
+ right=Table[With[{result=item[[All,1]].Take[allValues,{offset+1,offset+Length[item]}]},offset+=Length[item];result],{item,terms}];
+ Expand[Conjugate[left]-(-1)^Count[fields,"P"]right]];
+contractPair[base_,pair_,coords_]:=Module[{inverse,nonzeros,coefficients,positions,allCoords,vals},
+ inverse=SparseArray[Inverse[metric[First[pair]]]];positions=inverse["NonzeroPositions"];coefficients=inverse["NonzeroValues"];
+ allCoords=Flatten[Table[Join[coord,pos],{coord,coords},{pos,positions}],1];
+ vals=Transpose[values[Join[base,pair],allCoords]].mv[{Join[base,pair]}];
+ Partition[vals,Length[positions]].coefficients];
+gaugeRows[base_]:=Module[{coords=coordsFor[base]},Expand[
+ contractPair[base,{"X","P"},coords]-contractPair[base,{"P","X"},coords]-contractPair[base,{"Psi","Psi"},coords]
+ -(1-invN2)Transpose[values[base,coords]].mv[{base}]]];

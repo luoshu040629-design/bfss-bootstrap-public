@@ -1,0 +1,86 @@
+{
+  "SourceFile": "su3-paper-latest-v1.json",
+  "SourceSHA256": "e8951d102b7764b17a840f0f4c297baeb56d91841c97497bd43b766a2086f17a",
+  "ObservedAtUTC": "2026-12-06T23:49:52.067349+00:00",
+  "Model": {
+    "Passed": true,
+    "Point": "0.335",
+    "X2Exact": "67/200",
+    "R2Exact": "1809/200",
+    "Objective": "minimize K",
+    "ObjectiveSign": 1,
+    "PhysicalKOneBasedIndex": 1,
+    "Variables": 5338,
+    "Blocks": 348,
+    "TauRemoved": true,
+    "TraceCapRemoved": true,
+    "Uncapped": true,
+    "SourceModelPath": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/SU3-level10-fusion-20261127/ee763812891a/finite-norm-sdp-20261204/finite-form-strictness-v2/k-minmax-seven-v1/x0335/source-model/strictness-input.json",
+    "SourceModelSHA256": "b209a3f2cc7dc8ff8c15421c26b9f9ecec0f3a0196e790a5180f848866d85b7d",
+    "CoordinateEquivalenceSHA256": "f181de871adb91d3985c32e9ddfca148f59d524cac855eb872b119a65fa86ba1",
+    "PrecisionBits": 512,
+    "OriginalPhysicalDomainAssumptionsUnchanged": true,
+    "NumericalBoundCertified": false
+  },
+  "Scale": {
+    "PSDRealBlocks": 348,
+    "MaxRealBlockOrder": 188,
+    "SumRealBlockOrders": 9559,
+    "RealSymmetricEntries": 376365
+  },
+  "Build": {
+    "coordinate-basis.json": {
+      "Passed": true,
+      "RawMoments": 6654,
+      "FormRank": 6652,
+      "WardRank": 1312,
+      "FreeCoordinatesBeforeFixing": 5339,
+      "PhysicalVariables": 5338,
+      "InvisibleMomentGaugeDimension": 2,
+      "BasisSHA256": "85ec1bb25d390a1f25bd012644505509b92a5702f434fb57cba086be1a0b92b6",
+      "Prime": 1000033,
+      "NoPhysicalConstraintsAdded": true,
+      "FullEquivalenceCertified": false,
+      "Seconds": 164.0601184059924
+    },
+    "coordinate-equivalence.json": {
+      "Passed": true,
+      "WardRank": 1312,
+      "FormRank": 6652,
+      "PhysicalVariables": 5338,
+      "AllFiniteWardRowsExactlyReplayed": false,
+      "AllFiniteWardRowsCertifiedByExactSpan": true,
+      "AllFiniteGramFormsExactlyReexpressed": true,
+      "AllFiniteFormsGaugeIndependent": true,
+      "ExactInverseIdentityVerified": false,
+      "ExactCoordinateRightInverseVerified": true,
+      "OldPhysicalDomainAssumptionsUnchanged": true,
+      "PhysicalStateExistenceCertified": false,
+      "BasisSHA256": "85ec1bb25d390a1f25bd012644505509b92a5702f434fb57cba086be1a0b92b6",
+      "Seconds": 1887.1481865558308
+    },
+    "chosen-inverse.json": {
+      "Passed": true,
+      "RawMoments": 6654,
+      "FormRank": 6652,
+      "BasisSHA256": "85ec1bb25d390a1f25bd012644505509b92a5702f434fb57cba086be1a0b92b6",
+      "ExactCoordinateRightInverseVerified": true,
+      "ExactInverseIdentityVerified": false,
+      "AllWardKernelCoordinatesSpanned": true,
+      "PhysicalAndGaugeColumnsOnly": true,
+      "Chunks": 62,
+      "Seconds": 1558.1022654010449
+    },
+    "export/ward.json": {
+      "Passed": true,
+      "Rows": 13014,
+      "AllFiniteWardRowsExactlyReplayed": false,
+      "AllFiniteWardRowsCertifiedByExactSpan": true,
+      "ExactWardRank": 1312,
+      "IndependentSelectedWardRows": 1312,
+      "RankCertificateSHA256": "633b50d839a59754a74e288903a02fb9d245a9b4c0217d62dd8a61c440c09028",
+      "BasisSHA256": "85ec1bb25d390a1f25bd012644505509b92a5702f434fb57cba086be1a0b92b6"
+    }
+  },
+  "Note": "Frozen structural records; numerical iterations and current job state are not certified bounds."
+}

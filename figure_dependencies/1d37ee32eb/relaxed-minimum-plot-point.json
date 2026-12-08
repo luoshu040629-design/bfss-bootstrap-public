@@ -1,0 +1,13 @@
+{
+  "X2": 0.35598191502565796,
+  "K": 0.49236244943901625,
+  "NumericalLowerX2": 0.35598191503665816,
+  "RelaxedModelRun": "20261116-122452-76604",
+  "PrimalCheckpoint": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/20261116-122452-76604/x2-lower/original-candidate.json",
+  "OriginalKSource": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/20261116-104052-7998/exported/manifest.json",
+  "OriginalKSourceSHA256": "f910e7a5fe82f321e80947982d9adaddbc4f4bfc07bcac99fa6e676550a6bc5b",
+  "IndependentOriginalKSource": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/20261114-223929-9449/exported/manifest.json",
+  "WitnessKReplay": 0.4930555812792675,
+  "MaxRelaxedProductMismatch": 0.00028754998835159523,
+  "OriginalFeasibilityEstablished": false
+}

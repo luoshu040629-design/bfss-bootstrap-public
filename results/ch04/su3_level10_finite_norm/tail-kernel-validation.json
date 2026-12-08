@@ -1,0 +1,220 @@
+{
+  "Passed": true,
+  "InputSourceFilesChecked": 165,
+  "AllSourceHashesUnchanged": true,
+  "ExactGaugeIndexSHA256": "e331b4a31f6ce4da878c23699fc95d0471d26c6cfd13db6fcf0541c737d4a699",
+  "TailKernelMapsSHA256": "7eea3365db19e1392e4be02ebb77da51badd72014bec14dcba5c3a0b18d35c06",
+  "GramPlanSHA256": "9a9e73718e6501a878232fb101bdae1f6ecf3e446036a0afb876bb1f95b7c3a7",
+  "ProjectionManifestSHA256": "7a5be72976ddbc2d2b8f6d3107d1ca3f42c038524bf6adc6811eea69d7642825",
+  "KnownWardNullMapSHA256": "a1ffbdb29ec1466e2b41e4ed0103afa019b0eedad6696f4d849ebf5d8282d2ad",
+  "OriginalRows": 4963,
+  "FiniteNormRows": 4945,
+  "FiveXRowsBefore": 718,
+  "FiveXRowsAfter": 700,
+  "RemovedDirections": 18,
+  "OriginalBlocks": 353,
+  "NonemptyFiniteNormBlocks": 348,
+  "RemovedBlocks": [
+    "block-027",
+    "block-294",
+    "block-320",
+    "block-321",
+    "block-322"
+  ],
+  "KnownWardNullity": 116,
+  "AllKnownWardNullsInsideFiniteNormSpace": true,
+  "RowsAfterKnownWardNulls": 4829,
+  "MaxFiniteNormOrder": 101,
+  "MaxOrderAfterKnownNulls": 94,
+  "OriginalOrderedEntries": 199191,
+  "FiniteNormOrderedEntries": 198521,
+  "OrderedEntriesAfterKnownNulls": 185933,
+  "AffectedBlocks": [
+    {
+      "Block": "block-011",
+      "OriginalOrder": 21,
+      "FiniteNormOrder": 20,
+      "KnownWardNullity": 2,
+      "OrderAfterKnownNulls": 18,
+      "RemovedOldRowsZeroBased": [
+        17
+      ]
+    },
+    {
+      "Block": "block-023",
+      "OriginalOrder": 7,
+      "FiniteNormOrder": 6,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 6,
+      "RemovedOldRowsZeroBased": [
+        4
+      ]
+    },
+    {
+      "Block": "block-027",
+      "OriginalOrder": 1,
+      "FiniteNormOrder": 0,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 0,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-089",
+      "OriginalOrder": 98,
+      "FiniteNormOrder": 97,
+      "KnownWardNullity": 8,
+      "OrderAfterKnownNulls": 89,
+      "RemovedOldRowsZeroBased": [
+        79
+      ]
+    },
+    {
+      "Block": "block-101",
+      "OriginalOrder": 30,
+      "FiniteNormOrder": 29,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 29,
+      "RemovedOldRowsZeroBased": [
+        17
+      ]
+    },
+    {
+      "Block": "block-105",
+      "OriginalOrder": 2,
+      "FiniteNormOrder": 1,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 1,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-148",
+      "OriginalOrder": 87,
+      "FiniteNormOrder": 86,
+      "KnownWardNullity": 2,
+      "OrderAfterKnownNulls": 84,
+      "RemovedOldRowsZeroBased": [
+        63
+      ]
+    },
+    {
+      "Block": "block-160",
+      "OriginalOrder": 31,
+      "FiniteNormOrder": 30,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 30,
+      "RemovedOldRowsZeroBased": [
+        14
+      ]
+    },
+    {
+      "Block": "block-164",
+      "OriginalOrder": 2,
+      "FiniteNormOrder": 1,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 1,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-228",
+      "OriginalOrder": 33,
+      "FiniteNormOrder": 32,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 32,
+      "RemovedOldRowsZeroBased": [
+        18
+      ]
+    },
+    {
+      "Block": "block-240",
+      "OriginalOrder": 18,
+      "FiniteNormOrder": 17,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 17,
+      "RemovedOldRowsZeroBased": [
+        6
+      ]
+    },
+    {
+      "Block": "block-244",
+      "OriginalOrder": 2,
+      "FiniteNormOrder": 1,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 1,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-280",
+      "OriginalOrder": 4,
+      "FiniteNormOrder": 3,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 3,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-290",
+      "OriginalOrder": 4,
+      "FiniteNormOrder": 3,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 3,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-294",
+      "OriginalOrder": 1,
+      "FiniteNormOrder": 0,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 0,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-320",
+      "OriginalOrder": 1,
+      "FiniteNormOrder": 0,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 0,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-321",
+      "OriginalOrder": 1,
+      "FiniteNormOrder": 0,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 0,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    },
+    {
+      "Block": "block-322",
+      "OriginalOrder": 1,
+      "FiniteNormOrder": 0,
+      "KnownWardNullity": 0,
+      "OrderAfterKnownNulls": 0,
+      "RemovedOldRowsZeroBased": [
+        0
+      ]
+    }
+  ],
+  "PhysicalDomainCertified": false,
+  "RebuiltWardRankCertified": false,
+  "RebuiltMomentVariableCountCertified": false,
+  "NewMaximalCommonKernelCertified": false,
+  "ProductionModelModified": false,
+  "SDPSolverLaunched": false
+}

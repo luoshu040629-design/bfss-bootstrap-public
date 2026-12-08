@@ -1,0 +1,1273 @@
+{
+  "metadata": {
+    "observable": "J(t)=<Tr sum_i {X_i,P_i}>/(18N)=rdot(t)/2",
+    "saved_observable_column": "quench_raw[:,3] / 2; analytic slope saved by the ODE integrator",
+    "finite_differences_used": false,
+    "radius_shift_does_not_change_J": true,
+    "initial_radius_native": 0.3973834386676311,
+    "initial_radius_bootstrap": 0.45410750000000005,
+    "Gaussian_preparation": "native variational Gaussian at T0=0.5, then canonical squeeze a=1.05",
+    "Gaussian_initial_moments_equal_to_bootstrap": false,
+    "bosonic_control": "J_cv=J_raw+(4/9)*(initial_VB_per_N2-E[initial_VB_per_N2])*t; analytically differentiated existing unbiased radius control",
+    "primary_N_fit": [
+      5,
+      7,
+      9
+    ],
+    "weights": [
+      -0.6107791727817117,
+      0.563722562641271,
+      1.0470566101404404
+    ],
+    "samples_per_N": {
+      "3": 24,
+      "5": 16,
+      "7": 12,
+      "9": 8
+    },
+    "extrapolation": "same as prior radius plot: divide finite-N means by (1-1/N^2), then linear fit in 1/N^2",
+    "uncertainty_band": "mean +/- 1.96 statistical SE; excludes Gaussian truncation and finite-N extrapolation systematics",
+    "max_integral_identity_error": 5.222520402248243e-10,
+    "endpoint": {
+      "time": 0.25,
+      "J": -0.07986007170464929,
+      "statistical_se": 0.007720565237704873
+    },
+    "source_summary": "D:\\CodexRuns\\bfss-gaussian-squeeze-20261124\\summary.json",
+    "source_sample_sha256": {
+      "native-N3-sample000.npz": "fa8613897c2b10aded31231b801e43778d25bc86b017f88e9aecb877e1615446",
+      "native-N3-sample001.npz": "bb9e2ca6ed2a6cf21ddf275b2ae6fd28542ca8bcddf1cf7d8ca5e7e6a418e53e",
+      "native-N3-sample002.npz": "2a6412f75cc16ac534e780f7dac1f2eea3954ea4d3911ac70ad910196e0a100f",
+      "native-N3-sample003.npz": "de743fc00cb39f6776485a018953532d0da6628bc283c5010f447034433d9014",
+      "native-N3-sample004.npz": "71df89a04ebbec935e0f821e3b8e039fc3bf8e4d4026966971d93ed99833d221",
+      "native-N3-sample005.npz": "7a26a3868bc06eaa1db3d6b36a8d8ed7a64f90bf69b09ccebf8256c6a352fb9e",
+      "native-N3-sample006.npz": "ea8a39cc05207145347426f71caa4dadd91a4f345b08174e04e5ad16a4df49e8",
+      "native-N3-sample007.npz": "c798212c717507978933c884bca9baaae1a2678f490af1d9fe7e7151f741fef6",
+      "native-N3-sample008.npz": "11056c464e353d9b6889a3d0c63943bc3bf2a5038fe5c8f18ff7ac01f807ebaa",
+      "native-N3-sample009.npz": "5b403ab621de55ebf173a03b41391e61c83d94b6a0b73cc0f624bb6a495309b5",
+      "native-N3-sample010.npz": "3e384c138321f83fa9f86fe565a731a4c8fcb17d5cc001da8de5ef761d4f5abf",
+      "native-N3-sample011.npz": "5aca61bfa6a91ba13be9325710acf2e55728d2323be458e842c3ac3fe5b7bc28",
+      "native-N3-sample012.npz": "19a0a8fd4825cbd505c381f20fe8fb462768c60b07a32bdbdf7a3345ab43778e",
+      "native-N3-sample013.npz": "72de53b43be1528181b9f7be7a390a0413bfd720e08cc0b88091d575be7bfa59",
+      "native-N3-sample014.npz": "241a19352388e138de64d47186b79bfbe3d3276c905758c9cf802ee338512ab5",
+      "native-N3-sample015.npz": "9bc5fb8f2f38de659ef977e368cd1bd0de2d780791b9401f311993181c95d846",
+      "native-N3-sample016.npz": "465a6b4f3b111a3d9c0f1a9dc2650e72d8b0cf83dd7a8fa453ce049307d80015",
+      "native-N3-sample017.npz": "a083f3cd9ce6192f12b19c81b23413b288766fcd929e62875b961dfb962c263d",
+      "native-N3-sample018.npz": "49c954b4b82a7e62457c4c3f066c82d43f4e1a8507d4b5c7873b5ed644da8726",
+      "native-N3-sample019.npz": "a593e52019cb47233f4a1be7c4d5b636ad6d145b537a50e86ef565cff6cda73b",
+      "native-N3-sample020.npz": "f27d8f41692c22cfa7f20ae56a88c7567c0ee3e87e2627620e46417baedfc8f7",
+      "native-N3-sample021.npz": "297d75d3a4e2b64c20965bd9e082b37c12fe000b09ee62d758fa456c83370df2",
+      "native-N3-sample022.npz": "c5215bd4173243370644c59f5997b98c2b78133f0599f3a152050cda2ac89be2",
+      "native-N3-sample023.npz": "b69c8d850779ea18439b89a35a3c63b79883b6bd9d93037e041db03c93f65910",
+      "native-N5-sample000.npz": "b8797d5ffa9659604269c20d29f79fc4840e0137f93e91710c911a58b247da05",
+      "native-N5-sample001.npz": "2f09330d95ccb22520ef7acb92151e440b6660bd9b72ee85d8a45a2b4fc5ac52",
+      "native-N5-sample002.npz": "6bcd809c43aea3ddceb81d5b2acdf2c007226f7f2d413332e12593ecf0f37abf",
+      "native-N5-sample003.npz": "eb9cb1e4c93c86a4abb51efa0f56009ca744a980f9981a02782def094ad314bc",
+      "native-N5-sample004.npz": "c75e76f21ed74022135f84eed9564b51455e0b9732041fb01beb460f0085e243",
+      "native-N5-sample005.npz": "5d64e6aa3e94d7fd0a81cfffc88d8a68cc43527dc9833a7856f366aa240fca1d",
+      "native-N5-sample006.npz": "034a95adf360aa5c93b6995c14c69e3278f6ee6f95b522068726a79e7a05614e",
+      "native-N5-sample007.npz": "28ea7e7b3bcfa0b41902f74ee53fab7428f06285057bec0865e01fc99bb8ba88",
+      "native-N5-sample008.npz": "794e8c2a8fa5e08221ba878839052cc23f9ccebe6c0ca120faf4933e44840bf5",
+      "native-N5-sample009.npz": "ec0571c372437c50f537a6b06ec93e9d5d12c237c7cf3b511e586931cce5074f",
+      "native-N5-sample010.npz": "8f82cbf58a17114810122aa934a6c3d22db5a5b92b738fd951dd370fcc69b417",
+      "native-N5-sample011.npz": "9c44fdfe473634ee7f3b45501bb9d2cd3c7f3655308017afb749ea0a557c9ee4",
+      "native-N5-sample012.npz": "f28cb3cd742037277bf2a22884de3b584eaaa29cfd70cd7fa0f39c1a9ccdf174",
+      "native-N5-sample013.npz": "33a3c117e0e65cc3ccb4d36479907e14e7125a01f2b998812025201fe02050b6",
+      "native-N5-sample014.npz": "3e3c7ec4818402aa860fdfd5fb417bdaf08184772e3fdf1a9e45fb482fe24eca",
+      "native-N5-sample015.npz": "7806a62b6238183290a5310d4ebe3106cdff42fad420685f37ac98eb67150c65",
+      "native-N7-sample000.npz": "a816f21d299fba0b8b86e6ae0fe65e4a5417c7d00031cf4a042ee08d37de7e0c",
+      "native-N7-sample001.npz": "bb4b9ac58557ab05115662fc3e131eaf3ce921afec2aaf573885c0622fed299f",
+      "native-N7-sample002.npz": "8e19fa992a9b3b76d68603b572cb67695dc1ffbfa40cd64e3507b44814d7c10b",
+      "native-N7-sample003.npz": "8e415bb359766874de53d837e5e513dc7e46ef342b0ee6bea12e01f71ea585f9",
+      "native-N7-sample004.npz": "134748719c068b3ff29084d9d9ce5dc5f530b52d0bf9f03724cd6fa805a7cf9e",
+      "native-N7-sample005.npz": "ee955f8a97d94d95d1db488c0fdbbb40bb9a366d1248a8816ebfc3502dec26b7",
+      "native-N7-sample006.npz": "a2589b3a35a138c22e237629b75be25035f6245af3e81639723ff6322de5a83c",
+      "native-N7-sample007.npz": "308872fae3495447a22fb0f6692dd6f99a88b4723ca597031201adf3ac237dca",
+      "native-N7-sample008.npz": "59d662da23a91a197e911589b1be31c149fef0239f591ba47d1d15f65046906d",
+      "native-N7-sample009.npz": "4a47750698fa30c1c0c6cc234d684fea5dde195e26d11581dd638e616466c2b2",
+      "native-N7-sample010.npz": "c8e147eba12c10843f29dd7cb42bcfa9be88d54aacd4124eb62f531761bbc7f0",
+      "native-N7-sample011.npz": "a6f7c06d6e21b8ac31bea9be3c24ba97f26d9be876f7c7ef55c83897117ac4d0",
+      "native-N9-sample000.npz": "ace029f357177ee9766a9248d5e46a62f2d848f6e7ab5aaae74e6cd9fb1c3d75",
+      "native-N9-sample001.npz": "452ccfd675096bea20fa07039c34a7637481f4ce85b687f6f7aa947ac867a0b8",
+      "native-N9-sample002.npz": "c2c6dfb2754dd7e8690d120dffff45d4be157d03159ca53401ad9a4bc0073185",
+      "native-N9-sample003.npz": "93d3df0aed91ac2b53108921d7063987f1296f00cccbb0db4a7307fd1e7e235b",
+      "native-N9-sample004.npz": "aa54aeb24d69ecd0f2a6dc696003e7cdcc00a77704c4bca4b91b21a37d14fa86",
+      "native-N9-sample005.npz": "1a232bd201cccf151aa97c6c01101c8818f0f463d2b68b66470fe4e7b6ff52eb",
+      "native-N9-sample006.npz": "2ab8efc0a1526ed41df82b69347cd2ea3d20e91446c44d8596fbe416a97b890b",
+      "native-N9-sample007.npz": "9e5020feb41e47a8bc35254168423a9c188c8e8f736373f50cb389614664e9f2"
+    },
+    "bootstrap_source": "D:\\CodexRuns\\bfss-J-level8-fixed-initial-K10-20261126\\J-level6-level7-level8-comparison.json",
+    "bootstrap_sha256": "c7a5dcf66f1e923c91fbb35616ba86a7ddcd7fbaf6db35528416a400955bc2b3",
+    "Gaussian_curve_is_approximate_reference_not_bootstrap_feasibility_test": true
+  },
+  "Gaussian_samples": [
+    {
+      "time": 0.0,
+      "J": 0.0,
+      "statistical_se": 0.0,
+      "alternative_N_fit_difference": 0.0,
+      "raw_estimator_J": 0.0,
+      "raw_estimator_statistical_se": 0.0
+    },
+    {
+      "time": 0.003125,
+      "J": -0.001684959541886779,
+      "statistical_se": 2.978240280371941e-05,
+      "alternative_N_fit_difference": 1.637031154169753e-05,
+      "raw_estimator_J": -0.0017366623172089318,
+      "raw_estimator_statistical_se": 0.00017225887668517753
+    },
+    {
+      "time": 0.00625,
+      "J": -0.0033691232431108673,
+      "statistical_se": 5.9640843510387655e-05,
+      "alternative_N_fit_difference": 3.277827205599385e-05,
+      "raw_estimator_J": -0.0034725287937551743,
+      "raw_estimator_statistical_se": 0.00034443675709008495
+    },
+    {
+      "time": 0.009375000000000001,
+      "J": -0.00505169581828301,
+      "statistical_se": 8.965134640244878e-05,
+      "alternative_N_fit_difference": 4.926150182754923e-05,
+      "raw_estimator_J": -0.005206804144249467,
+      "raw_estimator_statistical_se": 0.0005164527120485171
+    },
+    {
+      "time": 0.0125,
+      "J": -0.006731883091952815,
+      "statistical_se": 0.00011988990756603456,
+      "alternative_N_fit_difference": 6.585756380619607e-05,
+      "raw_estimator_J": -0.0069386941932414285,
+      "raw_estimator_statistical_se": 0.0006882259465287233
+    },
+    {
+      "time": 0.015625,
+      "J": -0.00840889255206113,
+      "statistical_se": 0.00015043247843797523,
+      "alternative_N_fit_difference": 8.260393504280414e-05,
+      "raw_estimator_J": -0.008667406428671896,
+      "raw_estimator_statistical_se": 0.0008596758664669162
+    },
+    {
+      "time": 0.018750000000000003,
+      "J": -0.010081933901577092,
+      "statistical_se": 0.00018135494661946738,
+      "alternative_N_fit_difference": 9.953797824709641e-05,
+      "raw_estimator_J": -0.010392150553510015,
+      "raw_estimator_statistical_se": 0.0010307221453210956
+    },
+    {
+      "time": 0.021875000000000002,
+      "J": -0.01175021960771959,
+      "statistical_se": 0.0002127331131960241,
+      "alternative_N_fit_difference": 0.00011669691351623435,
+      "raw_estimator_J": -0.012112139034974658,
+      "raw_estimator_statistical_se": 0.0012012847902517164
+    },
+    {
+      "time": 0.025,
+      "J": -0.013412965448165344,
+      "statistical_se": 0.0002446426659206684,
+      "alternative_N_fit_difference": 0.00013411779027075119,
+      "raw_estimator_J": -0.013826587650742569,
+      "raw_estimator_statistical_se": 0.0013712842078387434
+    },
+    {
+      "time": 0.028125,
+      "J": -0.015069391054058435,
+      "statistical_se": 0.0002771591476123766,
+      "alternative_N_fit_difference": 0.0001518374596308613,
+      "raw_estimator_J": -0.015534716031957808,
+      "raw_estimator_statistical_se": 0.0015406412693818102
+    },
+    {
+      "time": 0.03125,
+      "J": -0.01671872045062303,
+      "statistical_se": 0.00031035791978518924,
+      "alternative_N_fit_difference": 0.0001698925480089243,
+      "raw_estimator_J": -0.01723574820384456,
+      "raw_estimator_statistical_se": 0.0017092773754344552
+    },
+    {
+      "time": 0.034375,
+      "J": -0.018360182581602377,
+      "statistical_se": 0.00034431412193036194,
+      "alternative_N_fit_difference": 0.00018831942514043257,
+      "raw_estimator_J": -0.01892891311014606,
+      "raw_estimator_statistical_se": 0.0018771145184317054
+    },
+    {
+      "time": 0.037500000000000006,
+      "J": -0.01999301184441453,
+      "statistical_se": 0.0003791026231986694,
+      "alternative_N_fit_difference": 0.00020715418079730874,
+      "raw_estimator_J": -0.020613445148280368,
+      "raw_estimator_statistical_se": 0.0020440753472649813
+    },
+    {
+      "time": 0.040625,
+      "J": -0.02161644861543028,
+      "statistical_se": 0.00041479797083587486,
+      "alternative_N_fit_difference": 0.0002264325998218783,
+      "raw_estimator_J": -0.022288584694618273,
+      "raw_estimator_statistical_se": 0.0022100832289980057
+    },
+    {
+      "time": 0.043750000000000004,
+      "J": -0.023229739764781588,
+      "statistical_se": 0.0004514743334400512,
+      "alternative_N_fit_difference": 0.000246190135496472,
+      "raw_estimator_J": -0.023953578619291732,
+      "raw_estimator_statistical_se": 0.0023750623098380483
+    },
+    {
+      "time": 0.046875,
+      "J": -0.024832139164294605,
+      "statistical_se": 0.0004892054397311473,
+      "alternative_N_fit_difference": 0.00026646188343127514,
+      "raw_estimator_J": -0.025607680794126904,
+      "raw_estimator_statistical_se": 0.002538937575058092
+    },
+    {
+      "time": 0.05,
+      "J": -0.0264229081880635,
+      "statistical_se": 0.0005280645133232835,
+      "alternative_N_fit_difference": 0.0002872825560378406,
+      "raw_estimator_J": -0.027250152593217947,
+      "raw_estimator_statistical_se": 0.0027016349077871446
+    },
+    {
+      "time": 0.053125000000000006,
+      "J": -0.028001316205170417,
+      "statistical_se": 0.0005681242040716663,
+      "alternative_N_fit_difference": 0.0003086864576471206,
+      "raw_estimator_J": -0.028880263385647028,
+      "raw_estimator_statistical_se": 0.0028630811465912586
+    },
+    {
+      "time": 0.05625,
+      "J": -0.02956664106406227,
+      "statistical_se": 0.0006094565166285464,
+      "alternative_N_fit_difference": 0.00033070746038302637,
+      "raw_estimator_J": -0.030497291019861036,
+      "raw_estimator_statistical_se": 0.0030232041417693634
+    },
+    {
+      "time": 0.059375000000000004,
+      "J": -0.031118169568056537,
+      "statistical_se": 0.0006521327368654214,
+      "alternative_N_fit_difference": 0.00035337898076974114,
+      "raw_estimator_J": -0.032100522299177446,
+      "raw_estimator_statistical_se": 0.0031819328103080626
+    },
+    {
+      "time": 0.0625,
+      "J": -0.032655197941261226,
+      "statistical_se": 0.0006962233567976704,
+      "alternative_N_fit_difference": 0.0003767339566866021,
+      "raw_estimator_J": -0.03368925344770429,
+      "raw_estimator_statistical_se": 0.003339197189480845
+    },
+    {
+      "time": 0.065625,
+      "J": -0.034177032284816694,
+      "statistical_se": 0.0007417979988492948,
+      "alternative_N_fit_difference": 0.0004008048251269436,
+      "raw_estimator_J": -0.035262790566581916,
+      "raw_estimator_statistical_se": 0.0034949284888716146
+    },
+    {
+      "time": 0.06875,
+      "J": -0.03568298902361769,
+      "statistical_se": 0.0007889253399541754,
+      "alternative_N_fit_difference": 0.00042562350119004777,
+      "raw_estimator_J": -0.03682045008070505,
+      "raw_estimator_statistical_se": 0.0036490591409339868
+    },
+    {
+      "time": 0.07187500000000001,
+      "J": -0.03717239534162236,
+      "statistical_se": 0.0008376730362729818,
+      "alternative_N_fit_difference": 0.0004512213575585747,
+      "raw_estimator_J": -0.03836155917403187,
+      "raw_estimator_statistical_se": 0.003801522849870979
+    },
+    {
+      "time": 0.07500000000000001,
+      "J": -0.03864458960631574,
+      "statistical_se": 0.0008881076490181872,
+      "alternative_N_fit_difference": 0.0004776292048453354,
+      "raw_estimator_J": -0.039885456214047404,
+      "raw_estimator_statistical_se": 0.003952254638889544
+    },
+    {
+      "time": 0.078125,
+      "J": -0.040098921781555164,
+      "statistical_se": 0.0009402945719482293,
+      "alternative_N_fit_difference": 0.0005048772727019799,
+      "raw_estimator_J": -0.04139149116460898,
+      "raw_estimator_statistical_se": 0.0041011908957340635
+    },
+    {
+      "time": 0.08125,
+      "J": -0.04153475382848714,
+      "statistical_se": 0.0009942979610097855,
+      "alternative_N_fit_difference": 0.0005329951916894712,
+      "raw_estimator_J": -0.04287902598686313,
+      "raw_estimator_statistical_se": 0.004248269416446766
+    },
+    {
+      "time": 0.084375,
+      "J": -0.042951460094152384,
+      "statistical_se": 0.001050180666534506,
+      "alternative_N_fit_difference": 0.0005620119759134831,
+      "raw_estimator_J": -0.04434743502785052,
+      "raw_estimator_statistical_se": 0.004393429447308162
+    },
+    {
+      "time": 0.08750000000000001,
+      "J": -0.04434842768742279,
+      "statistical_se": 0.0011080041683446905,
+      "alternative_N_fit_difference": 0.0005919560064477983,
+      "raw_estimator_J": -0.04579610539644309,
+      "raw_estimator_statistical_se": 0.004536611724902626
+    },
+    {
+      "time": 0.09062500000000001,
+      "J": -0.04572505684189057,
+      "statistical_se": 0.001167828514056855,
+      "alternative_N_fit_difference": 0.0006228550155487483,
+      "raw_estimator_J": -0.04722443732623299,
+      "raw_estimator_statistical_se": 0.004677758514260364
+    },
+    {
+      "time": 0.09375,
+      "J": -0.04708076126534125,
+      "statistical_se": 0.001229712260813423,
+      "alternative_N_fit_difference": 0.0006547360716727402,
+      "raw_estimator_J": -0.04863184452500583,
+      "raw_estimator_statistical_se": 0.004816813645028961
+    },
+    {
+      "time": 0.096875,
+      "J": -0.04841496847545298,
+      "statistical_se": 0.0012937124206171824,
+      "alternative_N_fit_difference": 0.0006876255654765309,
+      "raw_estimator_J": -0.050017754510439744,
+      "raw_estimator_statistical_se": 0.004953722545630715
+    },
+    {
+      "time": 0.1,
+      "J": -0.04972712012120694,
+      "statistical_se": 0.0013598844093232873,
+      "alternative_N_fit_difference": 0.0007215491963581469,
+      "raw_estimator_J": -0.05138160893151586,
+      "raw_estimator_statistical_se": 0.005088432275436085
+    },
+    {
+      "time": 0.10312500000000001,
+      "J": -0.051016672289231166,
+      "statistical_se": 0.0014282819993300556,
+      "alternative_N_fit_difference": 0.0007565319588091063,
+      "raw_estimator_J": -0.052722863874862205,
+      "raw_estimator_statistical_se": 0.005220891554949953
+    },
+    {
+      "time": 0.10625000000000001,
+      "J": -0.05228309579606662,
+      "statistical_se": 0.0014989572762507983,
+      "alternative_N_fit_difference": 0.0007925981298530713,
+      "raw_estimator_J": -0.0540409901570198,
+      "raw_estimator_statistical_se": 0.005351050793738184
+    },
+    {
+      "time": 0.109375,
+      "J": -0.05352587646624999,
+      "statistical_se": 0.0015719605992516289,
+      "alternative_N_fit_difference": 0.0008297712577627625,
+      "raw_estimator_J": -0.05533547360252537,
+      "raw_estimator_statistical_se": 0.005478862116374503
+    },
+    {
+      "time": 0.1125,
+      "J": -0.054744515393754925,
+      "statistical_se": 0.0016473405652699736,
+      "alternative_N_fit_difference": 0.0008680741506048584,
+      "raw_estimator_J": -0.05660581530535244,
+      "raw_estimator_statistical_se": 0.005604279386144886
+    },
+    {
+      "time": 0.115625,
+      "J": -0.055938529188294055,
+      "statistical_se": 0.0017251439769059372,
+      "alternative_N_fit_difference": 0.0009075288653291047,
+      "raw_estimator_J": -0.0578515318752137,
+      "raw_estimator_statistical_se": 0.005727258226658866
+    },
+    {
+      "time": 0.11875000000000001,
+      "J": -0.057107450205777725,
+      "statistical_se": 0.0018054158139699527,
+      "alternative_N_fit_difference": 0.0009481566972429842,
+      "raw_estimator_J": -0.05907215566801955,
+      "raw_estimator_statistical_se": 0.0058477560412847525
+    },
+    {
+      "time": 0.12187500000000001,
+      "J": -0.058250826762719594,
+      "statistical_se": 0.0018881992086046604,
+      "alternative_N_fit_difference": 0.0009899781697313634,
+      "raw_estimator_J": -0.06026723500028354,
+      "raw_estimator_statistical_se": 0.005965732030402103
+    },
+    {
+      "time": 0.125,
+      "J": -0.05936822333444864,
+      "statistical_se": 0.0019735354238828136,
+      "alternative_N_fit_difference": 0.0010330130241985244,
+      "raw_estimator_J": -0.06143633434733478,
+      "raw_estimator_statistical_se": 0.006081147206465495
+    },
+    {
+      "time": 0.12812500000000002,
+      "J": -0.06045922074824401,
+      "statistical_se": 0.0020614638321024116,
+      "alternative_N_fit_difference": 0.0010772802160405257,
+      "raw_estimator_J": -0.06257903453645229,
+      "raw_estimator_statistical_se": 0.006193964410469105
+    },
+    {
+      "time": 0.13125,
+      "J": -0.06152341649124566,
+      "statistical_se": 0.00215202188239362,
+      "alternative_N_fit_difference": 0.0011227979787523587,
+      "raw_estimator_J": -0.06369493305477608,
+      "raw_estimator_statistical_se": 0.006304148341475713
+    },
+    {
+      "time": 0.134375,
+      "J": -0.06256042474082651,
+      "statistical_se": 0.0022452451213437826,
+      "alternative_N_fit_difference": 0.0011695837531000078,
+      "raw_estimator_J": -0.06478364407967908,
+      "raw_estimator_statistical_se": 0.006411665531956128
+    },
+    {
+      "time": 0.1375,
+      "J": -0.06356987648313905,
+      "statistical_se": 0.0023411671639601873,
+      "alternative_N_fit_difference": 0.0012176541710200578,
+      "raw_estimator_J": -0.06584479859731379,
+      "raw_estimator_statistical_se": 0.006516484374218954
+    },
+    {
+      "time": 0.140625,
+      "J": -0.06455141969152395,
+      "statistical_se": 0.0024398196895321416,
+      "alternative_N_fit_difference": 0.0012670250788341803,
+      "raw_estimator_J": -0.06687804458102084,
+      "raw_estimator_statistical_se": 0.0066185751235625055
+    },
+    {
+      "time": 0.14375000000000002,
+      "J": -0.06550471943647075,
+      "statistical_se": 0.0025412324376229522,
+      "alternative_N_fit_difference": 0.0013177115331470257,
+      "raw_estimator_J": -0.0678830471012898,
+      "raw_estimator_statistical_se": 0.0067179099014762905
+    },
+    {
+      "time": 0.146875,
+      "J": -0.0664294579824096,
+      "statistical_se": 0.0026454332065674827,
+      "alternative_N_fit_difference": 0.0013697277987582968,
+      "raw_estimator_J": -0.06885948842255078,
+      "raw_estimator_statistical_se": 0.006814462696941561
+    },
+    {
+      "time": 0.15000000000000002,
+      "J": -0.06732533487025648,
+      "statistical_se": 0.0027524478542929848,
+      "alternative_N_fit_difference": 0.0014230873480938072,
+      "raw_estimator_J": -0.06980706808571982,
+      "raw_estimator_statistical_se": 0.006908209365914334
+    },
+    {
+      "time": 0.153125,
+      "J": -0.06819206698475647,
+      "statistical_se": 0.0028623003014898447,
+      "alternative_N_fit_difference": 0.0014778028611039246,
+      "raw_estimator_J": -0.07072550297554195,
+      "raw_estimator_statistical_se": 0.006999127628898669
+    },
+    {
+      "time": 0.15625,
+      "J": -0.06902938860792655,
+      "statistical_se": 0.0029750125369294024,
+      "alternative_N_fit_difference": 0.0015338862262483793,
+      "raw_estimator_J": -0.07161452737403422,
+      "raw_estimator_statistical_se": 0.007087197066748814
+    },
+    {
+      "time": 0.15937500000000002,
+      "J": -0.06983705145853587,
+      "statistical_se": 0.003090604624890055,
+      "alternative_N_fit_difference": 0.0015913485425533003,
+      "raw_estimator_J": -0.07247389299996568,
+      "raw_estimator_statistical_se": 0.007172399114668321
+    },
+    {
+      "time": 0.1625,
+      "J": -0.0706148247175502,
+      "statistical_se": 0.003209094714593521,
+      "alternative_N_fit_difference": 0.001650200122528811,
+      "raw_estimator_J": -0.07330336903430218,
+      "raw_estimator_statistical_se": 0.0072547170544536264
+    },
+    {
+      "time": 0.16562500000000002,
+      "J": -0.07136249503977367,
+      "statistical_se": 0.003330499051568273,
+      "alternative_N_fit_difference": 0.001710450495981189,
+      "raw_estimator_J": -0.07410274213184778,
+      "raw_estimator_statistical_se": 0.007334136005014958
+    },
+    {
+      "time": 0.16875,
+      "J": -0.0720798665518101,
+      "statistical_se": 0.003454831990867309,
+      "alternative_N_fit_difference": 0.0017721084146949256,
+      "raw_estimator_J": -0.07487181641920637,
+      "raw_estimator_statistical_se": 0.007410642911204105
+    },
+    {
+      "time": 0.171875,
+      "J": -0.07276676083646216,
+      "statistical_se": 0.003582106012068462,
+      "alternative_N_fit_difference": 0.0018351818579541157,
+      "raw_estimator_J": -0.0756104134791806,
+      "raw_estimator_statistical_se": 0.007484226530983112
+    },
+    {
+      "time": 0.17500000000000002,
+      "J": -0.07342301690369214,
+      "statistical_se": 0.003712331735989282,
+      "alternative_N_fit_difference": 0.0018996780389400753,
+      "raw_estimator_J": -0.07631837232173273,
+      "raw_estimator_statistical_se": 0.007554877420969075
+    },
+    {
+      "time": 0.178125,
+      "J": -0.07404849114826224,
+      "statistical_se": 0.0038455179430460407,
+      "alternative_N_fit_difference": 0.0019656034122037397,
+      "raw_estimator_J": -0.07699554934162495,
+      "raw_estimator_statistical_se": 0.007622587920397242
+    },
+    {
+      "time": 0.18125000000000002,
+      "J": -0.07464305729374014,
+      "statistical_se": 0.003981671593022204,
+      "alternative_N_fit_difference": 0.0020329636809251067,
+      "raw_estimator_J": -0.07764181826242504,
+      "raw_estimator_statistical_se": 0.007687352133709959
+    },
+    {
+      "time": 0.184375,
+      "J": -0.0752066063229076,
+      "statistical_se": 0.004120797846479742,
+      "alternative_N_fit_difference": 0.0021017638040587844,
+      "raw_estimator_J": -0.07825707006691462,
+      "raw_estimator_statistical_se": 0.007749165911522224
+    },
+    {
+      "time": 0.1875,
+      "J": -0.07573904639725666,
+      "statistical_se": 0.004262900087543682,
+      "alternative_N_fit_difference": 0.002172008005297668,
+      "raw_estimator_J": -0.07884121291658586,
+      "raw_estimator_statistical_se": 0.00780802683021651
+    },
+    {
+      "time": 0.19062500000000002,
+      "J": -0.0762403027628766,
+      "statistical_se": 0.004407979948101633,
+      "alternative_N_fit_difference": 0.0022436997822136984,
+      "raw_estimator_J": -0.07939417205752794,
+      "raw_estimator_statistical_se": 0.007863934170105571
+    },
+    {
+      "time": 0.19375,
+      "J": -0.07671031764358482,
+      "statistical_se": 0.0045560373333040135,
+      "alternative_N_fit_difference": 0.0023168419153692527,
+      "raw_estimator_J": -0.07991588971355829,
+      "raw_estimator_statistical_se": 0.007916888892267226
+    },
+    {
+      "time": 0.19687500000000002,
+      "J": -0.07714905012181417,
+      "statistical_se": 0.0047070704482859715,
+      "alternative_N_fit_difference": 0.002391436477627823,
+      "raw_estimator_J": -0.08040632496710978,
+      "raw_estimator_statistical_se": 0.007966893614127902
+    },
+    {
+      "time": 0.2,
+      "J": -0.07755647600756527,
+      "statistical_se": 0.004861075826104075,
+      "alternative_N_fit_difference": 0.0024674848436735675,
+      "raw_estimator_J": -0.08086545362818304,
+      "raw_estimator_statistical_se": 0.008013952583786793
+    },
+    {
+      "time": 0.203125,
+      "J": -0.077932587695416,
+      "statistical_se": 0.0050180483568074965,
+      "alternative_N_fit_difference": 0.002544987699497611,
+      "raw_estimator_J": -0.08129326809135595,
+      "raw_estimator_statistical_se": 0.008058071653159372
+    },
+    {
+      "time": 0.20625000000000002,
+      "J": -0.0782773940099261,
+      "statistical_se": 0.005177981317599604,
+      "alternative_N_fit_difference": 0.0026239450518540236,
+      "raw_estimator_J": -0.08168977718118817,
+      "raw_estimator_statistical_se": 0.008099258249980017
+    },
+    {
+      "time": 0.209375,
+      "J": -0.07859092003965121,
+      "statistical_se": 0.005340866404040061,
+      "alternative_N_fit_difference": 0.0027043562376243974,
+      "raw_estimator_J": -0.08205500598623544,
+      "raw_estimator_statistical_se": 0.008137521348711305
+    },
+    {
+      "time": 0.21250000000000002,
+      "J": -0.07887320695998226,
+      "statistical_se": 0.005506693762238824,
+      "alternative_N_fit_difference": 0.002786219933030437,
+      "raw_estimator_J": -0.08238899568188868,
+      "raw_estimator_statistical_se": 0.008172871440407589
+    },
+    {
+      "time": 0.215625,
+      "J": -0.07912431184502847,
+      "statistical_se": 0.005675452021993111,
+      "alternative_N_fit_difference": 0.0028695341627401477,
+      "raw_estimator_J": -0.08269180334225704,
+      "raw_estimator_statistical_se": 0.008205320501581655
+    },
+    {
+      "time": 0.21875,
+      "J": -0.07934430746873528,
+      "statistical_se": 0.005847128330805058,
+      "alternative_N_fit_difference": 0.0029542963088998175,
+      "raw_estimator_J": -0.082963501741286,
+      "raw_estimator_statistical_se": 0.008234881962137208
+    },
+    {
+      "time": 0.22187500000000002,
+      "J": -0.07953328209502226,
+      "statistical_se": 0.006021708388592675,
+      "alternative_N_fit_difference": 0.003040503118860935,
+      "raw_estimator_J": -0.08320417914289512,
+      "raw_estimator_statistical_se": 0.008261570672551925
+    },
+    {
+      "time": 0.225,
+      "J": -0.0796913392573056,
+      "statistical_se": 0.00619917648336699,
+      "alternative_N_fit_difference": 0.0031281507119791663,
+      "raw_estimator_J": -0.08341393908050064,
+      "raw_estimator_statistical_se": 0.008285402870050095
+    },
+    {
+      "time": 0.22812500000000002,
+      "J": -0.07981859754647064,
+      "statistical_se": 0.006379515522197258,
+      "alternative_N_fit_difference": 0.003217234595856641,
+      "raw_estimator_J": -0.08359290014498781,
+      "raw_estimator_statistical_se": 0.008306396149499106
+    },
+    {
+      "time": 0.23125,
+      "J": -0.07991519059346802,
+      "statistical_se": 0.006562707039882663,
+      "alternative_N_fit_difference": 0.003307749787833311,
+      "raw_estimator_J": -0.08374119596730738,
+      "raw_estimator_statistical_se": 0.008324569456806184
+    },
+    {
+      "time": 0.234375,
+      "J": -0.07998126665932499,
+      "statistical_se": 0.0067487312873138255,
+      "alternative_N_fit_difference": 0.003399690737125413,
+      "raw_estimator_J": -0.08385897480848646,
+      "raw_estimator_statistical_se": 0.008339943001865628
+    },
+    {
+      "time": 0.23750000000000002,
+      "J": -0.0800169883170042,
+      "statistical_se": 0.006937567240765538,
+      "alternative_N_fit_difference": 0.0034930512984360784,
+      "raw_estimator_J": -0.08394639924148783,
+      "raw_estimator_statistical_se": 0.008352538250918161
+    },
+    {
+      "time": 0.240625,
+      "J": -0.08002253227581616,
+      "statistical_se": 0.007129192642422738,
+      "alternative_N_fit_difference": 0.0035878247831141047,
+      "raw_estimator_J": -0.08400364597562196,
+      "raw_estimator_statistical_se": 0.00836237788774475
+    },
+    {
+      "time": 0.24375000000000002,
+      "J": -0.07999808912679099,
+      "statistical_se": 0.007323584037981652,
+      "alternative_N_fit_difference": 0.0036840039728892326,
+      "raw_estimator_J": -0.08403090560191892,
+      "raw_estimator_statistical_se": 0.008369485777665223
+    },
+    {
+      "time": 0.246875,
+      "J": -0.07994386308143349,
+      "statistical_se": 0.007520716814373558,
+      "alternative_N_fit_difference": 0.003781581133485909,
+      "raw_estimator_J": -0.08402838233188355,
+      "raw_estimator_statistical_se": 0.008373886931377758
+    },
+    {
+      "time": 0.25,
+      "J": -0.07986007170464929,
+      "statistical_se": 0.007720565237704873,
+      "alternative_N_fit_difference": 0.003880548028328795,
+      "raw_estimator_J": -0.08399629373042153,
+      "raw_estimator_statistical_se": 0.008375607468554001
+    }
+  ],
+  "bootstrap": {
+    "level6": {
+      "level": 6,
+      "sources": 29,
+      "time_test_degree": 10,
+      "rows": [
+        {
+          "time": "0",
+          "lower": "0",
+          "upper": "0",
+          "analytical": true
+        },
+        {
+          "time": "1/32",
+          "lower": "-0.0580236295666373847184935178474533690373535094104976044163188027022933403722330952127826447190996887274907135489467611943994229060534940181640706043943090961258783978047707577546276217510680568126689900542346565467273618422365354370888821782087609761028940930607999834326818408358326175769535053622087047063979852528813881560148489458240931113830835087436599101200301147661070696663942722",
+          "upper": "0.116360172170521293403918010714923924942505863205472595464469199025928174012015022662854332920816774932499573635264401960068901718253782891919434572631330580641025348299609269631570753239281704643984195650294778349335173150067997318121314494220396357880232351950846114929737743696042835648876303867146026663120567168892847969930672129240665728992484662531487980877732545285222575761759679",
+          "gaps": {
+            "lower": "5.56804999779834034644838052093751250899671250204543574497984635302030628183592994159788135165501063348704541400563665598514533425714549919382612469402086310861295706015173415061665932788924131555655914499029577609683488336351423058407686657789430754644416533471042848592334514678219223142760974529787246716037852615945920859278062628891233372646281469076057372601594264011453043971948374e-23",
+            "upper": "5.74165101145203212071529436639172224057462145623214235054448385093960519053745805035457064102846300168948615695822320600500893839993506209792525747933177054681233284330348034081941332157298717819521546953676685174479404001561380248794527811503666053975516896160113453452513025107238591761686206522931581569756838437654935039260933376140479765208371097995736026438035467360930948064326644e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "2.56375197142230188271469245898724955195247481230099999999999999999999999999999999999999999999999992816495205436320361458689864087971905095856968650985527577069297559907698407623826773221489204355872101598360102340045459193213557494437445085102146588797035396691361876665103901335152289429584863830297656109952374982363669771261615014467924758147710232622939292513422663612144347167769745e-286",
+            "upper": "1.86956456762235271050694308024858167921004842339666666666666666666666666666666666666666666666667333150557264322762425342335724554851222539364588134122028033162189567798796230130178968887971448449883325683635195985775285726788628208868834602301637512489358874117767905400900795383443987434740752987717208473171414922781354730769407437647430750565976662372520109755467293335805607450619243e-287"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t1d32/degree10-endpoint/SDP-29-t1d32-endpoint/observable-result.json",
+          "job": "16891598"
+        },
+        {
+          "time": "1/16",
+          "lower": "-0.114516750225313711382516983557739888959696979427185920160708850134325585549227377835377547433307026182520482741489818570404577167145093220656629032474764111782885129447492632032032844983107133113522694781323046713544824794669730208858634407561088442285578303569332727361908306708969530057054773005226304149454085719853579125563126466449082903940761563419379822632415450191875358824259009",
+          "upper": "0.246120310901553827409700335691542913420964096808528807747009977206084569017896130008615526039999564305393301879764619638203000694326069458445116863663561725069566286771842248896795884067995873311879655635996475654806017670072758740214137956179132560338808990859325734777786930091194033351424905301587081705076806386104776551088192192831221054735689599307510579751475643743550545448605734",
+          "gaps": {
+            "lower": "6.30868011682306974471046962066550661475843508417666040650107203118532313364908673515544171266684149777385113871212163085217937425678525483415098650486263681318446020356072748825245917383356903694370382673541024859439700404427902814176926638633674825374888315344377810683150178955952866277792059434926725731346594923886328064759545969418697222955938419731143703210976826920463673096489109e-23",
+            "upper": "7.46811003178299154836424238306780717444133315197469456295716719087842370809412429575129056491712207289178932525771874521817028819023341556656659461585513441433736895450757861846891863270118030531677403113115852177601411580271806912230222335041410132013175954323062511433546470953832665484294491244994673988847082106789323292881998207935156359477131029962723532148834847007017453792769786e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "2.20646310597469987854952972719122114644897518545588333333333333333333333333333333333333333333333333244173724949987753170648905107145379848459427083448204291340082064021018721994879149090680339325688038131383039042544836908056536727465046071498630289577834100672291506365437187842354035139851277063094334278809661591918262314988621619332884328557042084313763909755534351993313838673188e-285",
+            "upper": "6.09887591795997765759796997735318417252043409571444999999999999999999999999999999999999999999999993908163189635146762901421619688433899759849970742899184398486276331018757002837745912394450285825304421732100790485413635718124689351453048902028870542094137162720537595131203696243579323080888856935485830279155889158181835318201193297826596077279942190041093907305744847609937244562674949e-285"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t1d16/degree10-endpoint/SDP-29-t1d16-endpoint/observable-result.json",
+          "job": "16891599"
+        },
+        {
+          "time": "3/32",
+          "lower": "-0.168044419766892933444702020147946732928814291300958234225051567410159755191599831397836844000208879370392343700902109014459556069411366232713617739731063011071404379545506553016656327974626652896176423359141675244201283803127325473935963764737015482952298999206064143773332435098707822713176105406999733637516987343696005281823456547521478838341566658796848731923053889409371227591462551",
+          "upper": "0.378450717806387034536551600500902001167257483329339550585607635528526115899495304196875477907040925225755326604806924410421210539379086432910187676338462966546750427651233285936735105661751972464221114607692966797538562036313783850096829321209974287958681420377064606738893626121780158243169004705065616616123019349199368603120454810235764669132084376085885591915599002211707318577099914",
+          "gaps": {
+            "lower": "7.15326057430234572927209213857760361955807670777378872766667991928212229919265446496500144069059875125352461207533328916907545302938460654055433796668225295398328140306033420291791980639457432242055408029891147317892176711805351427598107667993070852911889355632719166980534580814099211542757906694855024244015604447219793143665159219709843131426358927870596872477736173618217687370336046e-23",
+            "upper": "4.54969054377132446426357173767003876091217310111705701646159795077491830712015484474733140402762307989449279465363395172209227892956002076713111323114595895677993705062604828493006876253546206986225912966598301307642197779829952525928146039777419453353917301771108298040739102062759753839075283242811422089897914066232794758956655693020527358732887071953698999219788004807296200722449996e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "2.87688877440516456623933449686333157149860741304230406249999999999999999999999999999999999999999999999511825133324986261815458018407559209920968141940940442923718903361458067146190053503658148371547077122447310978189775342813494005175544354327976874062191562440679749655500586737321796013029452129158324550051492637936170512159288860883314331686469532854262164890175289092959836183861148e-283",
+            "upper": "3.72311119668495970201890107653390943676063269214835491718749999999999999999999999999999999999999999988483633262432606931923764736253356794701255420338694968238958566450574434270428390274364025890469073599422594216912383462150946502906217014579431674156262568344470861095772302089688822766412984548064590618123230319613611166128757922534946980890094584809428881802412283179649483584906347e-283"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t3d32/degree10-endpoint/SDP-29-t3d32-endpoint/observable-result.json",
+          "job": "16891600"
+        },
+        {
+          "time": "1/8",
+          "lower": "-0.217370883236786134007703574629130383472332603579512437632206609693708683428862628940828370700864635696181306513394702059430374992530431954866441348452390401709631773525263425316647907339233050030014072067870956500602155771916062312844023431715078414422813937043985103274488881537956970432244888622601680394395353877931859547004534021821265366476339320607167519116142743967221899369392875",
+          "upper": "0.513727318232515074232044476430718875650891505883261605867015915485577453056587605078998402761055248653871630333271490409196257931852729371143588901805064551881649174572260040337411655417273066087670251011797429123895208249181267808044576994681571245474638201812177849623303904217330905066679704482109916303724313678039403500582318990362393928492634012454552747664253626356913531514872413",
+          "gaps": {
+            "lower": "8.53467475269122325981841495940514601818157943826361730869996695456769650939106882276776538597732472232812780739233949363958966641193266124932549521111261078234478953399302084184220556452927796120985491231238678379527925810395104538560937095200090379381120850945537383947816359050366541924967567606950214432198682291602782092362573320351294467707033130223728749302408580001965557713586844e-23",
+            "upper": "9.18469272935677072158692700569522893262857160821928918521579521251834959924137368329828744614391654753257501643524339748578470682268042278306486090849370121812189209416373565163940348966085629384817531426837801046860670429199197708319997691728148148770526249164275169435843257225954943373467989682913686082804965990964787532864430534267094950643089244841497331025246454304940557487443413e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "3.91092352818427735662222298556609040648116936019920263583133683008655200298115970803717102608544248406748709734973062610707727507201316588450583010658990995135981095772912179164823298911173518678593721442775173511282759334820242157518255708946033512511127942905421972422183493198118444471889876356074513670369707846065391217385204606542948417000488528071213681727564318442254782755721469e-285",
+            "upper": "1.14788263551677878044856651928215868536337963999300999999999999999999999999999999999999999999999999927427613291129294220813050561112649985648239690938192702215051278421697062507242389908196174688029227831231855621342672041706017097910224702529917875693351672126321347992205587786487917854555352949145705233609527406414530061649278328584439550159060904004139960149683136064049554508702276e-284"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t1d8/degree10-endpoint/SDP-29-t1d8-endpoint/observable-result.json",
+          "job": "16891601"
+        },
+        {
+          "time": "5/32",
+          "lower": "-0.261595435102253596597235564511337357227793010248646539307423790665827793133278361115014364349050339307710785082122017594514268467520270845188160952849111372137809530114728764801011365966550225943945573390024976664074005345775273650146314942513858255773420964208177256919809044884040800314831738811833939901337170322975258106661898119637787160876131151374151969703240815872305445896903457",
+          "upper": "0.652688632271820518710457500537681205372550923552811735761460494855778359633275785378168001062641073909288467936566237545213372739379552623075275161943172630198405573951045976764084175301935835403789944910821103147444949713375976564173814365756538189567039315985911685312598055672056926113720448891193659057285608351307223701537152331270219263969139143263216337641174321391695313724498584",
+          "gaps": {
+            "lower": "3.3490859022322538245216691445554365617243385222216034937397888844577060353731781788188852705044696370383293411226213634727984869313246300044974980074723724800979343764577351793147631110785494057593026214206205063359130400743094559864506274216363614433839251652462954348892887512253461381798267423119220079869592421944441621198147637589849109495540419119641626924490846846016251186834544e-23",
+            "upper": "1.11333594738912306652534945416993225203030189348217383350748780629123441746156587074389454128926962769631546919245436444616606037711537880458730813290639341825511323574638320039464923382365809047059248301751130702494522913828116882481176876079400945186011740004371677534082158526698110532868916449650270988559672380453715386826768955341162115725242541799918232368720262811811248365300302e-22"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "3.76118409364881190208032230966296632866104384221663813796875000000000000000000000000000000000000000000011935659929029027807999806607376341444404692331300203902166412932101228554385855216033923325886625259135193976603360996946441827655766159254212050704395887511268794095341095516680969251675571830478063884244003044997907436407887088631285956013711904732178816896140047574120809078620126e-281",
+            "upper": "1.62565889568821779020309180131542381522459105121709171875000000000000000000000000000000000000000000252430933755906460957928828388727256549679465158354798439519904509614712327842379800873463520570459550302795583060442634103997723311074047720693713350980230613226658916263478726036969701053690498090019706538100799682240850614535327420912619576430957853020365693251131278396179713666533651e-284"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t5d32/degree10-endpoint/SDP-29-t5d32-endpoint/observable-result.json",
+          "job": "16891602"
+        },
+        {
+          "time": "3/16",
+          "lower": "-0.300407557725174974032566087307796526617881984345263508188334389776553257165987504323289223254598902437924876078712058017138400859611485738695131785915253708222371195017759186951283722099780789060283878368747024269398170428028033946893061217396806710503851305669305537119110154120062047215703242973902743763601364175722276048275500325995932650600880365637776173574900941686921632583427277",
+          "upper": "0.797242037735259983457545062371667883014569008006813788280762341057513727013675210289527627609757112168438254587326686672103644810208611500471186736414727396505305747043231945110277151617699647813027397470661246055773074948670908918909820139273136274368372844184838293058315021422868396717922335581392860150525945655493822326730349434507665094287664820625672423126655338263883204409986983",
+          "gaps": {
+            "lower": "5.57520677066400821127341701599269198912459190718913108718385293096777891120478064776094822259242709143014334921379343091954960446942200510569452189222318457620522308310565457100473431278305948075575690102074391042863927162665851959155086561825460748731320591740144440801059081182569754013231180637434109210145526382729831058020827457666504784244839429082139756123043058946779513225249523e-23",
+            "upper": "7.00089190447707795832189747529755638578689947982402373326033511123371049378805732586606431850053738451972986779682431693742753478568378682698997385269335796989600809421809520053617712264373507840004608524246722936415255061879800906096259014823180693146845360835698381323959994187015233458181451484937490837307833553348459207481637198249096528200277636151285183185539016486419263454842431e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "5.99343331391684530604043287413401706053747660901464035093749999999999999999999999999999999999999999999990409758748996608708551623853438606154459537305993976233654170684141326288086664363592343422735331911719442317514529382957418097095182889114245214885564418535284877724356762337888040734388902502825762777297118159387856771285023647867906194778550518867692920889318204592401961349105771e-281",
+            "upper": "3.89418646371237081491498228986151957085727138818311412499999999999999999999999999999999999999999999693919586386666420905143050912933759487334574501682102025165468879702067620964645068118746716214800011214358223614027469005175499364046133900200762102652328443789458108462036127178101854951163648874719117464867955537816541071827272107226483848261718508793164237827697748025794727710761209e-284"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t3d16/degree10-endpoint/SDP-29-t3d16-endpoint/observable-result.json",
+          "job": "16891603"
+        },
+        {
+          "time": "7/32",
+          "lower": "-0.333692973305383934725675612670012312601014395971930162571827109162490793991880582646538357327168461783644225405351743974653400679077601992399024343697367045638541624502672631050187864755692294933521076157147841354536801402370631849422157373026830013689227575079187630610413760045952640591081173083643690243835855166129806336674580260651830161717517804118548704850585586563816030049823749",
+          "upper": "0.946906759131336365960102035893849594869137282398821410692614301824013572068236824459860518826829590643561202637405460227434643972819196340098746814402534973602389340917760523576502750116534924109795839428906893085936750368181233012320816158196019520125072609367359308981581573662588429020259304507275585131602985545098834644938187209339514399085444771213641992283569443344851701243093386",
+          "gaps": {
+            "lower": "4.75727413552599004909912339395639287522591482534205771193452607415684966726684629324552413105547025360004744264641233474595944089000160486675476155860975181685891360006485901047095922389103461111831837350658777413625157576878355113382982504107976795737787408286382123293178860642831860325938902651199427448591227784094743729610466826068565787473631262530035963984586551625708027456149751e-23",
+            "upper": "1.07447072873134300510048516344758930394082053959323425978493560386966943046492430093680903016383339934312394684646299132933968889512989483899603031762408645123633766092732534905724376079494765930359153459506393179378692661624286065165824324224308715080087233973780414482147807590538866263218769203266457469382450817208600589033674468125200955096946281070822654566320645947763077864676427e-22"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "5.0761487516514436894055995790529553062085142627306328125000000000000000000000000000000000000000000024579085388147604310604672410272800740212851266341563962729850581506121478431412248904098257928720615246608907668558201253259822259840046018239752333130346306147154838720306078958214655118830473524337006672123644611402889705021562887629505811173596797498139648993730362114561077552670524e-285",
+            "upper": "1.75525536482705790513144237453323470270234207130312500000000000000000000000000000000000000000001040287208581246657806690299924239524501132293736676349253862985561097203887287262650777588001310645056494661687843694676304046254049011758289214434683994242665491180262063752351466507503609366865310356286640669756909816876159074234869330994096330176858718596108676318708595319202969795396262e-288"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t7d32/degree10-endpoint/SDP-29-t7d32-endpoint/observable-result.json",
+          "job": "16891604"
+        },
+        {
+          "time": "1/4",
+          "lower": "-0.356391687623290653374822702048893129981059084701600526913921794173004697163546518494978203649612214166599885068702053020932809839881942440818927562096990575491444459814498539243872817972062189887620075379850119906497363659037775928949863198432984054944744095925277497799712532902647671254972968824185234214988115023178360649893095056482743644020853910530512209475216219825928074735820945",
+          "upper": "1.10289363014323703524489753573209577477589603662884628830608199963570064372959144526107865949423914918817585825058492936792620844209487151856635945955925579285360745531742342104070004164172254813597324618807380030049295359660702154764276549483380735121380211875710038786092036705474787311029850695228479740438240578050978555400778905160988972621614933357855406052395703358292404349144414",
+          "gaps": {
+            "lower": "9.87573793163123694630181382250697285029442713838302168901933856465252031191782795966279391604077756376372565011363242161115543351723484089527068540578746169163392879075649032700363407079672444985742757628069957427901076251643935289313322497310599970196611931373001148488766936244579978027756032647568183179140327056748164941386826442577734166440363993196624225544353543662982163391212278e-23",
+            "upper": "8.73765862527780560224437469648046198145111521760939088543814278909714178366544048748079271928722410499820463936477658042961536816592707275840347578778287855497134217121530381188075545563092569126989394668533137141330038073175488550015236597890462591417267055997597920916327649958416538656575854951238949133166697229951136378259189831770201825053150991674404591066257423598381457110365646e-23"
+          },
+          "full_native_dual_passed": true,
+          "reduced_optimality_passed": true,
+          "native_stationarity": {
+            "lower": "3.87500205150675609747630031835333438429137709552000000000000000000000000000000000000000000000000041236689292717458374027966292684347253714435461916766720269327023097938870619488002957249340291411944577566681890033298486813163065882612930509130585562851097322317272854683358358413922601650318365914962584940147984177004721475000818812805560976223451570634743323913986472111877854604984264e-287",
+            "upper": "3.14703379031454538688772605641619894022287361039999999999999999999999999999999999999999999999999116446561718318571522698979792430223742012170220742530603968526815937534501745034452710394488481709258242980866272109651917729319373981138498783876166559202540952330562133129738675657664345950744903314018998775235518775031087510033795703069053696749942002904730390114580419498784085653718148e-288"
+          },
+          "native_PSD_blocks": 332,
+          "native_equation_counts": {
+            "lower": 299,
+            "upper": 299
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level6-fixed-initial-K10-20261126/L6-flow-t1d4/degree10-endpoint/SDP-29-t1d4-endpoint/observable-result.json",
+          "job": "16891605"
+        }
+      ],
+      "max_absolute_gap": 1.1133359473891231e-22,
+      "max_native_stationarity": 5.993433313916846e-281,
+      "initial_data": "same fixed K,V,radius,J0 and exact fourfermion pair as L7/L8",
+      "validation": "reduced primal-dual optimality and full native dual pullback; not a strict algebraic interval certificate"
+    },
+    "level7": {
+      "new_time_points_completed": 7,
+      "total_time_points": 9,
+      "max_absolute_gap": 8.963401113652788e-23,
+      "max_native_stationarity": 2.1992570161314597e-280,
+      "max_bound_pullback_difference": 2.080315819901141e-281,
+      "native_PSD_block_counts": [
+        392
+      ],
+      "original_unscaled_equation_counts": [
+        596
+      ],
+      "all_nonzero_intervals_contain_zero": true,
+      "full_native_primal_optimality_verified": false,
+      "rows": [
+        {
+          "time": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "width": 0.0
+        },
+        {
+          "time": "1/32",
+          "lower": -0.05800395794773232,
+          "upper": 0.09628740036902247,
+          "width": 0.15429135831675478
+        },
+        {
+          "time": "1/16",
+          "lower": -0.11434791842472561,
+          "upper": 0.19343165883826766,
+          "width": 0.30777957726299326
+        },
+        {
+          "time": "3/32",
+          "lower": -0.16740416763380378,
+          "upper": 0.29216998745232925,
+          "width": 0.45957415508613303
+        },
+        {
+          "time": "1/8",
+          "lower": -0.21558991394244978,
+          "upper": 0.39307524845399816,
+          "width": 0.608665162396448
+        },
+        {
+          "time": "5/32",
+          "lower": -0.25736371380695444,
+          "upper": 0.4965454134605781,
+          "width": 0.7539091272675326
+        },
+        {
+          "time": "3/16",
+          "lower": -0.2912588230989186,
+          "upper": 0.602784352868796,
+          "width": 0.8940431759677145
+        },
+        {
+          "time": "7/32",
+          "lower": -0.3159433594644524,
+          "upper": 0.7117988378237313,
+          "width": 1.0277421972881837
+        },
+        {
+          "time": "1/4",
+          "lower": -0.3312661396486932,
+          "upper": 0.8235849575455391,
+          "width": 1.1548510971942323
+        }
+      ]
+    },
+    "level8": {
+      "level": 8,
+      "sources": 139,
+      "time_test_degree": 10,
+      "rows": [
+        {
+          "time": "0",
+          "lower": "0",
+          "upper": "0",
+          "analytical": true,
+          "width": 0.0
+        },
+        {
+          "time": "1/32",
+          "lower": "-0.0578827915878408466184698891057727036483904654175871419385212710534136128455247994628592205400355145957151245317747598236905409765233134769743065691917097746446807841109102490327682940715121007889310600037022506178557975676147912974100127033535054547029320818075684804054440900586832992343575371759685111928315052946938733944419220482074130611057928667502177531033310557323287729742253322",
+          "upper": "0.0962824032825573205184426562384441707851379391769642181503393922424818721346547618074930843635925942801456716850400859507356983047446917819113849176705823466536800874910168445399027511875500207149789758166409439539736672608430726546637794874192609935074271350968745990797585525814120884594642326382041688044464707878149627261715423488226928556696515056507037457333106976023836256074661605",
+          "gaps": {
+            "lower": "4.09929540488667637590267302254022110798793511336354061195972822552452276727852528942758328880466144457636535142558774355413082003218116094135163766994772446189946548406234710973527916173128890391798086773353258758686786584699066735682757259867654694413056540191024708869959333666391626497235088304235181779469387339444192204820741306110579286675021775310333105573232877297422533295035004e-09",
+            "upper": "3.15576569854656310889185529590643903895376576316900836480281196705085992696584652740380508239399693909095647027756006662224571144278114067723833994765843155662470231291903831880245725937225547219117141111440425760989559421772889298651789857748344629057996642545574528887501763804255008693319622062353631453781496272617154234882269285566965150565070374573331069760238362560746615969031572e-09"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t1d32/degree10-endpoint/SDP-139-t1d32-endpoint/observable-result.json",
+          "job": [
+            "16891299",
+            "16891300"
+          ],
+          "initial_submission_job": "16888801",
+          "native_stationarity": {
+            "lower": "1.62573227409044391507392491960693325688713348502739773817677458275981239655382056076938785337453240772629943590994951482508576922082505900782029242959769371816526519699056653090833689742204246110869023371816478570084535072452663673730130510765376027418876460491067842675068518101457912598717037284128139196799834381470684289518800911268919009207545161015712061012263667962979562272161142e-31",
+            "upper": "1.96924666455358281806090564935676490383130575986811744955114107928200872918987125560646442340470971086260871605734648144475774081106357738714300963469652516902983551392182666522914473832719395291011484914345628841654003104442150958436659807363721949124277418005411104235011090491723661831768353295518369593784303234742463569172565332874725995848781157080782080646911320470929450141344243e-31"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.15416519487039818,
+          "level7_width": 0.15429135831675478,
+          "width_reduction_fraction": 0.0008176961284999118,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "1/16",
+          "lower": "-0.11374440059869835466694444765563208483094395188834333427683302144428080542306675210307966935246908213996435255835889979014394607977741782148290288134184065041332055353375114291877427069925805608632673447676589541635454307676108903210560173737448610833363093141177065613377766053119991226898330202771667215911064803642701630012704714010292370955364546145720118547366734742210762276835541",
+          "upper": "0.193396198814982643316846371078363046042253545085594078839450334318872991633624291650379605161517629943093536691167923595863682106959913256645665342685073496720993407456633899971929661152504211347494091139544982068739452773354571088767875047316611325594765914358711166811178148518882515664908056518749221780232603077494589288930431635189747172817032741249898070305119400709021125857290009",
+          "gaps": {
+            "lower": "8.8609680894122742452249375068766364380195637346330288873320983461365329627401588576301022226918606251009545090687292712754495989705034670211680426532464925872973506411544867974202061563220716513675225420561631980239873353740399521482401664259315815057843443070883028012393340647676835953616786427016300127047140102923709553645461457201185473667347422107622768355407684752004311494478507e-23",
+            "upper": "3.71376178207879204623996863420437200917521842775382142746989901099208969407256908885672681282080601839050794004166190956542273904158078235358644832802623701544796317722410045182164149881253491026281967742694104545928404899501421855018987854056771177585411048868733413459124054130603463708843274945892889304316351897471728170327412498980703051194007090211258572900076607691727060876079314e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t1d16/degree10-endpoint/SDP-139-t1d16-endpoint/observable-result.json",
+          "job": [
+            "16891125",
+            [
+              "16891125",
+              "16891114"
+            ]
+          ],
+          "initial_submission_job": "16888947",
+          "native_stationarity": {
+            "lower": "8.58433104070432392271335949734684463961240303507488206172487955767143150708330583881183257317145943098096269263554488498378194357556478372507827658957013090131771469868533504621849950282228269680294809888213862187570802314342881749400162124876986141100845282201456401851917418089929955976928537387668893541452464778373449137228776067128275647256619627270777338056232227804645479563988276e-49",
+            "upper": "5.5816149882525244335134818651400054936376166121280052011626083537000411444776821026785881159400302977847325506288980284715165725664498134289485343826400475968469142601823659720319616567569996101952183303128337216506023833639359022590633516360651120192264261536460112415059637372789650569583688667485287231027128936023765640310364185223696127166854604764283033788811821788101030778773802e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.307140599413681,
+          "level7_width": 0.30777957726299326,
+          "width_reduction_fraction": 0.0020760891771784973,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "3/32",
+          "lower": "-0.166007321442248642218753937194710986888133352669705420281194907671923386107292832073485733607867511373525663771789850962522667708521462031900261604588928183719975061322123903983274095820464278253214733813138138890734006068071105104807055317088966929284510324613618933763831731141359553185967876715400912078591307213182716475699158178532528841475670359314998995944384288215009961515624044",
+          "upper": "0.292069533319112584838379755158569755720434598674454459609959971559793008377717324823799116449284241140183567251319853126486762352610310972651093276758468509516742791498690856718198597786482934305790914290044679927513314772940361614801865012785981155246893340641775083628523879674959382670006184253979824501309850387749192214237831964000009603574731515280172588656000189831142724076276294",
+          "gaps": {
+            "lower": "5.6350098102479920174408157742729552496795553425967245480851745282822469325096895691651122251148230352503879206924465151687359782757434322914581558083228666536960917610206841082659924351009058327588515523043499664960364104720097912075214691409920711460572572490617862273646188325954955660057213182716475699158178532528841475670359314998995944384288215009961515624043719088381396871876407e-23",
+            "upper": "3.01347662373231801150717234810580067726980172427239972594206857874992351069867713656910219138516458275593195044861716872851124736332550968847224867541953158539768615860292442961670837322176736253420328159452043014354691030742003982090592087133365197521414432327639448332879588944635718575066377491922142378319640000096035747315152801725886560001898311427240762762843183644939452748652861e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t3d32/degree10-endpoint/SDP-139-t3d32-endpoint/observable-result.json",
+          "job": [
+            "16891019",
+            "16891115"
+          ],
+          "initial_submission_job": "16888948",
+          "native_stationarity": {
+            "lower": "3.26554973272577882228751749368586161197965089370147194723150545841495961508077555394955772328105297186716635032282027225477016801068729219418498605797098382845241768021004577853333406377159306775046385304097938840950223894528996186600453958905424938782608258299179465371641193146229286311664113238365746145705008605082947307115865576261994151016980061101987506199350494208060740068691933e-49",
+            "upper": "6.22074260138082525329074410811439653992670424204102969501824953225676674446870790211247047962696416306115387340316842540426826942479527296057083150508904723199834039657634555612496271048277870250726019849806176271887735805337100285577643206661935934727590810186297747778637480074650639488773092681727338704212488353447931980942688708025804936903372084928700195451963101527397113871912217e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.4580768547613612,
+          "level7_width": 0.45957415508613303,
+          "width_reduction_fraction": 0.003258016814481679,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "1/8",
+          "lower": "-0.213188452553367570575618753288509996560465918671112100529313865602389432316808188397139411944842701973745528225088910719828715546086373487988097821741263600167574165474870013545328538244456701582731073462573218780385220985649357072151150340351133384136242314505855477949731851878136744353645450891220002410365061517318255086273056840905194033351887014006119658579892769543193086456577071",
+          "upper": "0.392859910930563218982119705737682335264481176346249615595809483121815273700046370045904314886937799456542993453375316489285408519718425653586315878154673665720512870274383510731295399790641207748586825111768407837759156597280060452206338223841786092418659512193067365372116715085527627579037944512350744336609419994575615984780097962835072887562924245458593875201785660895786392703496364",
+          "gaps": {
+            "lower": "4.98252085314172959797396600441485179369895731177792394323543553228271808028916101410371733913716640649815541557184249856676807676214489100030944896364536892525648082800169099907408655529111880254632253382305159115090087807408112683183308592759565440627131440036545346173764704292581098154521423182550862730568409051940333518870140061196585798927695431930864565770712953145056530263380329e-23",
+            "upper": "6.68872071536277456428885678570847533030788610957870126199265524912200501209192394234206261980970001601960244185078385844907883143424271199322694007612477759399696929621763173270352012893382516711215680668337262230438951305359673805374959645206289898933978971290565518273318836366026429922324945756159847800979628350728875629242454585938752017856608957863927034963576009647076115932765464e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t1d8/degree10-endpoint/SDP-139-t1d8-endpoint/observable-result.json",
+          "job": [
+            "16891020",
+            "16891116"
+          ],
+          "initial_submission_job": "16888949",
+          "native_stationarity": {
+            "lower": "6.40532792197575058186858522524625858299958129425053421977382499792413244453920463171779373088815563181567957787958362500991673258102126937034029233494678416221162895312073648664587884373344954407958344891471658392822102709913981632671138109093858819427943953799395554545002037294307250355225595861968327994426431798942329074367309362278025552450036176261967584721963946612851084725351633e-49",
+            "upper": "2.80532343585418130391800049786005009804484430385732489363279783462373456533559951666155592024214432468115792928381038486326900036954337408932082331589110159389996671446875696534190490990462756872020401124150636854660258057233430859715133211821554329912611336418027227583430076560543082308561137008733080554612999859585476962584550222716374305764107130753174264922682694845440139583827214e-48"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.6060483634839308,
+          "level7_width": 0.608665162396448,
+          "width_reduction_fraction": 0.004299242135387349,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "5/32",
+          "lower": "-0.253970389787154049848173860326741704443183968916814080950881926058476552200444889203176214230121208052479172083229944023181771678436264394479445079522875052213552028839299783660135080358296710668573731389191188301962093507394003000689695333711687715185505804564933773232069993668829988705518063473198205707537073034382559542416433276243182353951158149959758691625139329476708939919628643",
+          "upper": "0.496174566862044732784048521072673902070991499149576329133891804810729669214531193821857684359676294132243001475326028122386514397823975127941697948284632431313046344816650731430886767395004748940607687232870915128302135704921434355721838266628516727042413162203167204218107727470400798238170365749227469252036709586005269038611817321128054253655916425646421400749967793933282035064467223",
+          "gaps": {
+            "lower": "3.02541502802739598218373310644518020109468344773598481158239017069838544858735584099991803233740045094477969323404483633437659030027010041673923046531881444692114854870567074965705141445325047756379706140463824922531474830425354614556231242992480698005956745576995646760192082097633336327761593825595424164332762431823539511581499597586916251393294767089399196286547647424480636622726382e-23",
+            "upper": "7.37198412376195971776339763396642615826363541155586540222149316116429062495789489870203549439573248517382794042465748721969586342654703369377701708317946353479770758425870445376684869047689164122527321363660088126706164500489631866870625544688675345188268141319217995028942810310020308492095860052690386118173211280542536559164256464214007499677939332820350644672329443677524734188874498e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t5d32/degree10-endpoint/SDP-139-t5d32-endpoint/observable-result.json",
+          "job": [
+            "16891083",
+            "16891117"
+          ],
+          "initial_submission_job": "16888959",
+          "native_stationarity": {
+            "lower": "1.39975278456918550203929526309809375431422118284834127968360814657419098798378351683855469801096872447646833691749021139515710868792110449835002365940676692352074767553115132572701004101768965238329048564255955211968022485189906640201958548927977491067577257481874226789140815139819819340525495969400635890088658339686913194642980648543176650082505244848643421685389217491423052071468806e-49",
+            "upper": "5.62271920840822020505245138888204527314312123754945897436422270824364495677403859784413320231065487695165767772565402557887400125930101323139740257043091485045687243218412811446104650701988927617305938358758369004407613394794291405891233120730942045211598736772370137585074191768239105332680591946694523871861874490062866277978780318980870004624851819727965477499296258488991296990863767e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.7501449566491988,
+          "level7_width": 0.7539091272675326,
+          "width_reduction_fraction": 0.004992870469650135,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "3/16",
+          "lower": "-0.287230192645155264604068590299925150397952909569124790933221541484329761377665803519849291075281933314616254888235775747699690091668037629866575427004426292566042249763875210628876453826990625965402843930141654549378405059284648107627666572906678781662285923928628955098090589597740254697596004561053452758786627167145069440098299616833367945468071895904278546700162308416918164964261335",
+          "upper": "0.602264727933609309791862793038246577606109374521605935199752860074096706069450626893254120406807981154858877490728671881849204076950085693352306653669707264342039587647921664179199302595279100488551026115841126821337241150221838217698263088579208750743135146367404231747344777981753833967375840656774490226369001459376982573545884328456239587305164006489749292360181953622411453137258059",
+          "gaps": {
+            "lower": "7.03853330316985606557440515238632833199033217371274681747444425762173622593186255815371273377634705696887610123346327391640800889170064594168059074911191540012785125244618948012041197286857056045250244150111397027268989015410744647173031297345161450764982610273999068017095540746278255249084171450694400982996168333679454680718959042785467001623084169181649642613414288668435325637464669e-23",
+            "upper": "1.04550959601564746949162219689140282303798297564091707711253823361212979192889178585587668829088169213965958762704814366331044506145607914780804830663485164465280064717936198610015599168636203651022872525349243861101261987846277647199239837523632951098027681277227422399920908206054951177595209376982573545884328456239587305164006489749292360181953622411453137258056791157973540278656837e-22"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t3d16/degree10-endpoint/SDP-139-t3d16-endpoint/observable-result.json",
+          "job": [
+            "16891022",
+            "16891118"
+          ],
+          "initial_submission_job": "16888960",
+          "native_stationarity": {
+            "lower": "2.36924562588191225962849640286982131293756458266556691965345647942025038010210692534978648246353378187859944525239868543081975468164866747874666711803828627179624944848568585613033244221833560805257627888931080872091395612716074664679655579966838379094050845015769415411293022264913443788574253795823151810648349796668937679277954112893332621343495863426479117537120958777304355772000424e-49",
+            "upper": "3.75461314417967686992921208256035102038839650019149016967864082397655423097419838062743077268999782644387010495464063599843494296419094619382406658689025230482578345361447932456611539138549957199099705347367913571030683409835852761815223937091927200785969068153469741241135571950370654769823477259287254521042228543818350243268796733586224254415528936435014119689275319066879986901616972e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 0.8894949205787646,
+          "level7_width": 0.8940431759677145,
+          "width_reduction_fraction": 0.00508728830017291,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "7/32",
+          "lower": "-0.312076869821903615681405831770563908283500111295903393376540414735848439010582611961322178942068649183960005107045970639539642672958643486444892197317496676508111669432510958720860295834590086553589815947824814206263505986055008168221864415419169513548483449344009480692708102155334652820529471857882034833494292914148128974075313175947394634461194244834667835333279552955963319352838",
+          "upper": "0.711204770191783659828056660297222352120480587097239005470149991817769877018173070349975337477216690688511244861996931522597807860169671579501585723751482459563485241232880890566947394134292137657942904857712275634468076199062833268342376918714053344480502891585592085061883087708268334953036422969488921928914221763171430307039623297523774462476218382285364000740743450197079155796968166",
+          "gaps": {
+            "lower": "3.27469078618995860463095744765637175006392118828370304308201808723359393132920871402717522024274281905059971651675488086375182088566993643699685277381529701486008757423185754744663776054887161678304197533789796545830104959579926622693921775661185405549518148683966875222309509840823489474179141481289740753131759473946344611942448346678353332795529559633193528379972434064812098948166929e-23",
+            "upper": "5.52813110186619767527799338569855577228146193964787490844842171345018006510762223116685483594120125952837284462285644408148152028777158889496669907065807673209753948985155347430146625872506402517948950438538493263010331326194568822502825285830339329689512422075811282646004763963196900607061381714303070396232975237744624762183822853640007407434501970791557969681678819105690963001412936e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t7d32/degree10-endpoint/SDP-139-t7d32-endpoint/observable-result.json",
+          "job": [
+            "16891084",
+            [
+              "16891084",
+              "16891119"
+            ]
+          ],
+          "initial_submission_job": "16888961",
+          "native_stationarity": {
+            "lower": "2.36340809928147511422257580634799998531425550904328669030071837311621935799261745658085619086274458895283699428569341196530911123790483894312169486266449592223853960530295444899158241363728016763519390680692598236301031571053729072371920468827229253759033885931140717284251866860530311015426693729411847308211178461538589702562543223876562382452817337533800966046245766991816285315165475e-50",
+            "upper": "3.14471789103295866472099616983700035102206072326167356513993119281623410350773305194980513860753808528734797603562305507559042517393820216544216751898073708614732537672452593853775222224804078428455259561668262105561098622098585427119283962851690549992358914664503997875425533007060684107578295433463473938343180661328396816507242672268587905475938855234471989406800120448812082133096373e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 1.0232816400136873,
+          "level7_width": 1.0277421972881837,
+          "width_reduction_fraction": 0.0043401519235720665,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        },
+        {
+          "time": "1/4",
+          "lower": "-0.32772167874396830756098819473273762624540823149135647378199071783309679993160871971473618650982396319811059109880286047680532383404740241725805402781012073379903266983736926947583095294888470764939448858561522339520382470981002051557374863580081549090570606072747231583624089964720867920182677306055164699457946217586690095386512945062640727684741109239937722633641296454802536302605718",
+          "upper": "0.822851095045932382274720201475534872001142993570625666275174769014598013026813360356628306015393703805799020033291657690017687955352642468283869476281619902837189519681396012059697424005163932205986023075521782833949499334250377365220074090580851783310596641767340010404608572460317865586974055408155809736993471781241334331000434095621839463652345543051146989835858737935851700913885244",
+          "gaps": {
+            "lower": "9.63418307571628177452596778932381487560860402073939115502109706135613920221456206503348391608649079554540185148558201125236858152824006256305825003097122305956208972784142685207009727248803966806222760551154636905128658777855695979929006320155531652412889959083697655741611279087195634954778008669009538651294506264072768474110923993772263364129645480253630260571754671178482505668230821e-23",
+            "upper": "5.08254901891456463957500068635486514796869383609092950506378194399147552448103703413462671553654564623832437466139800531855689606026555397813908098476842743716502869182189225660241027804429655855939773763193808264427477858772949891495957630221690112442722678400535950077894941000509811594874062413343310004340956218394636523455430511469898358587379358517009138852276149772152211278847003e-23"
+          },
+          "source": "/WORK/yangzhenb_work/bfss-l9-delta-20261026/bfss-l9-delta/output/partial-sdp-20261113-x0p4/local-control/runs/BFSS-J-level8-fixed-initial-K10-20261126/L8-flow-t1d4/degree10-endpoint/SDP-139-t1d4-endpoint/observable-result.json",
+          "job": [
+            "16891024",
+            [
+              "16891024",
+              "16891120"
+            ]
+          ],
+          "initial_submission_job": "16888963",
+          "native_stationarity": {
+            "lower": "1.85451079994111093994987216129982410484326262109653406481164414931615617999471750708239671661007397505804681288951366672216464367336334638464026683493756440419553802051895974536833310179291405414947742857517445619767799609007520293521381083151862044199719914110715563871130077284946459146889510555681408203011497735561173420830302451118107011950560793311708349216830299946082842997047623e-49",
+            "upper": "9.73812042833032654733488243536606635143873260256024194794824773097671453599576108437041962803288845900347108744761284565159780037867780773916844256686132541879158843396467737244430901773336034643347426013234600687058477876220722250963866880681108742194737490456747830206280465378682724931310992896072092859720935549320179684100094530097496851043590092371388424894711538308389356689244694e-49"
+          },
+          "reduced_optimality_passed": true,
+          "full_native_dual_passed": true,
+          "native_congruences_proved": true,
+          "full_native_primal_optimality_verified": false,
+          "width": 1.1505727737899005,
+          "level7_width": 1.1548510971942323,
+          "width_reduction_fraction": 0.0037046537122631396,
+          "contained_in_level7_with_5e_minus7_tolerance": true
+        }
+      ],
+      "nonzero_points_completed": 8,
+      "nonzero_points_requested": 8,
+      "initial_state": "same exact fourfermion pair, fixed K,V,radius and J0 as level7",
+      "validation": "reduced primal-dual optimality and full native dual pullback; not a strict interval certificate",
+      "initial_pair_level8_feasibility_verified": true,
+      "max_absolute_gap": 4.099295404886676e-09,
+      "max_native_stationarity": 1.9692466645535828e-31,
+      "all_completed_intervals_inside_level7": true
+    },
+    "level7_inside_level6": true,
+    "all_bounds_computed_independently": true,
+    "interpolated_samples": false,
+    "figure": "D:\\CodexRuns\\bfss-J-level8-fixed-initial-K10-20261126\\J-level6-level7-level8-K10-fixed-initial.png",
+    "pdf": "D:\\CodexRuns\\bfss-J-level8-fixed-initial-K10-20261126\\J-level6-level7-level8-K10-fixed-initial.pdf"
+  },
+  "figure": "D:\\CodexRuns\\bfss-J-level8-fixed-initial-K10-20261126\\J-level6-level7-level8-K10-with-Gaussian.png",
+  "pdf": "D:\\CodexRuns\\bfss-J-level8-fixed-initial-K10-20261126\\J-level6-level7-level8-K10-with-Gaussian.pdf"
+}

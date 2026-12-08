@@ -1,0 +1,115 @@
+{
+  "X2": 0.3565,
+  "PrimalK": 0.4930555812792675,
+  "RunID": "20261116-124102-25068",
+  "JobID": "16634454",
+  "ModelSHA256": "0e79ee82ff4a0c86570eec1d98eab5aa59f77d6722d5c9b5ac3eb097773b0138",
+  "EqualityMaxAbsolute": 1.0605451858557612e-16,
+  "PrimalPSDViolation": 8.807694144023562e-31,
+  "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p3565\\primal-witness-audit.json",
+  "CheckedAt": "2026-11-16T14:15:30.187982",
+  "ModelScope": "Frozen available-entry partial level9, 14416/22653 entries, all inherited level8+ constraints",
+  "AuditThreshold": 1e-07,
+  "SmallestConfirmedFeasibleSample": true,
+  "GlobalMinimumCertified": false,
+  "CertifiedGlobalLowerX2": 0.35598191503665816,
+  "NumericallyFeasibleSamples": [
+    {
+      "X2": 0.3565,
+      "PrimalK": 0.4930555812792675,
+      "RunID": "20261116-124102-25068",
+      "JobID": "16634454",
+      "ModelSHA256": "0e79ee82ff4a0c86570eec1d98eab5aa59f77d6722d5c9b5ac3eb097773b0138",
+      "EqualityMaxAbsolute": 1.0605451858557612e-16,
+      "PrimalPSDViolation": 8.807694144023562e-31,
+      "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p3565\\primal-witness-audit.json"
+    },
+    {
+      "X2": 0.356981474609375,
+      "PrimalK": 0.4933445184139724,
+      "RunID": "20261116-114311-59674",
+      "JobID": "16627875",
+      "ModelSHA256": "ebc4e0a7ed2115fbb5a25b7eabe7f334aa3285f3380f3242dfe7104ea82e39d5",
+      "EqualityMaxAbsolute": 1.2023871426128636e-08,
+      "PrimalPSDViolation": 7.479336655761172e-20,
+      "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p356981474609375\\primal-witness-audit.json"
+    },
+    {
+      "X2": 0.35699,
+      "PrimalK": 0.49333918271630617,
+      "RunID": "20261116-113437-72611",
+      "JobID": "16627813",
+      "ModelSHA256": "c1c8d7bac3ec12d0fb1d66f88a6994e21405fed795637f0d0cfbcdfc9e9fbcc2",
+      "EqualityMaxAbsolute": 6.383768039482005e-09,
+      "PrimalPSDViolation": 7.517000530780477e-20,
+      "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p35699\\primal-witness-audit.json"
+    },
+    {
+      "X2": 0.357,
+      "PrimalK": 0.49333292412018903,
+      "RunID": "20261115-003117-53270",
+      "JobID": "16610065",
+      "ModelSHA256": "f0387bf4948c049a8d2537ad11d83d80ae1fc990c3fa578ace33fc10128d9f20",
+      "EqualityMaxAbsolute": 1.0584504312264865e-16,
+      "PrimalPSDViolation": 7.590671392570612e-20,
+      "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p357\\primal-witness-audit.json"
+    },
+    {
+      "X2": 0.3575,
+      "PrimalK": 0.4930199943143321,
+      "RunID": "20261115-002547-16403",
+      "JobID": "16610002",
+      "ModelSHA256": "d5027074f591191779f030ca202340cab14bc5ec8f234577755aecd7afa4a641",
+      "EqualityMaxAbsolute": 1.0569769828812464e-16,
+      "PrimalPSDViolation": 1.6363967345148274e-19,
+      "PrimalWitnessArchive": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\x0p3575\\primal-witness-audit.json"
+    }
+  ],
+  "EndpointFamilyOptimizedSeparately": true,
+  "MinimumSearchRuns": [
+    "20261116-104052-7998",
+    "20261116-105315-83028",
+    "20261116-110427-17397",
+    "20261116-110104-43578",
+    "20261116-110802-106654",
+    "20261116-110808-110187",
+    "20261116-113437-72611",
+    "20261116-114311-59674",
+    "20261116-111220-18624",
+    "20261116-120209-41522",
+    "20261116-120807-85033",
+    "20261116-122452-76604",
+    "20261116-123146-19416",
+    "20261116-122726-26392",
+    "20261116-124102-25068"
+  ],
+  "AuditedFixedX2Intervals": {
+    "0.3575": {
+      "Lower": 0.4794911202629989,
+      "Upper": 0.5017315109956016,
+      "LowerAuditRun": "20261116-110234-84661",
+      "UpperAuditRun": "20261116-112433-42290"
+    },
+    "0.357": {
+      "Lower": 0.4819112468849822,
+      "Upper": 0.5007561982925227,
+      "LowerAuditRun": "20261116-112845-29801",
+      "UpperAuditRun": "20261116-115429-49436"
+    },
+    "0.3565": {
+      "Lower": 0.48496557213024577,
+      "Upper": 0.4991321801392274,
+      "LowerAuditRun": "20261116-140145-27242",
+      "UpperAuditRun": "20261116-140415-97749"
+    }
+  },
+  "NumericInfimumBracket": [
+    0.35598191503665816,
+    0.3565
+  ],
+  "GlobalLowerAuditRun": "20261116-122452-76604",
+  "GlobalLowerAudit": "D:\\CodexRuns\\level9-live-20261110\\local-sdp-control\\results\\minimum-x2-search\\global-localized-lower-audit.json",
+  "ExactIntervalArithmeticProof": false,
+  "NumericInfimumBracketWidth": 0.000518084963341825,
+  "MinimumSearchStatus": "Original-coordinate feasible upper endpoint and relaxed dual lower endpoint audited; the actual infimum remains inside the bracket."
+}

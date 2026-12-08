@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.lic
+*.pem
+*.key
+.env
+checkpoints/
+cache/
+*.core
+core.*
+
+outputs/
+.venv/
+*.log
+*.tmp

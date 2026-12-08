@@ -1,0 +1,37 @@
+{
+  "exact-map-dependence.json": {
+    "Remote": "largeN-level10-x0p3575-20261126-v1/reduction/parameter-reuse-diagnostic/result.json",
+    "SHA256": "f707b033e38841000fe63115deda732a9bf541a30bf90000eb9cf25dfdabaef7",
+    "Bytes": 33459
+  },
+  "laurent-map-result.json": {
+    "Remote": "largeN-level10-x0p3575-20261126-v1/reduction/parameter-reuse-diagnostic/laurent-map-result.json",
+    "SHA256": "dc453f88ecd4760a15b825d8a07093a00763054c98bd17853ee33e1b93dc065c",
+    "Bytes": 10538
+  },
+  "native9-phase-fold-proof.json": {
+    "Remote": "largeN-level10-x0p3575-20261126-v1/reduction/native9-phase-fold-pilot/result.json",
+    "SHA256": "42a5687f1308cba16aec7db4a0b85184c4160777f3f0d729218ee6a5f9307abc",
+    "Bytes": 32061
+  },
+  "x0p357-reuse-verification.json": {
+    "Remote": "largeN-native9-x0p357-20261126-v1/reduction/reused-parameter-map/result.json",
+    "SHA256": "71a1beea0d8ce4233a7949157256736e12f7f41f45d7a6f025ec073f6db84aec",
+    "Bytes": 775
+  },
+  "x0p365-reuse-verification.json": {
+    "Remote": "largeN-native9-x0p365-20261126-v1/reduction/reused-parameter-map/result.json",
+    "SHA256": "1bdccb6c13060177e7cc34ddefe557cfbb04bfe461286ad49805ac0ebba59183",
+    "Bytes": 774
+  },
+  "x0p37-reuse-verification.json": {
+    "Remote": "largeN-native9-x0p37-20261126-v1/reduction/reused-parameter-map/result.json",
+    "SHA256": "3c4ff6e78ea0c0e6b68b4f73aa0933a02ac27edece9ef7c849a6aead89ab33d4",
+    "Bytes": 774
+  },
+  "x0p375-reuse-verification.json": {
+    "Remote": "largeN-native9-x0p375-20261126-v1/reduction/reused-parameter-map/result.json",
+    "SHA256": "268a22747adfb33307595219a0b740e948f70683225f2f9bc03743e6458bc546",
+    "Bytes": 771
+  }
+}

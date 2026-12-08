@@ -1,0 +1,100 @@
+{
+  "Passed": true,
+  "ClusterTime": "2026-11-26T20:35:07.708809",
+  "PointPairs": 7,
+  "Directions": 14,
+  "AbsoluteNumericalTolerance": "1e-7",
+  "ExactOrIntervalCertificate": false,
+  "BoundsFile": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\bounds-and-progress.json",
+  "BoundsSHA256": "aaa28b3c5a06aaa7aee5e3d43f6ff1fc50a18413bbebb0f757a6d69afe124743",
+  "Audits": [
+    {
+      "X2": "0.3565",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p3565-lower-validated-result.json",
+      "SHA256": "e1f1ff6fa0c1afcfd99b78d487616125a659f34c10f420214d66ea5d20f5d518"
+    },
+    {
+      "X2": "0.3565",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p3565-upper-validated-result.json",
+      "SHA256": "4966c79fe5c156143066cb55ed2ad4cfa6c98594f70ecd1644e7a3b40ff566af"
+    },
+    {
+      "X2": "0.357",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p357-lower-validated-result.json",
+      "SHA256": "9ce8995639522f0c70ecd364fbb0822fa2baaf49d5ea97150b910b0663fe3281"
+    },
+    {
+      "X2": "0.357",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p357-upper-validated-result.json",
+      "SHA256": "83d11f83705593387742f240196198005c08968cf2c8ad23819d314b2813c6ec"
+    },
+    {
+      "X2": "0.3575",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\legacy3575-recheck\\refined-certificates\\native9-lower-validated-result.json",
+      "SHA256": "3e3463fd68988db8e1aa9a8aae70360fd9ca6cb6ca6e740725a2c8a0a795162a"
+    },
+    {
+      "X2": "0.3575",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\legacy3575-recheck\\refined-certificates\\native9-upper-validated-result.json",
+      "SHA256": "7b367bc6637e5721d4d18cb5df9ca0d81d2099a3037575fe63d58b4f74dfd8bb"
+    },
+    {
+      "X2": "0.36",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p36-lower-validated-result.json",
+      "SHA256": "38bb33ac86e237068b3b272acf781243d54375e8b4c246ebd86e71c1a7dafe8a"
+    },
+    {
+      "X2": "0.36",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p36-upper-validated-result.json",
+      "SHA256": "f5ab8d4598656de79da57e88b0a46f0cda69bbaff3fe4e8b5a1db0e4eccca004"
+    },
+    {
+      "X2": "0.365",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p365-lower-validated-result.json",
+      "SHA256": "7acee1712811e56bcedc73771f31bee5c6f097a8844f71f661f8faac0b9b0140"
+    },
+    {
+      "X2": "0.365",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p365-upper-validated-result.json",
+      "SHA256": "3de9fb6bf3a3c5a0318f62b17252bcf010fa25910ce4276db930aff7a571a967"
+    },
+    {
+      "X2": "0.37",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p37-lower-validated-result.json",
+      "SHA256": "ff466f2ee7bd1a5ecba259538f5c7d9123b3318e214b3fdcbb6e7984c4c0a99a"
+    },
+    {
+      "X2": "0.37",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p37-upper-validated-result.json",
+      "SHA256": "f4a196784579b9578b366d4f17701a129889308da8289cb9b206c9079077f9db"
+    },
+    {
+      "X2": "0.375",
+      "Direction": "lower",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p375-lower-validated-result.json",
+      "SHA256": "3fee0856435da398a0f566ea4816ae2a8417d93d91f6aacbe4f66c42e7671447"
+    },
+    {
+      "X2": "0.375",
+      "Direction": "upper",
+      "Path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p375-upper-validated-result.json",
+      "SHA256": "f1047a55121422b683bd313e61ace920b1839ecedec1b6a1c22eeb4204d174b0"
+    }
+  ],
+  "ParameterReuseProof": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\reuse-proofs\\summary.json",
+  "ParameterReuseProofSHA256": "ae2d56c2e8e76aca75671d08c47d29a66b569227634317a1da638f3c1bfc9203",
+  "X0p36UpperConstantSlackProof": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-17\\bfss-largen-level10-preparation\\work\\level10-low-x2-20261126\\native9-scan-results\\x0p36-upper-constant-slack-proof.json",
+  "X0p36UpperConstantSlackProofSHA256": "3e2c3c543151960c686ce233fd0e8f63228520bd17493df279dd77644bb90b4c"
+}
