@@ -33,3 +33,12 @@ Set `BFSS_RESULTS_ROOT` to a copy of `results` to keep replay outputs separate
 from frozen records. The collection check replayed 16, 12 and 32 directions,
 respectively. Set `BFSS_FIGURE_OUTPUT` to choose a separate output directory
 for the current Python figure entrypoints.
+
+## Finite-N update, 2026-12-16
+
+Section 4 now uses the [complete SU(3) workflow](source/ch04/COMPLETE_SU3.md).
+The m=1 and 5338-variable entries above describe historical input stages;
+the current model has 348 real PSD blocks and 488/489 free variables.
+Current K and R4 data/plots are under `results/ch04/su3_complete/` and
+`source/ch04/figures/`. They are numerical candidates with individual audit
+flags, not a uniform collection of strict dual-bound certificates.

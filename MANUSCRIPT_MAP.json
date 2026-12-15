@@ -5184,5 +5184,7 @@
   ],
   "workflows": "CALCULATIONS.json",
   "dependency_audit": "DEPENDENCIES.json",
-  "curation_report": "CURATION_REPORT.json"
+  "curation_report": "CURATION_REPORT.json",
+  "finite_n_updated": "2026-12-16",
+  "finite_n_current_workflow": "source/ch04/COMPLETE_SU3.md"
 }

@@ -24,3 +24,20 @@ No automatic submission/monitoring service, license file, password, SSH key,
 solver binary or native checkpoint is included. Large generated model files
 are prerequisites for a new full solve; source-closure checks do not replace
 the numerical or algebraic audits of that solve.
+
+## Complete SU(3) finite-N release, 2026-12-16
+
+The current workflow is `source/ch04/COMPLETE_SU3.md`. Compact model sizes,
+candidate curves and same-vector endpoint evidence are included in
+`results/ch04/su3_complete/`. Replotting needs no cluster data. Mathematical
+regressions require python-flint and the existing scientific requirements.
+
+Full regeneration additionally needs the finite-norm Gram/source archives,
+the admitted 61906-row catalog and exact affine/chart packets, coordinate
+maps, solver input manifests, MPI/SDPB, and storage appropriate to those
+large generated inputs. These are external generated data, not bundled
+binary SDP/checkpoint files. Configure `WARD_DATA_ROOT`, `WARD_OUTPUT_ROOT`,
+`BFSS_SU3_WORKSPACE`, stage JSON files and worker-specific paths before HPC
+execution. Keep source/input SHA checks and use matching solver versions.
+The archived December 8 5338-variable model is an input stage, not the current
+488-variable fixed-radius result. No runtime credentials are distributed.

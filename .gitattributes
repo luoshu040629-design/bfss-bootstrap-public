@@ -5,3 +5,5 @@ source/** whitespace=-blank-at-eof,cr-at-eol
 # Wolfram exports retain their original formatting for source/hash replay.
 *.wl whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 *.wls whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+# Matplotlib SVG paths retain their generated whitespace and byte hashes.
+*.svg whitespace=-blank-at-eol,cr-at-eol

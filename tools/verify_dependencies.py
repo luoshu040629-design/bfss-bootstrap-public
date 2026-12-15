@@ -14,7 +14,9 @@ def verify_import_targets(data):
     works. Check the imported child whenever the package does not export it.
     This is a static check and never imports executable cluster workers.
     """
-    aliases={'su3_full_20261121': ROOT/'source/ch04/full_color_rotation'}
+    aliases={'su3_full_20261121': ROOT/'source/ch04/full_color_rotation',
+             'full_color_rotation': ROOT/'source/ch04/full_color_rotation',
+             'bfss': ROOT/'source/ch04/full_color_rotation/vendor/bfss'}
     external=set(data['external_python'])
     records={}
     for edge in data['internal']:
@@ -32,6 +34,8 @@ def verify_import_targets(data):
             for _ in range(level-1):base=base.parent
             return module_at(base.joinpath(*name.split('.'))) if name else base/'__init__.py'
         parts=name.split('.')
+        rooted=module_at(ROOT.joinpath(*parts))
+        if rooted:return rooted
         if parts[0] in aliases:return module_at(aliases[parts[0]].joinpath(*parts[1:]))
         local=module_at(path.parent.joinpath(*parts))
         if local:return local

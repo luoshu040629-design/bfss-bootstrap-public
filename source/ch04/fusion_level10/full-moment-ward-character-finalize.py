@@ -19,7 +19,7 @@ try:
   totals[r['Family']]+=r['MultiplierMultiplicity']
   if r['MultiplierMultiplicity']:channels[r['Family']]+=1
   if not r['AlreadyInRowCutoff']:extra[r['Family']]+=r['MultiplierMultiplicity']
- output=dict(Passed=True,Scope='all target-representation PBW multipliers A for contracted expectation <A G> at total weight<=20',Families=cfg['Families'],Records=records,MultiplierMultiplicitiesByFamily=dict(totals),NonzeroGradeChannelsByFamily=dict(channels),MultiplierMultiplicitiesBeyondRowCutoffByFamily=dict(extra),OriginalInventoryRegressions=regressions,Artifacts=artifacts,WardEquationsGenerated=False,PhysicalGeneratorProductsNotYetProjected=True,DomainAdmissionPending=True,GramRowCutoffUnchanged=10,SDPStarted=False)
+ output=dict(Passed=True,Scope='configured product and graded-bracket target multipliers; cutoff is imposed on the resulting Ward polynomial',MomentWeightCutoff=cfg.get('MomentWeightCutoff',20),Families=cfg['Families'],Records=records,MultiplierMultiplicitiesByFamily=dict(totals),NonzeroGradeChannelsByFamily=dict(channels),MultiplierMultiplicitiesBeyondRowCutoffByFamily=dict(extra),OriginalInventoryRegressions=regressions,Artifacts=artifacts,WardEquationsGenerated=False,PhysicalGeneratorProductsNotYetProjected=True,DomainAdmissionPending=True,GramRowCutoffUnchanged=10,SDPStarted=False)
  save('full-moment-ward-character-inventory.json',output)
  result={k:v for k,v in output.items() if k not in ['Records','Artifacts','Families']};result.update(OutputSHA256=sha('full-moment-ward-character-inventory.json'),Seconds=time.monotonic()-start)
 except Exception:

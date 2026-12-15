@@ -155,8 +155,8 @@
     },
     {
       "id": "finite_m1",
-      "section": "4.1-4.2; C.3",
-      "description": "N=3/8 fixed-source export, full reduction, SDPB and original lift audit",
+      "section": "4.1 (method and historical dependencies)",
+      "description": "Historical m=1 method/input sources; old scans are not current figure comparisons",
       "source_roots": [
         "source/ch04/support",
         "source/common/static_wolfram"
@@ -166,8 +166,7 @@
         "source/ch04/support/reduce_n8_fixed_rows_20261120.py",
         "source/ch04/support/compile_n8_fixed_pencil_20261120.py",
         "source/ch04/support/solve_n8_fixed_faststop_20261122.py",
-        "source/ch04/support/audit_n8_fixed_original_lift_20261120.py",
-        "source/ch04/figures/make_figure.py"
+        "source/ch04/support/audit_n8_fixed_original_lift_20261120.py"
       ],
       "python_paths": [
         "source/ch04/support",
@@ -176,8 +175,8 @@
     },
     {
       "id": "su3_l8plus",
-      "section": "4.3; C.3",
-      "description": "Retained 146-block SU(3) calculation shown in the current figure",
+      "section": "historical input stage",
+      "description": "Historical 146-block SU(3) input; superseded in current figures by complete Levels 6/7/9/10",
       "source_roots": [
         "source/ch04/full_color_rotation",
         "source/ch04/support"
@@ -199,8 +198,8 @@
     },
     {
       "id": "su3_l10",
-      "section": "4.3; C.3",
-      "description": "Fusion/contact preparation and the 348-block, 5338-variable finite-norm formulation",
+      "section": "4.2; C.4",
+      "description": "Complete admitted SU(3) finite-norm catalog, exact joint elimination, 348-block 488/489-variable model and original-coordinate audits",
       "source_roots": [
         "source/ch04/fusion_level10",
         "source/ch04/su3_level10_finite_norm",
@@ -217,7 +216,14 @@
         "source/ch04/su3_level10_finite_norm/workers/export_finite_forms_process_parallel.py",
         "source/ch04/su3_level10_finite_norm/workers/prepare_kmm7_models_v1.py",
         "source/ch04/su3_level10_finite_norm/workers/run_kmm7_binary_continuation_worker_v4.py",
-        "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py"
+        "source/ch04/su3_level10_finite_norm/workers/audit_kmm7_latest_grams_20261208_v1.py",
+        "source/ch04/fusion_level10/high_ward_full_modular_joint.py",
+        "source/ch04/fusion_level10/high_ward_full_raw_chart_prepare.py",
+        "source/ch04/fusion_level10/high_ward_full_raw_export.py",
+        "source/ch04/fusion_level10/lower_complete_equation_select_worker_v1.py",
+        "source/ch04/fusion_level10/full_raw_global_x2_original_audit_worker_v1.py",
+        "source/ch04/figures/make_figure.py",
+        "source/ch04/verify_complete.py"
       ],
       "python_paths": [
         "source/ch04",
@@ -286,5 +292,6 @@
         "source/appendix_A/frequency"
       ]
     }
-  ]
+  ],
+  "finite_n_updated": "2026-12-16"
 }

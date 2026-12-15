@@ -1,4 +1,9 @@
-# SU(3) Level 10: finite-norm bootstrap
+# SU(3) Level 10: December 8 finite-norm input stage
+
+> Historical intermediate stage. The current 488/489-variable, 348-block
+> complete model and enlarged Ward catalog are documented in
+> [COMPLETE_SU3.md](../COMPLETE_SU3.md). Counts below describe the dated
+> input stage, not the latest SDP or figures.
 
 This is the finite-norm revision of the retained SU(3) Level-10 Gram problem,
 copied from the calculation sources on 2026-12-08. Start here for this

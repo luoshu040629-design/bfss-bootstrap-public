@@ -286,12 +286,40 @@ def _kappa(S: tuple, T: tuple, A: tuple):
     return (z[0] / m, z[1] / m)
 
 
-def star(f: dict, g: dict) -> dict:
-    """The Moyal-Clifford product of weight-coordinate symbols (exact; for checks)."""
+def star(f: dict, g: dict, *, hbar=Fr(1), contraction_parity=None) -> dict:
+    """Exact Moyal-Clifford product, optionally restricted to even/odd channels.
+
+    ``hbar`` multiplies the stored canonical pairings without mutating them.
+    The historical default (all channels, stored pairings) is unchanged.
+    ``contraction_parity=1`` is useful for a graded commutator: the zero and
+    all even contraction channels cancel before any output is materialized.
+    """
+    if contraction_parity not in (None, 0, 1):
+        raise ValueError("contraction_parity must be None, 0 or 1")
+    if isinstance(hbar, float):
+        raise TypeError("Use an exact rational hbar")
+    hbar = Fr(hbar)
     bx, bp, bf = (B.action()[k]["bar"] for k in "xpf")
     acc = defaultdict(lambda: Z0)
+    right_items = list(g.items())
+    if contraction_parity == 1:
+        # A generator has few letters. Index potential contractions instead
+        # of visiting every zero pair against a large multiplier polynomial.
+        partner_index = [defaultdict(set) for _ in range(3)]
+        for index, (mon, _) in enumerate(right_items):
+            for kind, sequence in enumerate(mon):
+                for variable in set(sequence):
+                    partner_index[kind][variable].add(index)
     for (xs, ps, fs), a in f.items():
-        for (ys, qs, gs), b in g.items():
+        if contraction_parity == 1:
+            candidates = set()
+            for sequence, index, bar in ((xs, 1, bp), (ps, 0, bx), (fs, 2, bf)):
+                for k in sequence:
+                    candidates.update(partner_index[index].get(bar[k], ()))
+            pairs = (right_items[i] for i in sorted(candidates))
+        else:
+            pairs = right_items
+        for (ys, qs, gs), b in pairs:
             for T, ps_r, ft in _submultisets(ps, len(ys)):
                 for S, xs_r, fsx in _submultisets(xs, len(qs)):
                     qs_r = _remove(qs, tuple(sorted(bp[k] for k in S)))
@@ -301,6 +329,9 @@ def star(f: dict, g: dict) -> dict:
                     fq = _falling(qs, tuple(sorted(bp[k] for k in S)))
                     fy = _falling(ys, tuple(sorted(bx[l] for l in T)))
                     for A, fs_r in _subsets(fs):
+                        contractions = len(S) + len(T) + len(A)
+                        if contraction_parity is not None and contractions % 2 != contraction_parity:
+                            continue
                         if not all(bf[k] in gs for k in A):
                             continue
                         sg = contraction_sign(fs, gs, A)
@@ -309,10 +340,33 @@ def star(f: dict, g: dict) -> dict:
                         gs_r = tuple(k for k in gs if k not in {bf[a_] for a_ in A})
                         seq = fs_r + gs_r
                         z = zmul(zmul(a, b), _kappa(S, T, A))
+                        if hbar != 1:
+                            factor = hbar ** contractions
+                            z = (z[0] * factor, z[1] * factor)
                         n = ft * fsx * fq * fy * sg
                         key = (tuple(sorted(xs_r + ys_r)), tuple(sorted(ps_r + qs_r)), tuple(sorted(seq)))
                         acc[key] = zadd(acc[key], (z[0] * n, z[1] * n))
     return {m: z for m, z in acc.items() if z != Z0}
+
+
+def symbol_parity(poly: dict):
+    """Fermion parity of a homogeneous symbol; zero has no parity."""
+    parities = {len(m[2]) % 2 for m, z in poly.items() if z != Z0}
+    if len(parities) > 1:
+        raise ValueError("A graded bracket requires parity-homogeneous inputs")
+    return next(iter(parities)) if parities else None
+
+
+def graded_commutator(f: dict, g: dict, *, hbar=Fr(1)) -> dict:
+    """f star g - (-1)^(|f||g|) g star f, with exact odd contractions.
+
+    One and three contractions both matter for the BFSS supercharge. This
+    is not the first-order classical supersymmetry variation of a Weyl symbol.
+    """
+    symbol_parity(f)
+    symbol_parity(g)
+    return {m: (2*z[0], 2*z[1]) for m, z in
+            star(f, g, hbar=hbar, contraction_parity=1).items()}
 
 
 def _remove(seq: tuple, sub: tuple):

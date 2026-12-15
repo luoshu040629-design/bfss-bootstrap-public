@@ -1,0 +1,2442 @@
+{
+  "Date": "2026-12-16",
+  "Scope": "scientific workers and transitive source dependencies; no live job journals or RPC launch payloads",
+  "Files": [
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_archive_node_v1.py",
+      "Role": "explicit source dependency of K_interval_terminal_collect_v1.py",
+      "OriginalSHA256": "61458c7b376b73dd987196f8c73aa6e8628576d57f2203e29771ef887de4c455",
+      "PublishedSHA256": "61458c7b376b73dd987196f8c73aa6e8628576d57f2203e29771ef887de4c455",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_gap_capture_controller_v1.py",
+      "Role": "Python dependency of test_K_gap_handoff_v1.py",
+      "OriginalSHA256": "8dcdc306eb173222f3c3581ccc35d464fe009a8963cdb1a3b13702bfd174de5e",
+      "PublishedSHA256": "8dcdc306eb173222f3c3581ccc35d464fe009a8963cdb1a3b13702bfd174de5e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_gap_capture_node_v1.py",
+      "Role": "explicit source dependency of K_interval_gap_capture_controller_v1.py",
+      "OriginalSHA256": "9a063221f2adf8ae6b5fb43b62120f57ef9a6842d00b259f74facfb156a7609a",
+      "PublishedSHA256": "9a063221f2adf8ae6b5fb43b62120f57ef9a6842d00b259f74facfb156a7609a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_gap_replay_worker_v1.py",
+      "Role": "explicit source dependency of test_K_gap_handoff_v1.py",
+      "OriginalSHA256": "6d4fa55826f62073902812586a8620c34d6740ff62c61975930ceeede335ad40",
+      "PublishedSHA256": "6d4fa55826f62073902812586a8620c34d6740ff62c61975930ceeede335ad40",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_native_dispatch_v1.py",
+      "Role": "Python dependency of test_K_gap_handoff_v1.py",
+      "OriginalSHA256": "da6cbbf7832b8393fe36f5af7aa74ed60e56fd67a8cc6234a18e13c1cfc0ea78",
+      "PublishedSHA256": "da6cbbf7832b8393fe36f5af7aa74ed60e56fd67a8cc6234a18e13c1cfc0ea78",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_native_worker_v1.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "4a5561452f4c67fc5e72c2ba6a748689998932602877b5ad6e892c9a22bfd6aa",
+      "PublishedSHA256": "4a5561452f4c67fc5e72c2ba6a748689998932602877b5ad6e892c9a22bfd6aa",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_runtime_v1.py",
+      "Role": "Python dependency of K_interval_native_worker_v1.py",
+      "OriginalSHA256": "871518ccc093b15e447fa28c4c3f2b2ced078cd92de814d2951a7093fd64fe2b",
+      "PublishedSHA256": "f210fc7bd0efbf27280d986717364a87724bfcbb9fe9078d6adec2b42eb18dfa",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_interval_terminal_collect_v1.py",
+      "Role": "explicit source dependency of K_interval_native_dispatch_v1.py",
+      "OriginalSHA256": "f2ef917ec39661e8637a6b31640c0b9138e151d594c0c456605210af4822cef8",
+      "PublishedSHA256": "f2ef917ec39661e8637a6b31640c0b9138e151d594c0c456605210af4822cef8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_original_capture_audit_math_v1.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "ecf99b594f926242faab2b2775f9d55831271f9ab3c507980d11aec4fdcc6d8d",
+      "PublishedSHA256": "ecf99b594f926242faab2b2775f9d55831271f9ab3c507980d11aec4fdcc6d8d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_original_capture_audit_prepare_v1.py",
+      "Role": "Python dependency of R4_saved_original_audit_prepare_v1.py",
+      "OriginalSHA256": "47c4b695b8d907991c3093e287c0cb68bb59c89765044485c3915c0dbae1224a",
+      "PublishedSHA256": "49217f12062e4187fdcd842ab6450cf959371ec095327f638d09b3c2f616488e",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/K_original_capture_audit_worker_v1.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "56e419de13e82c595fbc352f953dc72a85be6cb0368e80c7410b70a619b3dfb2",
+      "PublishedSHA256": "56e419de13e82c595fbc352f953dc72a85be6cb0368e80c7410b70a619b3dfb2",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/R4_lower_levels_native_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1a740f3771e85eb2e35647dda72acd77ff5b9174f14c7011908fabdbf5de0c21",
+      "PublishedSHA256": "1a740f3771e85eb2e35647dda72acd77ff5b9174f14c7011908fabdbf5de0c21",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/R4_lower_levels_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "36edc6753761bd540b0686948e517cf26bc75ccb277f07e7994028508d5cd790",
+      "PublishedSHA256": "ccbf3abccc0ba8914551e555bf4621fa34eaa42f04b8ca7baa42480e76baf160",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/R4_saved_original_audit_prepare_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e26056f465b1ace9260be1e3f1a237f8f70920d14a049e6bc02d2d5131983f50",
+      "PublishedSHA256": "e26056f465b1ace9260be1e3f1a237f8f70920d14a049e6bc02d2d5131983f50",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/R4_saved_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "08c7dadc6d1761b1fbcd7effdeced454f0fe5583537ea094ac5a0712e06abca0",
+      "PublishedSHA256": "08c7dadc6d1761b1fbcd7effdeced454f0fe5583537ea094ac5a0712e06abca0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/exact-q4-v2.py",
+      "Role": "explicit source dependency of high_ward_vertex_encode.py",
+      "OriginalSHA256": "1784199c0bff703c245efde841ee5356c5e02288fa0282cc21a69952cf2a38c0",
+      "PublishedSHA256": "1784199c0bff703c245efde841ee5356c5e02288fa0282cc21a69952cf2a38c0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/finite_field.py",
+      "Role": "explicit source dependency of high_ward_aux_minor.py",
+      "OriginalSHA256": "187a683509cb9987a9ee8a00469fcc9a4f620ffa0e75c1a4a257ea2ab519932b",
+      "PublishedSHA256": "187a683509cb9987a9ee8a00469fcc9a4f620ffa0e75c1a4a257ea2ab519932b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-character-finalize.py",
+      "Role": "explicit source dependency of high_ward_character_driver.py",
+      "OriginalSHA256": "d0cd93b13cdd735a30dfda17b0fa34a5a8f86eee69f99978f1aba82970950e42",
+      "PublishedSHA256": "d0cd93b13cdd735a30dfda17b0fa34a5a8f86eee69f99978f1aba82970950e42",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-character-worker.py",
+      "Role": "explicit source dependency of high_ward_character_driver.py",
+      "OriginalSHA256": "68f38dd20dac5b210e5ab21b8937f4d68b7e295c5b0a0374dd3bc1cf464c2470",
+      "PublishedSHA256": "68f38dd20dac5b210e5ab21b8937f4d68b7e295c5b0a0374dd3bc1cf464c2470",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-seeds.py",
+      "Role": "explicit source dependency of high_ward_character_driver.py",
+      "OriginalSHA256": "95a48a318c14b1a9027fbe300d6846bc440e4779b77e02e7ef5967225c948fb4",
+      "PublishedSHA256": "95a48a318c14b1a9027fbe300d6846bc440e4779b77e02e7ef5967225c948fb4",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_audit_batched.py",
+      "Role": "Python dependency of full_raw_global_x2_original_audit_base_v1.py",
+      "OriginalSHA256": "12bac8daf048148ceaa097f0296e7e97a3bbb67c0cff809548186c2c6aac4f1b",
+      "PublishedSHA256": "12bac8daf048148ceaa097f0296e7e97a3bbb67c0cff809548186c2c6aac4f1b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_audit_snapshot.py",
+      "Role": "Python dependency of full_raw_certified_face_native_worker_v1.py",
+      "OriginalSHA256": "7aa85027eff5e36c1f0536b34ae782d52b25c7cc8c5c32d3ee5ec706333fe0d3",
+      "PublishedSHA256": "7aa85027eff5e36c1f0536b34ae782d52b25c7cc8c5c32d3ee5ec706333fe0d3",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_aggregate_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "703aa9f7775c8ebf3c31f7f35f2754dc374a2ae3ae0e3f1a366a887cbfe454d7",
+      "PublishedSHA256": "703aa9f7775c8ebf3c31f7f35f2754dc374a2ae3ae0e3f1a366a887cbfe454d7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_aggregate_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8491b031ecf85794bbac0da1b543c24b8e6991b4bf7aa4bf17cb862cb328a0ec",
+      "PublishedSHA256": "8491b031ecf85794bbac0da1b543c24b8e6991b4bf7aa4bf17cb862cb328a0ec",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "62f242583f5f15e6e796c055e33649e32cd554be7f36fb00f5359ae5318cdbc7",
+      "PublishedSHA256": "62f242583f5f15e6e796c055e33649e32cd554be7f36fb00f5359ae5318cdbc7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_math_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "37ea9af9279aa985551a6bc866755ae5c4d75e78be1039cc59488496d6d547c8",
+      "PublishedSHA256": "37ea9af9279aa985551a6bc866755ae5c4d75e78be1039cc59488496d6d547c8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "dcfb6fcd190cc5ac38a8c685c612f933be24c7538c3c377f1154376506b8d1a5",
+      "PublishedSHA256": "dcfb6fcd190cc5ac38a8c685c612f933be24c7538c3c377f1154376506b8d1a5",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_audit_worker_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "18359ce8308a5dce9998e6f1271583b9a8538f9f4bc753fe91669c1c4441be4b",
+      "PublishedSHA256": "18359ce8308a5dce9998e6f1271583b9a8538f9f4bc753fe91669c1c4441be4b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_native_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1ff6b759d4d35ac383dee208e85188300aa8ee33bc88b45ed0d69ba98f19c4ae",
+      "PublishedSHA256": "1ff6b759d4d35ac383dee208e85188300aa8ee33bc88b45ed0d69ba98f19c4ae",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_certified_face_native_worker_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "078a07ee23ba85411a62cc6a099ca047b89317fb91c46b359f85e7a18fb69100",
+      "PublishedSHA256": "078a07ee23ba85411a62cc6a099ca047b89317fb91c46b359f85e7a18fb69100",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_dual_repair_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "554550ad1873ff4b279b2eb5ba8b22c2eaf4ed5d14041ec4f9d25d4e435070b1",
+      "PublishedSHA256": "554550ad1873ff4b279b2eb5ba8b22c2eaf4ed5d14041ec4f9d25d4e435070b1",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_export_controller_v1.py",
+      "Role": "Python dependency of full_raw_live_pd_aggregate_v1.py",
+      "OriginalSHA256": "8f8086eee22fdcf12481ad7de2f85b2e1bf1741c4918865153e2196ba4d541aa",
+      "PublishedSHA256": "827e4ba912f113e56a41c6ac86ddd0daf4e405b371e406acb1c89a89286049fc",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_audit_aggregate_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4cac82ef92b66416a37d9e9d9f613971eded8126c6d9eda231bdadb1267b65c7",
+      "PublishedSHA256": "6e6e6ff79e389f5db4db979092121bef0c110a86c980a8499d7a8c387b2c4ede",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0f68d825e9dce34964c7bdbe90a503fbc22c8794efba1cfeb21fcee400796bde",
+      "PublishedSHA256": "0f68d825e9dce34964c7bdbe90a503fbc22c8794efba1cfeb21fcee400796bde",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_controller_v1.py",
+      "Role": "explicit source dependency of test_global_x2_promotion_v1.py",
+      "OriginalSHA256": "e251a9dc227997f77b68921ffeaeab524c6f764ecca748898a67e8b4bd1b88fe",
+      "PublishedSHA256": "e251a9dc227997f77b68921ffeaeab524c6f764ecca748898a67e8b4bd1b88fe",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_fragments_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "67fd32d1fc7041a8d148c67bd631b5cb6ce4ef8bc80a134be4cf1c2c0ccb6b83",
+      "PublishedSHA256": "67fd32d1fc7041a8d148c67bd631b5cb6ce4ef8bc80a134be4cf1c2c0ccb6b83",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_live_checkpoint_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c3044cb5bea91d77c8b9e2a2c1ad3e16bb84ec2657c31d17cb390b1c2428d65b",
+      "PublishedSHA256": "c3044cb5bea91d77c8b9e2a2c1ad3e16bb84ec2657c31d17cb390b1c2428d65b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_live_pd_aggregate_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e5b9de16a919e64a07b0f8c368369685051682bfdb3aa6260001d052e9190d73",
+      "PublishedSHA256": "bc1b3601e4567dc249c900b0b2e6e0cea50ac1317662c5de451199d2b48e5877",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_live_pd_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a36fc27dbd7b2aa28a3a40f62680ceb692f07203a76d694d539965465b7be520",
+      "PublishedSHA256": "a36fc27dbd7b2aa28a3a40f62680ceb692f07203a76d694d539965465b7be520",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_original_audit_base_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a357d86c31a554dfaa74d06243de37887d32abafc1ab744374ab8b1a5a2aba00",
+      "PublishedSHA256": "a357d86c31a554dfaa74d06243de37887d32abafc1ab744374ab8b1a5a2aba00",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ebf191b4aae031eb78bad7bab9c93d129e5e7775c658fc8ca76579ae7b9642f0",
+      "PublishedSHA256": "ebf191b4aae031eb78bad7bab9c93d129e5e7775c658fc8ca76579ae7b9642f0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_pilot_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3a7acb2de64f90869a67a1fbf8c4772708308c5c7755bffb9545a8bfdfbcd9b1",
+      "PublishedSHA256": "c8926ec4f2c600c0c8dbee6facce172e59fda0ab8d32dac0510779ffb1eb7e91",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_primal_mix_aggregate_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5a37a00409ae9e17b68b964f7f3f961246cbccfe0245326e1a9f89ff2e45ca3d",
+      "PublishedSHA256": "57d8883f60ee1a02165220044aa7e55c066fb12c1ac101b2f3c68f7c993a3f79",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_global_x2_primal_mix_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3d5bd3e4ae7e9ac8c3aedb27a6e87eeb3f0b4f407897148235dd8f0eae85704e",
+      "PublishedSHA256": "3d5bd3e4ae7e9ac8c3aedb27a6e87eeb3f0b4f407897148235dd8f0eae85704e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_gram_chart_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8dd7bb9567158db258381240c6dc074b82f6c5dcf9f944ddeb160acb6af03782",
+      "PublishedSHA256": "8dd7bb9567158db258381240c6dc074b82f6c5dcf9f944ddeb160acb6af03782",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_live_checkpoint_decode_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "078ed62c7e6d15404e70f3eb334b7d95e9feba3eab17b9f4208109e18bb5a2ea",
+      "PublishedSHA256": "078ed62c7e6d15404e70f3eb334b7d95e9feba3eab17b9f4208109e18bb5a2ea",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_live_checkpoint_freeze_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d4f677fe05ec2a024bfe029a65b4035a07b4db15997824cf8897802ee256cde2",
+      "PublishedSHA256": "d4f677fe05ec2a024bfe029a65b4035a07b4db15997824cf8897802ee256cde2",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_live_moment_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6e6c46b4d7fcd32998ef7a263ca5959c5fc826f0dd5dfd10dcfc53ea223d1e47",
+      "PublishedSHA256": "6e6c46b4d7fcd32998ef7a263ca5959c5fc826f0dd5dfd10dcfc53ea223d1e47",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_live_pd_aggregate_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9da139321d4566d11d674e1154bf832274175e44500a5a2c47746dd101ded002",
+      "PublishedSHA256": "9da139321d4566d11d674e1154bf832274175e44500a5a2c47746dd101ded002",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_live_pd_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c8d71f26f3c014223c13f2634f33438fc1efc6b7600d6a3e790efbfa81d6ba34",
+      "PublishedSHA256": "c8d71f26f3c014223c13f2634f33438fc1efc6b7600d6a3e790efbfa81d6ba34",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_original_audit_math.py",
+      "Role": "Python dependency of full_raw_certified_face_audit_worker_v1.py",
+      "OriginalSHA256": "d627d1c2f2a28834b8431d1df8aed6adc203c433228f8172556c7188ebd69d77",
+      "PublishedSHA256": "d627d1c2f2a28834b8431d1df8aed6adc203c433228f8172556c7188ebd69d77",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_original_audit_worker_v1.py",
+      "Role": "Python dependency of full_raw_live_pd_aggregate_v1.py",
+      "OriginalSHA256": "968291921d1a49117491ce306118be9ede1121597d9b40456a0d63636600283a",
+      "PublishedSHA256": "968291921d1a49117491ce306118be9ede1121597d9b40456a0d63636600283a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_primal_mix_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b0cdf98c5182cb4c2f35d1adfc76db2bb95f1f5053b195e7fdae20be2b367772",
+      "PublishedSHA256": "b0cdf98c5182cb4c2f35d1adfc76db2bb95f1f5053b195e7fdae20be2b367772",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_balanced_seed_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9607878eabd820049322b993b92a0f62d8cc5a050518ae775ff5bba2bbde9e0e",
+      "PublishedSHA256": "9607878eabd820049322b993b92a0f62d8cc5a050518ae775ff5bba2bbde9e0e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_balanced_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e7e7130822389dae8e70a5078008f3fb7e529c824fb1519da46a1417998f2867",
+      "PublishedSHA256": "af1e37e1315485f1b4ba0f248d9f28908ce8c8de573bb6f800ee2c09577b6ffb",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_gated_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "395a31a43002255c370ecc53f36f184ea79e684ab251ea2f136d4debb15c2ce9",
+      "PublishedSHA256": "09d94ce397395df4a1d1b0bd711c6545c71020d3ad16dbbf7709ce15edf06767",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_gram_constants_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5d5d724f00e88e5537e090a5417643255bfe2434d5926d3ad4abe19d84010c11",
+      "PublishedSHA256": "5d5d724f00e88e5537e090a5417643255bfe2434d5926d3ad4abe19d84010c11",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_gram_seed_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "eb2823c7d645c55967dddf11d1e3a05dcb8a9d592cdf27b38cd83c68574895cc",
+      "PublishedSHA256": "eb2823c7d645c55967dddf11d1e3a05dcb8a9d592cdf27b38cd83c68574895cc",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_gram_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "de528833fa2e0c1dc5a335339dbca295825958fd0680d8c8c21b0e74a21a722b",
+      "PublishedSHA256": "c9f9cc151807769c3c7a973e4af37258170c8e4e2af5025419797630cb65d203",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_original_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e2b38f759bdaded476d541a6b88e78cf4cc272c7af865a8f55ac0be9e34b651b",
+      "PublishedSHA256": "e2b38f759bdaded476d541a6b88e78cf4cc272c7af865a8f55ac0be9e34b651b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7a31704b6b4c8e522dcb1c3d512e9411dcf2d6889ffe1f164453f487b0e2782a",
+      "PublishedSHA256": "7a31704b6b4c8e522dcb1c3d512e9411dcf2d6889ffe1f164453f487b0e2782a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_warm_seed_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "04a9809c99c96cc3f3c45a88ca7537a8e88a3c02b158c921347524a71e5fab72",
+      "PublishedSHA256": "04a9809c99c96cc3f3c45a88ca7537a8e88a3c02b158c921347524a71e5fab72",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_warm_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "131b0cf73bf3221fcdb10e5e31eda7d483b04f26446d5c8f1914a240044968a4",
+      "PublishedSHA256": "bb52275d495e99f06ef4fb3f5f5b85b7df6fdd49cca202c8e91ff17f388558f7",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_r4_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "635ea637a5c4056817d1d152ee7602c21898bf3e787f2182ba17cbbe1c20ee98",
+      "PublishedSHA256": "a29e63e34e4ad7801d0d9161354334acf0c0f95c1c6fc472e3bec601d7b8cd01",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_radius_artifact_server_v1.py",
+      "Role": "explicit source dependency of full_raw_global_x2_controller_v1.py",
+      "OriginalSHA256": "2abbdd03aeb20f1eff5fa46e4498b6385401fa2ac10b2650821d7badb21394b2",
+      "PublishedSHA256": "2abbdd03aeb20f1eff5fa46e4498b6385401fa2ac10b2650821d7badb21394b2",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_radius_family_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "468b8c107059076998392d5b728bd6b08b6ec1e655f870508d5b240e7864048e",
+      "PublishedSHA256": "468b8c107059076998392d5b728bd6b08b6ec1e655f870508d5b240e7864048e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_radius_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "80538d17c9b97d269488b332e113e6f75a9c8d971bbd1b291d071b0e80344cce",
+      "PublishedSHA256": "80538d17c9b97d269488b332e113e6f75a9c8d971bbd1b291d071b0e80344cce",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_radius_pilot_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ddea8ec645f83c888f8071f4a8a0f0a60e7774cf393b4b369f13c740a8b79a2d",
+      "PublishedSHA256": "7e59e5e5be18436837e41fa3f3cc77df476d48296fdc8a4afd428cb2db7ed3ae",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_radius_snapshot_watch_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "30faeccc9011adee509d5b7e461561c29fa51e1b5229702e28e15237709d2831",
+      "PublishedSHA256": "6189ad203fd6a17f7bfb044374236fb7d5859b048b646de1d1c98f1e527d63a8",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_rechart_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a7b738ad530157414fde70cafe7f927b405b683e67b8b03f2d427dd85d3d3ef1",
+      "PublishedSHA256": "a7b738ad530157414fde70cafe7f927b405b683e67b8b03f2d427dd85d3d3ef1",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_rechart_continuation_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b9dd3583d6adec97ce3aaf8898516616eefe1edb081291b92461a44da7d01ee8",
+      "PublishedSHA256": "b9dd3583d6adec97ce3aaf8898516616eefe1edb081291b92461a44da7d01ee8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_rechart_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5aad76460a3154e44aaf9706471eb62062e82bbe8f2f41f6165f9bb1309629d2",
+      "PublishedSHA256": "5aad76460a3154e44aaf9706471eb62062e82bbe8f2f41f6165f9bb1309629d2",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_rechart_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e2ff3b7982fe5c1ba70c94a604d3ed8151b6fd362a0cc3b4555d97009cd7a662",
+      "PublishedSHA256": "e2ff3b7982fe5c1ba70c94a604d3ed8151b6fd362a0cc3b4555d97009cd7a662",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_seven_upper_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "bbaf0756900ce2dfa5d87e944b319298e00d4d15ac440e697cace6557718f300",
+      "PublishedSHA256": "bbaf0756900ce2dfa5d87e944b319298e00d4d15ac440e697cace6557718f300",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_seven_upper_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "69101a632bde77061a9db37b741de26ae83d58a83d643250c4f640285ceee39d",
+      "PublishedSHA256": "f14b355434f40c5360bc09de83aa7e732c0fbaffa7b02a04123dbf4e13ff3dd3",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_snapshot_collect.py",
+      "Role": "Python dependency of full_raw_radius_snapshot_watch_v1.py",
+      "OriginalSHA256": "2859078896ebae2fb0e1b4b6091a2212721029dd0663061238ff51c8ba7b2a11",
+      "PublishedSHA256": "2859078896ebae2fb0e1b4b6091a2212721029dd0663061238ff51c8ba7b2a11",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_upper_transition_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "831b1cc9553ea1afbc42fcbf3ed22e2fbc35d5de2f6f8b4917b2e06f30194483",
+      "PublishedSHA256": "831b1cc9553ea1afbc42fcbf3ed22e2fbc35d5de2f6f8b4917b2e06f30194483",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full_raw_user_pause_freeze_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "443a28344bdc917fe1f7f73d71ef4de0de4646ba6f1016c5851743a36c3a0a26",
+      "PublishedSHA256": "443a28344bdc917fe1f7f73d71ef4de0de4646ba6f1016c5851743a36c3a0a26",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/generate_high_ward.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "63f2e17def471ddb92f59d40f134f945266b5bf0d0b1fd51b0ed70b6c1d1d47e",
+      "PublishedSHA256": "63f2e17def471ddb92f59d40f134f945266b5bf0d0b1fd51b0ed70b6c1d1d47e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_active_pencil.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a298f080f7c2cf4c4d09bc4be857cd709b589a1db7b738b5395fca33aa109e73",
+      "PublishedSHA256": "a298f080f7c2cf4c4d09bc4be857cd709b589a1db7b738b5395fca33aa109e73",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_audit_inplace.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9799dbfb3db2f4d29c25ffa8767c01974ab4a98a4b16eefa93a0467ecd1d46b0",
+      "PublishedSHA256": "7ac377adba6bdf29602e244e21f46f5a7aa4bb819526083cb6e0427ed58bd847",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_adjoint_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5e6054ef5787c5e7df39d6539882fc8e4d0d78561857665b62c6905faf59018e",
+      "PublishedSHA256": "b0c8baf1c4a2d5a6868c0a8e197156c0ac07bf53e321991ec963d608f431d7fa",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_coupling_embed.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f09b15f72b9dc9340d2e00cf8e13bd76d83535619ba18dd008d50827d139ed7b",
+      "PublishedSHA256": "f6fb56a27043450865932eadbcadef1b74d2da158b47a01b5e8a3c6bce01fbe0",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_embedding.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "fe7f512755d3f7d6c1ba598dd391696cea6816ca9585e48b05fff943faae0570",
+      "PublishedSHA256": "fe7f512755d3f7d6c1ba598dd391696cea6816ca9585e48b05fff943faae0570",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_embedding_join.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0248b100cbdb0dfbb8887397dacbe0feaf02aa1169595623171d1f4c39ead466",
+      "PublishedSHA256": "da12e6fd379b5259390c7fb43ade73076a62acdbfc8b62574fee052213b84712",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_minor.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "22d93d8d311f925ce9165b84c940cd876196ed0f81205f49d7c0fe47f6449232",
+      "PublishedSHA256": "22d93d8d311f925ce9165b84c940cd876196ed0f81205f49d7c0fe47f6449232",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_old_slice.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b86978a35e9826e224e2a7f7db49b881cc7ee42e7bf1154c0a7d121aaaf32e74",
+      "PublishedSHA256": "e8fed29c3b4fa4abfd7ac45f58b515079a137960281672ad07ea8c6f9e7efe41",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_realify.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6c536bf53f1618756096e17f66ea62685bc4aab1f14c8d56a7720e04a0992552",
+      "PublishedSHA256": "66501d5301e88acfbaa111479d530f6bfc66218c1f324b4af606fee5436da259",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_slice_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b5d5260d0900b47da2dfd6ab2fe1a5a62bc9fa0b112cb20581e604ef07904960",
+      "PublishedSHA256": "14b003b652e1bbbb1190689d5691724f8bc429c53a1f60018eee49f18ffd1123",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_aux_slice_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "be4483c592b2340857d4930e3ca9ba60ada8f17250c42f716c50b53bbbf7f21f",
+      "PublishedSHA256": "be4483c592b2340857d4930e3ca9ba60ada8f17250c42f716c50b53bbbf7f21f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_auxiliary_projection_state.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d338589d3fe57a88c39de6e9e3202b7f5531b75b165b918b68845c4e9bc35352",
+      "PublishedSHA256": "d338589d3fe57a88c39de6e9e3202b7f5531b75b165b918b68845c4e9bc35352",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2528fb3bf8fd890983440cc652c238eced8858c7886939fc47e1efff3893872e",
+      "PublishedSHA256": "9d50ff4f8eee1e33ae0c816e4fc49b7f112faf749fcdb41c0bdc43579d13061a",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "86026ea1d003eda4101b710fb93f0475656b1698604e20e4ba109358b222c279",
+      "PublishedSHA256": "86026ea1d003eda4101b710fb93f0475656b1698604e20e4ba109358b222c279",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_kernel.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "316f4afd5d4a2ae91861dd4ca743fd63be846a8de29954c5a323a296e1ac2a76",
+      "PublishedSHA256": "316f4afd5d4a2ae91861dd4ca743fd63be846a8de29954c5a323a296e1ac2a76",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_packets.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ef99be00614bb45d6675b49933b52d654cc2a37db45b034bd0877f3abf775576",
+      "PublishedSHA256": "ef99be00614bb45d6675b49933b52d654cc2a37db45b034bd0877f3abf775576",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_rank_resume.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "eba15175dde30faed057a834f16e98c8b4104e7e73d6b1c436c214fbd3d8df1e",
+      "PublishedSHA256": "8cbf80ab219ec58245a9b2dea5fbb8b59443d98fad49f7c7b751ef18b4cef287",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_boundary_regression.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4595f5f0e1afcf8d822b3ae9056a7818d958a36e876651ddd407ab0f8f5b3f1b",
+      "PublishedSHA256": "4595f5f0e1afcf8d822b3ae9056a7818d958a36e876651ddd407ab0f8f5b3f1b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_cached_joint_rank.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "68e153f8313a2337e5799fb1b4813483a59fa9c15053c4b5b3e2a563630dc759",
+      "PublishedSHA256": "5c7760ccf5dff3bb78458eba6bd2309fe205d0aa5fb75f6836288fba7906303b",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_cached_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "251c0fa407afae558b52d26cccba50ffe1d391eb9e645c6e658ce13f97862aee",
+      "PublishedSHA256": "251c0fa407afae558b52d26cccba50ffe1d391eb9e645c6e658ce13f97862aee",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_character_driver.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "932cb3a8c8b4860088f12522a708b84140c7ca71450f9c1714802dfa0418b67a",
+      "PublishedSHA256": "932cb3a8c8b4860088f12522a708b84140c7ca71450f9c1714802dfa0418b67a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_coefficient_oracle.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "64a420ec88dc18a150141e513e9bee68ce938fd82a01b98732464730d75b9c11",
+      "PublishedSHA256": "64a420ec88dc18a150141e513e9bee68ce938fd82a01b98732464730d75b9c11",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_compact_cache.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a7b9ed80f481693fba9e28e4cfc0d21ed2b961ed14d7fbb3c48cf01b40397a7e",
+      "PublishedSHA256": "a7b9ed80f481693fba9e28e4cfc0d21ed2b961ed14d7fbb3c48cf01b40397a7e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_compiled_restriction.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8787a234bdefec99629508a8ca10e643baed34cb7a5f17ccb8c6f63973423c74",
+      "PublishedSHA256": "8787a234bdefec99629508a8ca10e643baed34cb7a5f17ccb8c6f63973423c74",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_completed_joint_rank.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "15c488043ab150b2719cd5639f400aebd4c9a35636cde8a1840d0ff4b5cc3900",
+      "PublishedSHA256": "acfb9686fd1532c6daf69b5a722c26350c0bf62cab5525e725e3421c82c550e3",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_component_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "66d4ed1b31305998316e3bcd7dff33d65867e62ee2ab06fea6a6d3b13424665e",
+      "PublishedSHA256": "89f9b8c4dfe7565eae9547db6af2db59a155c65cdfd09bcafc383f63948249ab",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_compute_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b0f5dab76fa3012d2120734c22c35c098084c1e98deb4a75f1d38eadb93a2aca",
+      "PublishedSHA256": "b0f5dab76fa3012d2120734c22c35c098084c1e98deb4a75f1d38eadb93a2aca",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_crt_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1c9f04e859e0409ed3f4755581525744e0446d79fc2de7f897b94810c02d8340",
+      "PublishedSHA256": "1c9f04e859e0409ed3f4755581525744e0446d79fc2de7f897b94810c02d8340",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_dependency_audit.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "20f95217609803355b49e7b89b7ef3548146da1ba00867cf77d8f3f7bfef052e",
+      "PublishedSHA256": "ae43344dacb1d11473ca05a921af686221c37df7e5f4996144d71ffe979cc368",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_direct_minor_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "885b8689deb025c235a7ad6cdcba951b1334a869f94117e07d4fe6fd4dd7a4e4",
+      "PublishedSHA256": "c9b7039253dc850c97ef51df9d3776714f735822a90c5f3543f3a55cace038f7",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_direction_structure_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "499afd88ca20f54b21c98a79d29babcc07f0c31e4ca23f0b334e0cf4f184da8c",
+      "PublishedSHA256": "499afd88ca20f54b21c98a79d29babcc07f0c31e4ca23f0b334e0cf4f184da8c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_disconnected_rref.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "758171a1b49aea07b18d17ecc8f2912a3716ff2a74446a3a50447309ebcaba23",
+      "PublishedSHA256": "758171a1b49aea07b18d17ecc8f2912a3716ff2a74446a3a50447309ebcaba23",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_distributed_condition.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b46de3c231e4e7cd27442d410f87ba99708c3611ee18d87a2853da002271842d",
+      "PublishedSHA256": "b46de3c231e4e7cd27442d410f87ba99708c3611ee18d87a2853da002271842d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_dual_repair_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "968249e19558aa1b6de818273df169b8309da5bfe209e784fff1200b8e124817",
+      "PublishedSHA256": "968249e19558aa1b6de818273df169b8309da5bfe209e784fff1200b8e124817",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_dual_source_cg.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "38e4a6243345dc7fd46e4ee3a74e1bf976ff0dc8e399d7c1adf3991e8994770e",
+      "PublishedSHA256": "bf04dbc571e647d416998f5bcada475f8fbc0b2c7a9780c0c800f1078d8d5c6f",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_dual_source_cg_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "de221a35c9bfb0aa4880dfb47e4a7c39f439bb1e3b2479e0ea0f8245cf11eea0",
+      "PublishedSHA256": "4692c67f6e9fc84decc160f7dd2ea8f923db652a7a4e5be952c65ed18125bc56",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_exact_direction_psd_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d3119703366ea417574330d21dd1189d3fe2de29191e556d38e57e12e3396eb5",
+      "PublishedSHA256": "d3119703366ea417574330d21dd1189d3fe2de29191e556d38e57e12e3396eb5",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_exact_dixon_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f2f5622880efbedbfecb867581df430ec1562e6bb814fd272135f153480bd672",
+      "PublishedSHA256": "f2f5622880efbedbfecb867581df430ec1562e6bb814fd272135f153480bd672",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_exact_dixon_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "87a2fab483d020092c8905d19be33249e861aae8b437c3e5b4ebaad538dc45b5",
+      "PublishedSHA256": "87a2fab483d020092c8905d19be33249e861aae8b437c3e5b4ebaad538dc45b5",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_exact_rhs_cache.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f770c47911004c16775c4fb558ebccb0f6104dc0fb3cb4ab8c71047b59e15c11",
+      "PublishedSHA256": "f770c47911004c16775c4fb558ebccb0f6104dc0fb3cb4ab8c71047b59e15c11",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_fast_minor_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7248cfe818e99fbb89646357fbafbfa366e15c5177f8680123213c37e5f33d3c",
+      "PublishedSHA256": "bbae3d711367a725225325f6b53b071091643fca8095f6fe469e7815906a18ea",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_fast_minor_join.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "40b3f9961403003fb96ec8dd1ea521b886f077cc4dc7a90cff26f023631a478e",
+      "PublishedSHA256": "a729f15efc54e923079745c66bf5810b905b891f1cc8edb4502bf0381a571216",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_fast_minor_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8d82e235d5ed13657b0e01461e132e6904ed3fb9cc65f1e342c1c7e96acef1cd",
+      "PublishedSHA256": "c1ce709f4525e5e8f3bc4cff9710119a301d5e83cf582471aa4c2b6cf6fb0842",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_frozen_sources.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1ded1cffc683045934ae8a4becc3280a74ebb5e21a796370ef0072a2bcc64b8d",
+      "PublishedSHA256": "1ded1cffc683045934ae8a4becc3280a74ebb5e21a796370ef0072a2bcc64b8d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_full_export_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8193a0f6cdff9378e2fb4fb5890c5ab99c5aa422ece92e97c94557cc7bef52c3",
+      "PublishedSHA256": "8193a0f6cdff9378e2fb4fb5890c5ab99c5aa422ece92e97c94557cc7bef52c3",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_full_modular_joint.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ff6cb20f7ea9809e39c26013e9650638e89541e6dcb7bcdc3d549a08eb3c84a2",
+      "PublishedSHA256": "64b0823d1e26a018904c4348e343bef98e696e36015bfc7f93657694666fb653",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_full_raw_chart_prepare.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0c351d80cc5ef6fed333323055dbea70ed4998ac3cc3b6413a0a420c0d8f96cd",
+      "PublishedSHA256": "8cb0de91ffa25efc90c45aee358c9b41edb75e1ba8de96028209a80a77dd2640",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_full_raw_export.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d2acf7c07b2a9b336aca01cda8d6840d7613fdc5984fb70ddfd58a4f10f3b290",
+      "PublishedSHA256": "6e1e0c96497d128c466bf278d666947f54873afa59241026b0ce43065f06e5a2",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_full_sdp_export.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "bbc3e4197e1faa731bbec5a9e905571c0e9773b2eabafc48cc41cddf427e02fe",
+      "PublishedSHA256": "e9125cb93825f93620ddcb7db925feeef118e6d4faf0c83cfc34b48e6f7359a9",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gauge_slice.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "09b524d1d62b01742a88473d4bcb349414e69b70da4248822dee996df42e5627",
+      "PublishedSHA256": "09b524d1d62b01742a88473d4bcb349414e69b70da4248822dee996df42e5627",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gauged_exact.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "38cecba1df4b8aec509141830457e070e98893ea455eabb6c4cbf0bd37b96c8d",
+      "PublishedSHA256": "38cecba1df4b8aec509141830457e070e98893ea455eabb6c4cbf0bd37b96c8d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gauged_exact_benchmark.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d70ea475801c216f652ee7b656f8db3fff8550af759ded45812974efffc851a4",
+      "PublishedSHA256": "5868a0da8975bb57163afcf1733100ea0bdea5bf79e0266d6cf60d58ba4ddf34",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gauss_ideal_pilot.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0fbf62c4311bbe7274bb62e7cf0e6308f7f4c2ee7a62a689445fdf122589676b",
+      "PublishedSHA256": "88f52307c84699d032cf6e130cbc3f9a1e1aca555e8a6950b2dc2629fd58a1b1",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_general_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "52b31cd96edfdedb17eeee7b4f6c6992a908b177857dce06a66addf5551e1498",
+      "PublishedSHA256": "3235f0b0b812afc43e0e0f7c2cfde20702244fde6f742c7ce3d075ca349892ce",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_general_color_trial.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1adad6fa9cb564f6e70156aab83a391098fac60917f9530e4f8f6788c973dd81",
+      "PublishedSHA256": "1adad6fa9cb564f6e70156aab83a391098fac60917f9530e4f8f6788c973dd81",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_general_gram.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6697a8f2909224cc1ac9709affa8baa64a7d499fd9f19a8aa9de766ba6aa86a0",
+      "PublishedSHA256": "50d1480e6711d37a33aa576c32f304ab049fa149f2d78fd1bc577460461b456a",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_general_gram_trial.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "bfcc5641da6e0c3c0e55fd4d2eb8adb9ac4e40dc82556832c6f35d5f02b6a692",
+      "PublishedSHA256": "0bf62406014e721d13408b7c9631d313c039b5b39f38feb1694b8e02d93d391f",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_generator_input_canary.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f4cb1cb58694c9a1520765e2f293ea2c5e04452d00947bc4fa8c2fe4fb17823b",
+      "PublishedSHA256": "f4cb1cb58694c9a1520765e2f293ea2c5e04452d00947bc4fa8c2fe4fb17823b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_graded_projection_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8ab77e55ee08371ada9bb5324bba098258a36e9b9d24e19f18725eee1b02508a",
+      "PublishedSHA256": "5af3ed78da7c6506bbe2cd4d7e2ee3e07ea4acaf2b911e521459ca5f26dec8c1",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gram_entry_chart_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1c2ea5a96ff4c1f9faf7627a8cb7750ae22634febb287dc3c393b4ac3d7f4ca0",
+      "PublishedSHA256": "1c2ea5a96ff4c1f9faf7627a8cb7750ae22634febb287dc3c393b4ac3d7f4ca0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gram_reuse_pilot.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d11a13e3dc3ca1ba1d851aed75db16fd602fc093799b20b08bdd9dde566ffb82",
+      "PublishedSHA256": "35749efc03315014578d20b6900a8ecc3b9b3920501534e9c6e9955966a8f88f",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_gram_scope.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "eefaa12a758a127c789d78c1e5469da2a1180c46d3d74503670775ec668b8af8",
+      "PublishedSHA256": "eefaa12a758a127c789d78c1e5469da2a1180c46d3d74503670775ec668b8af8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_homogeneous_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3344052740c000d1c87b2841c1563b9c33fd444e2bc2eddd645c4f1b4c80ca90",
+      "PublishedSHA256": "ea6b78dda04ce7e53c8fb3fb510551a4c2ce0b18dbb4bb6bd002bf55115c1826",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_homogeneous_project.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "26d1dc9e60ed5d49db1583ed5cf0aef12a1860dd81f53c720f6fd78fc08cf1ca",
+      "PublishedSHA256": "2980dffd881260d6ab6f88f8053969a3becd832983fe3c4eeedd99c6c7bf68ca",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_homogeneous_source.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b0a8363ed6984b44c4d7abb3def8baf943f15efc7f8e442541fa703252b3ec03",
+      "PublishedSHA256": "b0a8363ed6984b44c4d7abb3def8baf943f15efc7f8e442541fa703252b3ec03",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_incremental_affine.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "da8a1459ef1dd215f3f4b93cdfc48fde8ecad6ef095d5bda9b743d5531276713",
+      "PublishedSHA256": "da8a1459ef1dd215f3f4b93cdfc48fde8ecad6ef095d5bda9b743d5531276713",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_incremental_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "08794885710a716dc161f9ada6460d4db31219b6a58fb01df13180aa2b436b38",
+      "PublishedSHA256": "08794885710a716dc161f9ada6460d4db31219b6a58fb01df13180aa2b436b38",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_integer_q4.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e31a79a2294e2f015fbd307a0901c820a8f8a8e5b78f9e61fb8bf4a2100e1baf",
+      "PublishedSHA256": "e31a79a2294e2f015fbd307a0901c820a8f8a8e5b78f9e61fb8bf4a2100e1baf",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_integer_tail.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b3e46ab312e356d6eaea848c3e267ad57cee9d8150c6f13a9958de69a9dbc4a4",
+      "PublishedSHA256": "b3e46ab312e356d6eaea848c3e267ad57cee9d8150c6f13a9958de69a9dbc4a4",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_join_increment.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "96d34c0bb7ada9ef01d94bd3dc514705f4d9defab7581f25d4bd9deb0d414b02",
+      "PublishedSHA256": "c093ed13f9d2504adbb3ab3c56775de5dc189cbc3cd5ce284549a0fe90a83331",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_joint_component.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "17652cd14ba0584b7fd5f5b41bbe0372f587dc47f8ff1c8703ae206854e70239",
+      "PublishedSHA256": "17652cd14ba0584b7fd5f5b41bbe0372f587dc47f8ff1c8703ae206854e70239",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_joint_nuisance.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6c0cba68289d54c1dfd7fd3975ff6455e1aa780d3555286adfe0fe4c43218584",
+      "PublishedSHA256": "6c0cba68289d54c1dfd7fd3975ff6455e1aa780d3555286adfe0fe4c43218584",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_leading_source_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "adca5e441d5679b933f64284b250199bd13b226d68db1998e79c50230c789080",
+      "PublishedSHA256": "8eb4c12342a4bc5d4822c24704e2693ce83e22ea195f6603c73c9cc06c19855d",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_leading_source_join.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b58e40d38113faf76c17de105173bbb1ea50d6bb379a353c8bdfd5ee0bbed899",
+      "PublishedSHA256": "1177910c4efb0008e4876129696340af98fb7503184171be12094a3486a26fa6",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_leading_source_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6051f952ccd6a46b52d7beb14e10064c8d27bd75b11917c5bda3f60e4f20454f",
+      "PublishedSHA256": "2bc7a8db50d944a4139c1578ca7b1afa7b16ce5d3d4cfcaa5925a5ae839c0b5e",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_local_action_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "05cf20a8ab3f67c727e9d8858c0150a0c0848afb0310b3d361fe7b6fa275acc4",
+      "PublishedSHA256": "05cf20a8ab3f67c727e9d8858c0150a0c0848afb0310b3d361fe7b6fa275acc4",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_lower_contact_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f26d36247dc23d31ccd1c2e50422624c9a43acc9e92c96777bb5d790261b27b4",
+      "PublishedSHA256": "f26d36247dc23d31ccd1c2e50422624c9a43acc9e92c96777bb5d790261b27b4",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_minor_prepare.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6ed8be78fc460a955b9e1a571d522791ee1a1ed85b6773a6f55564aa2112234c",
+      "PublishedSHA256": "6ed8be78fc460a955b9e1a571d522791ee1a1ed85b6773a6f55564aa2112234c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_minor_rank_hole.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "54ebddb95156ec4dfa98f21c6422ed4c3630646818182b4e7c5b77d5e0ee5281",
+      "PublishedSHA256": "6338a6ebd51472c4b348e4927385e04299ca51997c193542cb8d00bbfc08957f",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_minor_scheduler.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2dc92e989904c236ab01141d0cb3862666c07ef86dbcdaca00fb301f3abf854e",
+      "PublishedSHA256": "1ef2b4ca0cf9b465331eac1fd52495ba4e157f30faad46637cc8b0da4a40d9a4",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_boundary_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "46b13e4532ab296f4d7d4b4a707b4c3dfe3768b49ab379ba0bfca2b86fd9335a",
+      "PublishedSHA256": "46b13e4532ab296f4d7d4b4a707b4c3dfe3768b49ab379ba0bfca2b86fd9335a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_joint_scout.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "48ef80a540859667e06f7016f4bd320ae206463f6253ab6add8263d5a6cfac6d",
+      "PublishedSHA256": "3abe62a922b577f9841e514221264d8367041c4ea22a88a3e99b96a885704b09",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_left.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6e4313a4c065a39b362817061eeb84f687abff57cadd29056938986b49b1ec37",
+      "PublishedSHA256": "6e4313a4c065a39b362817061eeb84f687abff57cadd29056938986b49b1ec37",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_left_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "75c9e9c682b9d45028f8d0db1b5ec3728e54930d59db5b1c7279e670934c8c08",
+      "PublishedSHA256": "ca4b0fe371cfc36a9efaf928f53dc86947e815f78571a093b974b97ca8ed940b",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_left_production.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a621d4b85d9e9e226ce8aeff458ea41424eb2c064e7f953ae7748e40c22dffc8",
+      "PublishedSHA256": "15d6a17d79116f7b341fb391e9c0c355b4533419b7bb2155ca1d4d092f3b924b",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_rhs_cache.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "860ee41aab41c4aabc88152e9324eb10033356f1ff02a6ae926380352bd4dc29",
+      "PublishedSHA256": "860ee41aab41c4aabc88152e9324eb10033356f1ff02a6ae926380352bd4dc29",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_modular_source.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c8cd1599d2843540136b91796d491075e8a9e4873398f1a01d08d6ae149f90a8",
+      "PublishedSHA256": "c8cd1599d2843540136b91796d491075e8a9e4873398f1a01d08d6ae149f90a8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_multiplier_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c172728226d791104001b082023e9156c4c7fdf4fc76d5fd64acb937ebcf6a15",
+      "PublishedSHA256": "c172728226d791104001b082023e9156c4c7fdf4fc76d5fd64acb937ebcf6a15",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_native_q2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d10bd625270d1ed1e4567b7ef91454d3bc92df8421c31a835f9ed5bef08981f7",
+      "PublishedSHA256": "d10bd625270d1ed1e4567b7ef91454d3bc92df8421c31a835f9ed5bef08981f7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_native_q4.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "09762758a46fcd0aff9a1fff46c8b9ab505591c834c5867713b939d4b7e376b2",
+      "PublishedSHA256": "09762758a46fcd0aff9a1fff46c8b9ab505591c834c5867713b939d4b7e376b2",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_oracle_canary.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "032f373aec5db4b436399ba6f3ecc122e570e8d8320193ed36498fd42aa22e53",
+      "PublishedSHA256": "032f373aec5db4b436399ba6f3ecc122e570e8d8320193ed36498fd42aa22e53",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2a0ad734186a3b61379cd3f2e0a5278cfae3b6ba9f11b42f3705abdee29147de",
+      "PublishedSHA256": "774901741beb3e66c0d6c4c5b222e1f374a481d01922593e71ec56860addb2b1",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_canary.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d9c7befbd3eb79b17e5569ac6a55fcae023a453092e67bf1079234cc7ae7b468",
+      "PublishedSHA256": "d9c7befbd3eb79b17e5569ac6a55fcae023a453092e67bf1079234cc7ae7b468",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_distributed.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "fe6e7c545b395c4a6ecd02788f69c74d0b50ce088eacbe16695288415a2902a6",
+      "PublishedSHA256": "fe6e7c545b395c4a6ecd02788f69c74d0b50ce088eacbe16695288415a2902a6",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_finalize.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a5c4531ec4f12ec08e3ed6a6732730168faa298aca44362160b4837e42a55614",
+      "PublishedSHA256": "a5c4531ec4f12ec08e3ed6a6732730168faa298aca44362160b4837e42a55614",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_helpers.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ce46a87f36be01896d8417c6fe702b012859f8997bb413da78cfc14c95eaeafa",
+      "PublishedSHA256": "dbf7da7bdb3fa314840867d7d27a833d163170c128426fa7bfc7c71eef0c993e",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_p4_parallel.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a7ec9045fd532690e72599bcc33dfcf9e40ab88a4cbc3e44e6647492cc19bb1a",
+      "PublishedSHA256": "a7ec9045fd532690e72599bcc33dfcf9e40ab88a4cbc3e44e6647492cc19bb1a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_parallel_boundary_rank.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b5f3f6fc8b0f2d865f4c038f376b576dd1db9b8aa7913cd1d192a6bf308366ee",
+      "PublishedSHA256": "a487fb7a42a0fdb9f23245b935d48ea137394a4d4178e10ff44d12c76f8b39f8",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_parallel_finish.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2625416b11d40e1b60270847a2e5e176e70ce2e82c721a9e0dea3fb5af95ad9d",
+      "PublishedSHA256": "3f76f84cf675248d7f586fcd0d84a4b56823a8814f26146765df648f911ef554",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_parallel_tail.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1ae27d3ec638f17eac6eb0ab07a7448954c164a6a35e210fa1b6b614f9537192",
+      "PublishedSHA256": "1ae27d3ec638f17eac6eb0ab07a7448954c164a6a35e210fa1b6b614f9537192",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_export_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ef4208f87d97824c8152582775a56383e06c2e0de7d4ce35c11c2adba6b211d8",
+      "PublishedSHA256": "ef4208f87d97824c8152582775a56383e06c2e0de7d4ce35c11c2adba6b211d8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_full_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "017f21e7dbee248dd00e0b89ed1426454fc59c3a8ee291fc8725e321c06abe72",
+      "PublishedSHA256": "017f21e7dbee248dd00e0b89ed1426454fc59c3a8ee291fc8725e321c06abe72",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_full_export.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f156427de4b7f377fcbfde1c333de0f558f92a29937f49d1ccd8849495fc4136",
+      "PublishedSHA256": "fef98ef12337b1c9bad012524d01e69f316f2bfdaad199669af208419f3a1751",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_full_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3369ae6141a5a7090b548b2ec11cdee7af0ae72ac7e724e8e9b122e77eb62682",
+      "PublishedSHA256": "3369ae6141a5a7090b548b2ec11cdee7af0ae72ac7e724e8e9b122e77eb62682",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_pencil.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "69476d03504eb60bac0fddb8640fdfc40df8ae1e114127e3e5e89e08c3377b45",
+      "PublishedSHA256": "69476d03504eb60bac0fddb8640fdfc40df8ae1e114127e3e5e89e08c3377b45",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_sdp_export.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4d3977b1c60d896147c94c44db97f0790f6f8b5365f40668ce4d1b51444b78d5",
+      "PublishedSHA256": "48d90c29fc86393cf6d6c4857e88fce6617912110d7c9f11ad8e84bf282b62d9",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_partial_sdp_prepare.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d57814babd244c98b49c45308685e7639b259ae5b5a5a8c880676de3d4ec869b",
+      "PublishedSHA256": "71f69db4cd851a99ea4b0158e387155b1049b3218a1dabf3c5619918dd268de2",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_phase_profile.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "929556f178562ed2e76318cedd40a858f6573cd9b2b46cc336e42b7bc598489d",
+      "PublishedSHA256": "d316c59e1114844f58fd0a97136a0c96b989f63373e7996f7b7a8a522e2f5fd2",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_precondition.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f4876c61eeb5695b48717b2c9be5d4ab05520616c984f9a6e2a0f73ccb4f5e6e",
+      "PublishedSHA256": "f4876c61eeb5695b48717b2c9be5d4ab05520616c984f9a6e2a0f73ccb4f5e6e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_principal_pullback.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "090cc7db5a92c93eb2198fdbf6a4d96592f90654d79e624fc4e1063a2379023b",
+      "PublishedSHA256": "090cc7db5a92c93eb2198fdbf6a4d96592f90654d79e624fc4e1063a2379023b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_probe_cost.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7ba3ac88a105431e4152a02d36ad8d5c338142c3f0b3eadf71c9b5a10f9d1549",
+      "PublishedSHA256": "7ba3ac88a105431e4152a02d36ad8d5c338142c3f0b3eadf71c9b5a10f9d1549",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_probe_lookup.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "477b4ca98aef9a82157aec90d4c99bc152140769c55c10d40c5db0a9d208db10",
+      "PublishedSHA256": "477b4ca98aef9a82157aec90d4c99bc152140769c55c10d40c5db0a9d208db10",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_probe_lookup_benchmark.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0549cd54912806cb0fa2b0cbfe6ea19ab4fb88f8d291395e0a133549d6221d1e",
+      "PublishedSHA256": "da50f03da3e966b8750fdcd9f7bfa0398de16fc55dcaf56a6571f73e2b6aa2b6",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_probe_lookup_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "966cacc377fbb1fdfe243c35031bb37642265a12abb426d79650a40d1234ed29",
+      "PublishedSHA256": "966cacc377fbb1fdfe243c35031bb37642265a12abb426d79650a40d1234ed29",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_project_p4.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "62c06faf92636ecb9338c41de0aa9fcee6fc879159e0d83329a7f0d7ce3224db",
+      "PublishedSHA256": "ea9087d94918ab96c1430f5bbf03f9caad9eaf3dc4f0bb68b2daa14ac39a2d1d",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_q2_gauged_solve.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "fbd99d687c62595c6d5b7c1640c33e6b4f52743bf61d9bcf9b18d64ac08d4c5b",
+      "PublishedSHA256": "fbd99d687c62595c6d5b7c1640c33e6b4f52743bf61d9bcf9b18d64ac08d4c5b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_q2_probe.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ecc75abc29a3bf44b199d0cac7e0643d508e2836f85712ea9ef8ebf5f4b143c8",
+      "PublishedSHA256": "ecc75abc29a3bf44b199d0cac7e0643d508e2836f85712ea9ef8ebf5f4b143c8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_q2_rref.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a03d26ad183c86add6e99d376968679fa7882266d3e0c45238b14cb5ace516d7",
+      "PublishedSHA256": "a03d26ad183c86add6e99d376968679fa7882266d3e0c45238b14cb5ace516d7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_q4_linear.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "791d0207ce9b93c37f2f6abd83fc3ca2698f06ff8c6e34a56ecd5457d9841af5",
+      "PublishedSHA256": "791d0207ce9b93c37f2f6abd83fc3ca2698f06ff8c6e34a56ecd5457d9841af5",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_rank_prefilter_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0a583230e3b4f649cc5e662e15c27b3c5a429691af3b010b3acfe2d79b64f02a",
+      "PublishedSHA256": "9e9402dc13b926612a4a55c7713dc5b40d5ca3476e1bbb387497532bc170a49e",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_raw_joint_prepare.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2887c8b917f0b2ef9f62517b57689c780ab7ec58381509232af9a7649c44decf",
+      "PublishedSHA256": "00d8225ca38a93dac8d3054067d51948d26262205ba374fa709674c0f66576db",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_raw_pencil.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "749e17b8c3acb60e8e0305fd13383ab1ada05ea27e2d00e4c7b041dd4eea7aeb",
+      "PublishedSHA256": "749e17b8c3acb60e8e0305fd13383ab1ada05ea27e2d00e4c7b041dd4eea7aeb",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_raw_row_selection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ad7b757b354a9fb726c259187dcd95d784ae80e0d3f16116951e5d133234cd04",
+      "PublishedSHA256": "ad7b757b354a9fb726c259187dcd95d784ae80e0d3f16116951e5d133234cd04",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_restrict_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4bd86a68a21bfe37492e7a748ab1e53dd5635f735aef37ddd96f0798ceda9910",
+      "PublishedSHA256": "a73fc21a6e6c3adcff02c951143040d3c37318b9d0b3c9f4cb542a01d420d68f",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_reverse_functional.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6a7b5ef70665a5d8c0ea707328438a9b4206fefe953069d04f738169fef90072",
+      "PublishedSHA256": "6a7b5ef70665a5d8c0ea707328438a9b4206fefe953069d04f738169fef90072",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_reverse_index.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9a777af30db500f031339c93e4aeb53b97b5bc4ffc8c8d8b9eb0aa46ca676577",
+      "PublishedSHA256": "9a777af30db500f031339c93e4aeb53b97b5bc4ffc8c8d8b9eb0aa46ca676577",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_rhs_arithmetic_benchmark.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "00b18532767aa3a3b64bbdc69d6ed1faa0bdf023818ec6e0364e01c2a5a4fa6d",
+      "PublishedSHA256": "18df6bf48a5cc6cbe19066bce8376352a31ada1b91e74f495d593cfb22bfc4ea",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_rhs_recovery.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2480938b5d157565a0b74e7d3183f8cfbf44eb30d052b2d94ff897c48d3dc8ec",
+      "PublishedSHA256": "5d700c2b170ec6afc86ab41988539edb6350b026e6ecc7f4517c57fb1bdfe67a",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_row_action.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "23dae1e430cb8f43b563f196df8f6d8465cbc51f47db2fdf02546d50e2377dad",
+      "PublishedSHA256": "23dae1e430cb8f43b563f196df8f6d8465cbc51f47db2fdf02546d50e2377dad",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_scalar_boundary_coefficients.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3e2ee4ea1101644bf277a9d20898880ddd73a0fb6a2b882b64e870b53bba9eee",
+      "PublishedSHA256": "3e2ee4ea1101644bf277a9d20898880ddd73a0fb6a2b882b64e870b53bba9eee",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_scalar_boundary_project.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7a1d9268db2278c861f372942ac1f408b3dbaeb0f5ab41859c3fd2415a786d14",
+      "PublishedSHA256": "47cb8f4739f7e9d3ac3e2a1c1b0a093a1720c26ce60904f0c4c4775a3ca62fff",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_scalar_gram_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "635da8dcd176903fc3f57fc8b738fe7b6094381d129f355633b063fa1be7c09a",
+      "PublishedSHA256": "42b3b92d585b17e32d533f36c0450ecff5e029fa920cf091d0c13072d6dd93aa",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_screened_boundary_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7c181fd3d8484d9101ce7da93491f588ae77dd716101caddeb29d781fc5fc243",
+      "PublishedSHA256": "7c181fd3d8484d9101ce7da93491f588ae77dd716101caddeb29d781fc5fc243",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_screened_native_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "49118bfcacd1256fbe6a8671e55f0e0181d9e712b41baec5ab60fa7451236d42",
+      "PublishedSHA256": "49118bfcacd1256fbe6a8671e55f0e0181d9e712b41baec5ab60fa7451236d42",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_screened_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ba1960fe63643442c32c0bd954175629ba355e007d7a9a6b4c61ad604d91fe54",
+      "PublishedSHA256": "ba1960fe63643442c32c0bd954175629ba355e007d7a9a6b4c61ad604d91fe54",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_selected_row_benchmark.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1f1872ef9b073d059fa8afb03663c4e7a3632ffcf73be490cf5f553ba1bffacc",
+      "PublishedSHA256": "bf2cb832a48ac0e0d754bc7f26d186534741826cf962b00b952daeb866d6007a",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_selected_rows.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "762bc903902769259a60313610aefb60f4553b2e579d3df1a9064a403937995b",
+      "PublishedSHA256": "762bc903902769259a60313610aefb60f4553b2e579d3df1a9064a403937995b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_shared_restriction.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e4f03272b9eab69c4975548a89dd67260d10210c575b355b6f52c6c3caca66c6",
+      "PublishedSHA256": "e4f03272b9eab69c4975548a89dd67260d10210c575b355b6f52c6c3caca66c6",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_short_star_index.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "41c7f0650e8a1e1d2a6447ced9bf7f913245b01e4b43792008c8242f311aa38f",
+      "PublishedSHA256": "41c7f0650e8a1e1d2a6447ced9bf7f913245b01e4b43792008c8242f311aa38f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_single_prime.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "79f4456828de99421e9938cadc7f770aa3f17fd03d0c5e3701767dd6a77fdcff",
+      "PublishedSHA256": "79f4456828de99421e9938cadc7f770aa3f17fd03d0c5e3701767dd6a77fdcff",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_single_prime_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ea0d0712e9cb091ad8247ae334c8c2be6414faf68bb17169e7a6da5c46462004",
+      "PublishedSHA256": "ea0d0712e9cb091ad8247ae334c8c2be6414faf68bb17169e7a6da5c46462004",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_single_prime_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "df9f73a3f63555758764b4a01051111080b232b0d25cf0caf5faa545f13ada63",
+      "PublishedSHA256": "fe52cbc69fe29bc26e2bfcd3e4b1c6c5c8aed9f8d31b27720d5bb783eb563add",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_singlet_boundary_coefficients.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c878d51640fed37be1ddb3fec8ba9ae7d927daea0d5675caafbec092659d9c73",
+      "PublishedSHA256": "c878d51640fed37be1ddb3fec8ba9ae7d927daea0d5675caafbec092659d9c73",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_singlet_boundary_project.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9acd5ca86de06a1cc3f23388bcf30bdc8d864fe93fce408a879eb05b8b9d19a1",
+      "PublishedSHA256": "9239c5e6e654988369c46ad423802b3fda77458dbddcecc983a666bde325a53b",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_source_canary.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6ae0153501e1156932108dc79f4fe09abf4b5e7ca690b33a99efea6157061ef7",
+      "PublishedSHA256": "3b36f55a82a9e06cf3ab75f1fa1aa63db88d38ec3c0c57bed4ecd151662170ad",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_source_oracle.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ee0fb853c7e3c7f7f41db4b89c1471fe41d442e1c39c31df77c89d774f996b9c",
+      "PublishedSHA256": "ee0fb853c7e3c7f7f41db4b89c1471fe41d442e1c39c31df77c89d774f996b9c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_source_pruning.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ff9ce14969dbaad6e17b45385e9e25857fdfadc4f120830b65ca01eca39fb2dc",
+      "PublishedSHA256": "ff9ce14969dbaad6e17b45385e9e25857fdfadc4f120830b65ca01eca39fb2dc",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_sparse_chart.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "dc24f99a56dadc8e410e92dfd9f606c6086a14ec5dd090029d4e5e2af26b16d9",
+      "PublishedSHA256": "dc24f99a56dadc8e410e92dfd9f606c6086a14ec5dd090029d4e5e2af26b16d9",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_sparse_joint.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6b4a1a935f3ae3f96e53354e5cbc9b893ca2ca5b347665761e09d2c26522eb5f",
+      "PublishedSHA256": "6b4a1a935f3ae3f96e53354e5cbc9b893ca2ca5b347665761e09d2c26522eb5f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_streamed_rows.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "027c3d8f0a56f33dc994ebad03edfdc6bf5a226dcd804dd9c4674fbe0ce1cb64",
+      "PublishedSHA256": "027c3d8f0a56f33dc994ebad03edfdc6bf5a226dcd804dd9c4674fbe0ce1cb64",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_tail_recovery.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "7feeb542f1bd217f4e452a392ee65c1a0f3cf0a658676fd100863adee700e9bc",
+      "PublishedSHA256": "ae016f802180e1f3dcc606239ffe54807cde10c359f09367aa432639f951d4dc",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_timing_ledger.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "84a1fc51ca517fe58f14b3fa930a7d55d9d65b7b50848513a8ff913df5d36f38",
+      "PublishedSHA256": "84a1fc51ca517fe58f14b3fa930a7d55d9d65b7b50848513a8ff913df5d36f38",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_trace_direction_numeric_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "526e8ce92a98499a863132bf0898fa0f36aea65f73f2c7d70bbedd19188ee016",
+      "PublishedSHA256": "526e8ce92a98499a863132bf0898fa0f36aea65f73f2c7d70bbedd19188ee016",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_typed_symbols.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ca289b201123a96e603d01e0cc1de0389f4583e0f57457b3ffdacae57cc5c19e",
+      "PublishedSHA256": "ca289b201123a96e603d01e0cc1de0389f4583e0f57457b3ffdacae57cc5c19e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_typed_symbols_benchmark.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4324645098fc87c26a71b665aa3d8fdd5658630f37e169a2cba2631e5bb5d3b8",
+      "PublishedSHA256": "e752b50ba6444b79d911bb1b4c7f4cbcff2e43dc64491dfa5ce2f868094affa9",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_verified_raw_selection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "24a14c24553c0b8af6fec2e2a4562c4295329d8a7a283b502e3a509682cd363b",
+      "PublishedSHA256": "24a14c24553c0b8af6fec2e2a4562c4295329d8a7a283b502e3a509682cd363b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_vertex_bootstrap.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "db616c6e6964a034272c51a34a13c4e5525b0a1bc025c0af566f9aa567a1c3ae",
+      "PublishedSHA256": "db616c6e6964a034272c51a34a13c4e5525b0a1bc025c0af566f9aa567a1c3ae",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_vertex_encode.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "42c76d4246d64cd4bec077a4d542fc077be489f56c0eadd70be448a7e091ae8b",
+      "PublishedSHA256": "7ee75c8b824b28c4736c0b1c74b2ba44a858f50c5ec64db0f8cafd317c8b93d1",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_vertex_overlay.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d806f48687390093971eca2d266343b0bdec6135fa339cc8a7212917b93c5422",
+      "PublishedSHA256": "d806f48687390093971eca2d266343b0bdec6135fa339cc8a7212917b93c5422",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_vertex_profile.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "37eaf010d056a0e30dcecc03f128641eb535c545baec35590cbabbbe0191cb03",
+      "PublishedSHA256": "37eaf010d056a0e30dcecc03f128641eb535c545baec35590cbabbbe0191cb03",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_virtual_overlay.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "698d94140eb5d931ab101c5e183add05a0c6588b6789caa7cf9354e3ef211f7f",
+      "PublishedSHA256": "698d94140eb5d931ab101c5e183add05a0c6588b6789caa7cf9354e3ef211f7f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_weak_domain.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "beb67e0a10a41055506befaa52dea70faf19a41aaffed0d11a055355db07bffb",
+      "PublishedSHA256": "beb67e0a10a41055506befaa52dea70faf19a41aaffed0d11a055355db07bffb",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_weight_bucket_gate.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3eda15cb9e90f0bd7aa4f3f248afc926bf0dc099b243e8cad89ffb69e738743b",
+      "PublishedSHA256": "7e29e9625461120b05ae462374405768f52a8fa0b828f1b3d6ec1d4db3f07c0e",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/high_ward_zero_scalar.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "89952d07532f8d99130bfe3414d062aafcb8437b4376f70990b4c8ff94352ddf",
+      "PublishedSHA256": "89952d07532f8d99130bfe3414d062aafcb8437b4376f70990b4c8ff94352ddf",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/kmm7_checkpoint_integrity_v1.py",
+      "Role": "Python dependency of full_raw_global_x2_live_checkpoint_worker_v1.py",
+      "OriginalSHA256": "72edb397942e760fef745df991ed131023efe0ab162a429a764433c26491725c",
+      "PublishedSHA256": "72edb397942e760fef745df991ed131023efe0ab162a429a764433c26491725c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_affine_gram_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9448fdfdd6ed94206923a13e0ef4102e4d458b91051476234aef47fbcf8559ff",
+      "PublishedSHA256": "9448fdfdd6ed94206923a13e0ef4102e4d458b91051476234aef47fbcf8559ff",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_equation_select_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2391b865f73b53333b867d2d573e46321b866014a320662917a81274d04e73b0",
+      "PublishedSHA256": "2391b865f73b53333b867d2d573e46321b866014a320662917a81274d04e73b0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_exact_elimination_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a07d0189a819d9f0c783c4a352d19a0518c330ae822a533ff4aa315898d1ae25",
+      "PublishedSHA256": "a07d0189a819d9f0c783c4a352d19a0518c330ae822a533ff4aa315898d1ae25",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_native_export_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "049c34504d15c1526544ffe7ed51c1a5818517cc0036f707b382705475d190da",
+      "PublishedSHA256": "049c34504d15c1526544ffe7ed51c1a5818517cc0036f707b382705475d190da",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_native_solve_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a96eac2044337c833df1ff8a6504acb6195055123a714ae03ecb4d2cc394de07",
+      "PublishedSHA256": "a96eac2044337c833df1ff8a6504acb6195055123a714ae03ecb4d2cc394de07",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_native_solve_worker_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a40b0e286ffe9d0b11b463d89fa4e8a02ad5468f4ce977a35a336264108fc2ec",
+      "PublishedSHA256": "a40b0e286ffe9d0b11b463d89fa4e8a02ad5468f4ce977a35a336264108fc2ec",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_raw_gram_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "e4d3a59068185d482d89d16893218392c3fc65150dab8da2c8521bdca5e4c140",
+      "PublishedSHA256": "407412368289f7291c8b25b06a59df43269e1af93769ef9034783bb6992111e8",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_complete_raw_gram_worker_v2.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "c4ffb2c06b467cae06e66038ad2d1f9849855a4c3a304fbed0e197306d150db9",
+      "PublishedSHA256": "e3e3fdd3ecc46450ed76d0fe56b74d6db4dbe03986d7cb337af82c7b9a655cfd",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/lower_original_audit_worker_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "24ecbec9403bb19a7fe293a041d0814f6514f444a79636662a4573c1f10cea49",
+      "PublishedSHA256": "780a2cd1888609bc72a41e3b4c74cb5aec17ce3dbbd371e7265405cb338a7f38",
+      "Adaptations": [
+        "workspace path configurable by BFSS_SU3_WORKSPACE"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/materialize-radical-gauge-v2.py",
+      "Role": "explicit source dependency of high_ward_vertex_encode.py",
+      "OriginalSHA256": "51b40f25322c8d7294f387eee3b6cc0446d1b1e53184ad38ec99a08e750cab5e",
+      "PublishedSHA256": "51b40f25322c8d7294f387eee3b6cc0446d1b1e53184ad38ec99a08e750cab5e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/moment-character-core.py",
+      "Role": "explicit source dependency of test_ward_closure.py",
+      "OriginalSHA256": "5a5ac3dbb23dc2ead96f21412b4a9202e4b205d5185af3f7b1f6e598a7727fb7",
+      "PublishedSHA256": "5a5ac3dbb23dc2ead96f21412b4a9202e4b205d5185af3f7b1f6e598a7727fb7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/prepare_high_ward.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "97f84a9c392ce3569a018f00a5f8cbee8666dff1d6345c5af7b2ba8737576e2a",
+      "PublishedSHA256": "97f84a9c392ce3569a018f00a5f8cbee8666dff1d6345c5af7b2ba8737576e2a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/retained_six_checkpoint_worker_v1.py",
+      "Role": "Python dependency of test_retained_six_checkpoint_geometry_v1.py",
+      "OriginalSHA256": "fd2c7e6f47210fe0cf7d8785d93bdc26d52bda546d9874d7ea69cd5a3023a30d",
+      "PublishedSHA256": "fd2c7e6f47210fe0cf7d8785d93bdc26d52bda546d9874d7ea69cd5a3023a30d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_K_gap_handoff_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "9887bf8b9506ee5d085f0331a75f450e3ffebb1bd98315e7ded91f2a5c69792f",
+      "PublishedSHA256": "9887bf8b9506ee5d085f0331a75f450e3ffebb1bd98315e7ded91f2a5c69792f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_K_original_capture_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "957e800fd669ee12e55f34e09d8fd7ff26ba4f6f669bf7be7e53ef8975633ad3",
+      "PublishedSHA256": "59bb5bfa17834aca676d13a39d6163eb2775a123590bb3c5e8acfd541a8ec097",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_auxiliary_embedding.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a6b3f39722c489ca02ee46405b28378a5d2fe299638e721ea9cd0a662a04132f",
+      "PublishedSHA256": "a6b3f39722c489ca02ee46405b28378a5d2fe299638e721ea9cd0a662a04132f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_auxiliary_realification.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "97eb11c63468e32d162eaa387b3bf3e29158fb880560d4c1dec73381ae5bce36",
+      "PublishedSHA256": "97eb11c63468e32d162eaa387b3bf3e29158fb880560d4c1dec73381ae5bce36",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_boundary_kernel.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "29a4001a609b54916c590dee45eca1a15fffe13fba84117a541da730547229b0",
+      "PublishedSHA256": "29a4001a609b54916c590dee45eca1a15fffe13fba84117a541da730547229b0",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_compact_cache.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d9f467bd1d8aafbd88e165f6f49f86bae322acaaaaef23d8641ce2928eb5ebe8",
+      "PublishedSHA256": "d9f467bd1d8aafbd88e165f6f49f86bae322acaaaaef23d8641ce2928eb5ebe8",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_compiled_restriction.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "17f228dddef02c11f64af5cdd858c39a89651645bf12ec9a2364f1f9232248a9",
+      "PublishedSHA256": "17f228dddef02c11f64af5cdd858c39a89651645bf12ec9a2364f1f9232248a9",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_disconnected_rref.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "448b893204af6ffa7e831214251e8a0d9b8368f3ea70b573e391bba1abe1ee19",
+      "PublishedSHA256": "448b893204af6ffa7e831214251e8a0d9b8368f3ea70b573e391bba1abe1ee19",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_exact_dixon_batch.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1de2da48a17901007ecabfcb0100b090cb235bf72312277a10ea1cefd4846744",
+      "PublishedSHA256": "1de2da48a17901007ecabfcb0100b090cb235bf72312277a10ea1cefd4846744",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_exact_rhs_cache.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "3f1c739e823fca7b91f5e1793936da70dfebe535c6b41f2455a372266a1926a3",
+      "PublishedSHA256": "3f1c739e823fca7b91f5e1793936da70dfebe535c6b41f2455a372266a1926a3",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_fixed_upper_certificate_sign_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a263fc3a04cb931c5f3df2ae21ab631609174cf2f829c097d419c58c60b8ffaf",
+      "PublishedSHA256": "a263fc3a04cb931c5f3df2ae21ab631609174cf2f829c097d419c58c60b8ffaf",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_gauge_slice.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f1b95126504870694145d4c8851604723f4fc9e4e0419b9935f769c79ea87e59",
+      "PublishedSHA256": "f1b95126504870694145d4c8851604723f4fc9e4e0419b9935f769c79ea87e59",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_gauged_exact.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f128fd1aace06bc48063eb9bd776eadc2d5e5626e7f21b752f5e0b97ef91fae6",
+      "PublishedSHA256": "f128fd1aace06bc48063eb9bd776eadc2d5e5626e7f21b752f5e0b97ef91fae6",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_general_gram_partition.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "46117ae03a06820c6cd47bb434ecee36319559862e2795e6ecd68181dc6f3308",
+      "PublishedSHA256": "46117ae03a06820c6cd47bb434ecee36319559862e2795e6ecd68181dc6f3308",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_global_live_checkpoint_layout_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "36f0c2b679518b34ce00ead06a63adcdaa9ab31556afec8acd530ef34a8dfcde",
+      "PublishedSHA256": "36f0c2b679518b34ce00ead06a63adcdaa9ab31556afec8acd530ef34a8dfcde",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_global_x2_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "998bf18947e15bb9814f6c0277e0468bb7513cf853553ca3a9a99655803b12f9",
+      "PublishedSHA256": "083dddba7a62094693206956091a2d55aee731862e91857ff505ce4f5066a6f3",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_global_x2_audit_worker_wiring_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "8c212b09653bead8d9d23f9b22c65d008e4c7e41219810e1990d8983aa0ee33f",
+      "PublishedSHA256": "e1dc185df6ac7a01548388b95050e2ff6ba8206489d6793c3e715ae3c65b29ab",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_global_x2_promotion_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "122a6c2c807f52fd5ea70d275265b6cc9edf630f614e7b2366e14154ef0f321e",
+      "PublishedSHA256": "c694e4335eefb7850ad47eb2e9f703dd8a6a316d8ed651f07ea15030d99d2e99",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_graded_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2114eba1d4cb97f6552e647aebf223df1b5843dd42910ed1136aa0ac86793d88",
+      "PublishedSHA256": "2114eba1d4cb97f6552e647aebf223df1b5843dd42910ed1136aa0ac86793d88",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_gram_entry_chart_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4e041addb4d24060be68dca08b3cc60677b19a1bc6e100ab9852933840a8bee7",
+      "PublishedSHA256": "4e041addb4d24060be68dca08b3cc60677b19a1bc6e100ab9852933840a8bee7",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_gram_scope.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "f2edda292f33655edd7cf2cd068ff3ac0050e9cba924b5ada211a91c80fec438",
+      "PublishedSHA256": "f2edda292f33655edd7cf2cd068ff3ac0050e9cba924b5ada211a91c80fec438",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_homogeneous_source.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5fb83ebe546a69b6540a9b024bb00e3d07555babef422b96f83681ca282ab1c9",
+      "PublishedSHA256": "5fb83ebe546a69b6540a9b024bb00e3d07555babef422b96f83681ca282ab1c9",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_incremental_affine.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "37023dcaacaa0682655b197ff0e7dfd12ca55393a6a3ec854251c8acbc3d9e6a",
+      "PublishedSHA256": "37023dcaacaa0682655b197ff0e7dfd12ca55393a6a3ec854251c8acbc3d9e6a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_incremental_plan.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "83ab147721b1e36d826f972d976da17a6faa8b4380c6331598da51fe2ae892ba",
+      "PublishedSHA256": "83ab147721b1e36d826f972d976da17a6faa8b4380c6331598da51fe2ae892ba",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_incremental_ward_reuse.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2b420d3626fd30b89a2e0e25cccfb9a0346cf968ca0983a1dd18dc812a882c56",
+      "PublishedSHA256": "2b420d3626fd30b89a2e0e25cccfb9a0346cf968ca0983a1dd18dc812a882c56",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_integer_q4.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6f429e5771740066850588ef533d614c67dce2d1a0410864fe4ebc80957a2b0a",
+      "PublishedSHA256": "6f429e5771740066850588ef533d614c67dce2d1a0410864fe4ebc80957a2b0a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_integer_tail.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ccb8ad98c1890871bc000d0d77c735e22f2a707d2c3b0172e865228c5e54a306",
+      "PublishedSHA256": "ccb8ad98c1890871bc000d0d77c735e22f2a707d2c3b0172e865228c5e54a306",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_joint_nuisance.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "d7921f7778f4b172f952fb76c4a97abbd2223fec6beb277b90eb35d5d0c3099a",
+      "PublishedSHA256": "d7921f7778f4b172f952fb76c4a97abbd2223fec6beb277b90eb35d5d0c3099a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_leading_source_reuse.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "af0fef772955ff16b273b9222c40ceec7c027e3ebb12fb79c044a0102d72128f",
+      "PublishedSHA256": "af0fef772955ff16b273b9222c40ceec7c027e3ebb12fb79c044a0102d72128f",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_live_checkpoint_decode_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1339e2c9767afdb7fc0a555a3f0dd42bbc918e766fc75b232e0f320602c43962",
+      "PublishedSHA256": "1339e2c9767afdb7fc0a555a3f0dd42bbc918e766fc75b232e0f320602c43962",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_local_action_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "cdd5a4e891def94ce7321121286fa4b9bfc303c7c206e5cce90ee2201b838125",
+      "PublishedSHA256": "cdd5a4e891def94ce7321121286fa4b9bfc303c7c206e5cce90ee2201b838125",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_modular_left_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a2a4decfd78d7b4a4bf36ef3640032f1210d5c355aae5469d7c73bb11207c0fc",
+      "PublishedSHA256": "a2a4decfd78d7b4a4bf36ef3640032f1210d5c355aae5469d7c73bb11207c0fc",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_parallel_finish.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ce6a98c49b375d2482a9014680e0c8751579277ec8323bb0b3e16050d0c3a65b",
+      "PublishedSHA256": "ce6a98c49b375d2482a9014680e0c8751579277ec8323bb0b3e16050d0c3a65b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_parallel_tail.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1258917f258fffba3547d73b8e14137c822ac5efee72a8626ceba216982de4ec",
+      "PublishedSHA256": "1258917f258fffba3547d73b8e14137c822ac5efee72a8626ceba216982de4ec",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_partial_full_export.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "42819029449ffbbe9a70f42fd83bc0253dcfcbeb95924d58abcaf43ab81e0c72",
+      "PublishedSHA256": "42819029449ffbbe9a70f42fd83bc0253dcfcbeb95924d58abcaf43ab81e0c72",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_partial_pencil.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0d3ea2232bcd96dabc965983753383c2b2fdfccac8c4eb49cff161670144e9d3",
+      "PublishedSHA256": "0d3ea2232bcd96dabc965983753383c2b2fdfccac8c4eb49cff161670144e9d3",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_primal_mix_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "638c8ac83f29a62b397b8c8c5b842e253b1e6949e8a7c74b40db6c909d3e3efe",
+      "PublishedSHA256": "638c8ac83f29a62b397b8c8c5b842e253b1e6949e8a7c74b40db6c909d3e3efe",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_probe_lookup.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0593ebfda40612dbd24572b93acee364744c0ac22ea291df06d3b944f13ffb15",
+      "PublishedSHA256": "0593ebfda40612dbd24572b93acee364744c0ac22ea291df06d3b944f13ffb15",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_q2_rref.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0ae07ae19bd15874d85d88633382ac10826ad57069be6d0db9d7da9be2d65c7e",
+      "PublishedSHA256": "0ae07ae19bd15874d85d88633382ac10826ad57069be6d0db9d7da9be2d65c7e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_raw_row_selection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4d8ee3a8ae358c09faf743f26f648357fba8838a547bf2887d98f66f74b9ea04",
+      "PublishedSHA256": "4d8ee3a8ae358c09faf743f26f648357fba8838a547bf2887d98f66f74b9ea04",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_rechart_continuation_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "42cc1de43e5d88317273e2fb8d5514835f1b5f12998f2760694fc7e38cde7a27",
+      "PublishedSHA256": "42cc1de43e5d88317273e2fb8d5514835f1b5f12998f2760694fc7e38cde7a27",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_rechart_native_fragments_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "bd9760c902dfd13734408b6066ec9641ed2204ceabd1d8fde0719f81e0f97a70",
+      "PublishedSHA256": "5a515cf3fbc7d2995d389c42e421299b2cf25a2d7376709835427ff0f0df2a97",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_rechart_original_audit_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "5659e4c6923b8ef46efde660e32e1af0d2ccd106d40591e3f47eab9ef60f33bd",
+      "PublishedSHA256": "c726ac266b16932fbaffde2655946f5eb09b0b3c7c1bf7a9783b838a4c18eed3",
+      "Adaptations": [
+        "use package-local import path"
+      ]
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_retained_six_checkpoint_geometry_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "1f019a8d2b013f45527e5de763bc970db3629a0bc97e3ca4673a869fb84e1ac1",
+      "PublishedSHA256": "1f019a8d2b013f45527e5de763bc970db3629a0bc97e3ca4673a869fb84e1ac1",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_reverse_functional.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "ab81efec75875ba5e04418c5db10e85c436f6cfdd2bdc24577caa360465abcdf",
+      "PublishedSHA256": "ab81efec75875ba5e04418c5db10e85c436f6cfdd2bdc24577caa360465abcdf",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_scalar_boundary_coefficients.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "aae1c67a070f3260038589b772e1366ae55f1ba5786fb884cce60c7f9d21c748",
+      "PublishedSHA256": "aae1c67a070f3260038589b772e1366ae55f1ba5786fb884cce60c7f9d21c748",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_screened_projection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a7e2398683cb513fadd728254def2b0dd3d4b773bb6e5309737f171b1ff8846c",
+      "PublishedSHA256": "a7e2398683cb513fadd728254def2b0dd3d4b773bb6e5309737f171b1ff8846c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_selected_rows.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "55038414b581252f882740b891621fe584bbbf41725d6912090db69874620596",
+      "PublishedSHA256": "55038414b581252f882740b891621fe584bbbf41725d6912090db69874620596",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_shared_restriction.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "a2310c8f20f8e467838220b82d7ffe1af60391a6e25593f5133975fa3a12c46a",
+      "PublishedSHA256": "a2310c8f20f8e467838220b82d7ffe1af60391a6e25593f5133975fa3a12c46a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_single_prime.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b1fa6685d4dfea906f384485a00a57771d9c68c0b1345607092a8955308ee5b9",
+      "PublishedSHA256": "b1fa6685d4dfea906f384485a00a57771d9c68c0b1345607092a8955308ee5b9",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_stageb_optimization.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "08a47e9fa3c0c71163ad01ea9b10cc4e7c3ef5c71c2cc668993266af49b3864c",
+      "PublishedSHA256": "08a47e9fa3c0c71163ad01ea9b10cc4e7c3ef5c71c2cc668993266af49b3864c",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_streamed_rows.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "4c5dfff038c4e4b3812d726f41af2eea9a355bf932ebc1d869fbcb25c3a75484",
+      "PublishedSHA256": "4c5dfff038c4e4b3812d726f41af2eea9a355bf932ebc1d869fbcb25c3a75484",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_timing_ledger.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "0894d9b2c91ad50b132d6f5a90d0e808a403a044dcc8a95780243eefd2701e0e",
+      "PublishedSHA256": "0894d9b2c91ad50b132d6f5a90d0e808a403a044dcc8a95780243eefd2701e0e",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_typed_symbols.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "2d97f1948383e0b692ae101baae6077585fef84126f14887769dfc8f961819f9",
+      "PublishedSHA256": "2d97f1948383e0b692ae101baae6077585fef84126f14887769dfc8f961819f9",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_upper_transition_math_v1.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "6022a5a4456901e23714101cb474a6a072161f61df12e88b08c4edbf69cfa40b",
+      "PublishedSHA256": "6022a5a4456901e23714101cb474a6a072161f61df12e88b08c4edbf69cfa40b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_verified_raw_selection.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "b8e6be4ef84fde0a21ec50243c5188be9e265c00935caf679dc88b38d6b6a27b",
+      "PublishedSHA256": "b8e6be4ef84fde0a21ec50243c5188be9e265c00935caf679dc88b38d6b6a27b",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_ward_closure.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "44343b44d5d9648185a82460c4c984ca393ff852fa0559213cbd477c7153cb1d",
+      "PublishedSHA256": "44343b44d5d9648185a82460c4c984ca393ff852fa0559213cbd477c7153cb1d",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/test_zero_scalar.py",
+      "Role": "finite-n equation generation, export, original audit, or regression",
+      "OriginalSHA256": "99394fd7489fe19a509816f295fa2f0243e2d73ceb6fe0a64ab23980aa574c37",
+      "PublishedSHA256": "99394fd7489fe19a509816f295fa2f0243e2d73ceb6fe0a64ab23980aa574c37",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/ward_auxiliary.py",
+      "Role": "Python dependency of high_ward_aux_coupling_embed.py",
+      "OriginalSHA256": "c44e8564369e68adf33c12eb39020ab97aca9f9435cbe4f757a1b5e4d7a62774",
+      "PublishedSHA256": "c44e8564369e68adf33c12eb39020ab97aca9f9435cbe4f757a1b5e4d7a62774",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/ward_scope.py",
+      "Role": "current finite-n calculation entrypoint",
+      "OriginalSHA256": "22ec52d12d675c994d5b41b7e83f5910c45353e2fe4b56b9d9bb8b6e93e3e4fb",
+      "PublishedSHA256": "22ec52d12d675c994d5b41b7e83f5910c45353e2fe4b56b9d9bb8b6e93e3e4fb",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/full_color_rotation/pairing.py",
+      "Role": "exact graded Moyal-Clifford brackets",
+      "OriginalSHA256": "19eb88dca703bf2fae973943361768a90bac38ebf28af612f7a5457899ace411",
+      "PublishedSHA256": "19eb88dca703bf2fae973943361768a90bac38ebf28af612f7a5457899ace411",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/full_color_rotation/ward.py",
+      "Role": "exact graded Moyal-Clifford brackets",
+      "OriginalSHA256": "afd73bd59a60058ee805e3dcc99216cad6918727479746a772dce206505fd56a",
+      "PublishedSHA256": "afd73bd59a60058ee805e3dcc99216cad6918727479746a772dce206505fd56a",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-character-finalize.py",
+      "Role": "extended source character inventory",
+      "OriginalSHA256": "d0cd93b13cdd735a30dfda17b0fa34a5a8f86eee69f99978f1aba82970950e42",
+      "PublishedSHA256": "d0cd93b13cdd735a30dfda17b0fa34a5a8f86eee69f99978f1aba82970950e42",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-character-worker.py",
+      "Role": "extended source character inventory",
+      "OriginalSHA256": "68f38dd20dac5b210e5ab21b8937f4d68b7e295c5b0a0374dd3bc1cf464c2470",
+      "PublishedSHA256": "68f38dd20dac5b210e5ab21b8937f4d68b7e295c5b0a0374dd3bc1cf464c2470",
+      "Adaptations": []
+    },
+    {
+      "Path": "source/ch04/fusion_level10/full-moment-ward-seeds.py",
+      "Role": "extended source character inventory",
+      "OriginalSHA256": "95a48a318c14b1a9027fbe300d6846bc440e4779b77e02e7ef5967225c948fb4",
+      "PublishedSHA256": "95a48a318c14b1a9027fbe300d6846bc440e4779b77e02e7ef5967225c948fb4",
+      "Adaptations": []
+    }
+  ]
+}

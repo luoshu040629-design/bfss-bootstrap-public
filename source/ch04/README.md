@@ -1,14 +1,21 @@
 # Finite-N calculations
 
-| Calculation | Code |
-|---|---|
-| N=3/8 m=1 Level 8+ | [support](support/): fixed-source export, rank reduction, exact kernels, SDPB and lift audits |
-| Retained SU(3) Level 8+, 146 blocks | [representation library](full_color_rotation/) and `su3_*` workers in [support](support/) |
-| SU(3) Level-10 fusion/contacts | [fusion_level10](fusion_level10/) |
-| SU(3) finite-norm Level 10 | [su3_level10_finite_norm](su3_level10_finite_norm/): 348 physical blocks, 5338 variables |
-| Current manuscript figure | [figures/make_figure.py](figures/make_figure.py) |
+The current SU(3) calculation is documented in [COMPLETE_SU3.md](COMPLETE_SU3.md):
+full color-rotation decomposition, finite-norm rows, the admitted grade-19
+catalog, exact joint auxiliary elimination, and K/R4 numerical candidates.
 
-The `support/su3_full_20261121` shim routes existing imports to the single
-retained representation implementation. Raw Gram/Ward preparation precedes
-the finite-norm rebuild; the earlier unfiltered SDP is not the physical
-348-block model. Model/data configuration is described in [INPUTS.md](../../INPUTS.md).
+| Calculation | Current code |
+|---|---|
+| Representation library and exact brackets | [full_color_rotation](full_color_rotation/) |
+| Ward generation, projection and exact reduction | [fusion_level10/HIGH_WARD.md](fusion_level10/HIGH_WARD.md) |
+| Complete Levels 6/7/9 | Whole-equation selectors and lower-level workers in [fusion_level10](fusion_level10/) |
+| Current Level 10 | 348 real PSD blocks, 488 fixed-radius / 489 free-radius variables; [workflow](COMPLETE_SU3.md) |
+| Original Gram/dual checks | Original-audit workers and exact math in [fusion_level10](fusion_level10/) |
+| Current K and fourth-moment figures | [figures/make_figure.py](figures/make_figure.py) |
+| Analytic quadratic SU(3) example | [quadratic_channels.py](fusion_level10/quadratic_channels.py) |
+
+The [m=1 support](support/) and [December 8 finite-norm stage](su3_level10_finite_norm/)
+are historical method/input dependencies. Their old numerical scans and
+5338-variable count do not describe the current complete model or figures.
+Large generated inputs and external solvers are listed in [INPUTS.md](../../INPUTS.md).
+The verification and figure entrypoints do not submit cluster jobs.

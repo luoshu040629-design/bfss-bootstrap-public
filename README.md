@@ -1,6 +1,6 @@
 # BFSS bootstrap: current manuscript calculations
 
-Code and compact inputs for the manuscript checked on **2026-12-08**.
+Code and compact inputs for the manuscript. **Finite-N sources updated on 2026-12-16**; other calculation snapshots retain their stated dates.
 [MANUSCRIPT_MAP.json](MANUSCRIPT_MAP.json) records its checksum and file
 associations. [CALCULATIONS.json](CALCULATIONS.json) lists the current
 entrypoints and Python paths for each calculation.
@@ -12,9 +12,8 @@ entrypoints and Python paths for each calculation.
 | 3.1-3.2 | [Completed Level-6/8 real-time calculation](source/ch03/realtime_fit/) at `x2 = 3705721611463/9000000000000` |
 | 3.2 and B | [Gaussian evolution and current comparison](source/ch03/gaussian/) |
 | 3.3, B and C | [Equal-time radius/J](source/ch03/J_level8/) and [Gaussian quench](source/ch03/gaussian_quench/) |
-| 4.1-4.2 | [N=3/8 fixed-source reduction, SDPB and lift audits](source/ch04/support/) |
-| 4.3 | [Representation library](source/ch04/full_color_rotation/), retained 146-block workers in [support](source/ch04/support/), [Level-10 fusion/contact preparation](source/ch04/fusion_level10/) |
-| 4.3 and C | [SU(3) finite-norm Level 10](source/ch04/su3_level10_finite_norm/): **348 physical PSD blocks, 5338 variables** |
+| 4 and C.4 | [Complete SU(3) finite-N workflow](source/ch04/COMPLETE_SU3.md): 61906 admitted real rows, 348 real PSD blocks, 488 fixed-radius / 489 free-radius variables |
+| 4: figures and analytic example | [K and normalized R4 figures](source/ch04/figures/make_figure.py), [quadratic SU(3) channels](source/ch04/fusion_level10/quadratic_channels.py) |
 | 5 | [General-N sum rules](source/ch05/generalN/) and [joint response bounds](source/ch05/joint/), with the three stages shown in the current figure |
 | A and C | [Quartic ground-state benchmark](source/appendix_A/notebooks/) and [frequency/reconstruction code](source/appendix_A/frequency/) |
 
@@ -25,7 +24,7 @@ configuration. Figure scripts write to a separate output folder.
 ```sh
 python verify_archive.py
 python tools/verify_dependencies.py
-python source/ch04/su3_level10_finite_norm/verify_release.py
+python source/ch04/verify_complete.py
 ```
 
 These checks cover hashes, syntax, internal source dependencies, entrypoints
@@ -56,5 +55,4 @@ The required public SU2-BFSS algebra and SDP interface are included at their
 documented upstream revision, with its license; no separate `bfss` installation
 is required for these retained workers.
 
-This is a new repository with one initial commit and no earlier repository
-history: [luoshu040629-design/bfss-bootstrap-public](https://github.com/luoshu040629-design/bfss-bootstrap-public), branch `main`.
+Public repository: [luoshu040629-design/bfss-bootstrap-public](https://github.com/luoshu040629-design/bfss-bootstrap-public), branch `main`.

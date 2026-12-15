@@ -1,0 +1,89 @@
+{
+  "Date": "2026-12-16",
+  "Levels": {
+    "6": {
+      "RawCoordinates": 53,
+      "EqualityRank": 39,
+      "FreeVariables": 14,
+      "RealPSDBlocks": 53
+    },
+    "7": {
+      "RawCoordinates": 146,
+      "EqualityRank": 124,
+      "FreeVariables": 22,
+      "RealPSDBlocks": 74
+    },
+    "9": {
+      "RawCoordinates": 1833,
+      "EqualityRank": 1672,
+      "FreeVariables": 161,
+      "RealPSDBlocks": 202
+    },
+    "10": {
+      "RawCoordinates": 6650,
+      "EqualityRank": 6162,
+      "FreeVariables": 488,
+      "RealPSDBlocks": 348
+    }
+  },
+  "AmbientCoordinates": 6654,
+  "InvisibleGauges": 2,
+  "FixedNormalizationAndRadius": 2,
+  "AdmittedRealRows": 61906,
+  "TopSourceComplexRows": 10473,
+  "TopSourceRealRows": 20946,
+  "AugmentedRank": 6294,
+  "FreeRadiusVariables": 489,
+  "SumRealBlockOrders": 9559,
+  "MaximumRealBlockOrder": 188,
+  "ExcludedLegacyRows": 196,
+  "SourceGrade19Contents": [
+    [
+      8,
+      0,
+      1
+    ],
+    [
+      6,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      1,
+      3
+    ],
+    [
+      5,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      2,
+      0,
+      5
+    ]
+  ],
+  "FiniteNormDomainAssumptionsRemainExplicit": true,
+  "IndependentLowerLevelWholeEquationSelection": true
+}
